@@ -6,6 +6,9 @@ Die vorbereitete Übung steht auf **Schulungszentrum / Page5**.
 
 ![Die aktuelle RadioButton-Lehrseite: schaltbare Bereiche, zwei Grenzfelder, drei LED und ein gemeinsamer Slider](images/radio-range-1524.png)
 
+Die Aufnahme stammt aus 1.52.4. Für den Quellstand 1.54 gilt der unten
+beschriebene Vergleich mit **beiden Grenzen einschließlich**.
+
 ## 1. Zuerst ohne Bereiche beginnen
 
 Drei RadioButton verwenden dieselbe Integer-Variable `iAuswahl`, denselben
@@ -62,16 +65,32 @@ Blinken ändert die Variable nicht. Auf Page5 demonstriert die rote LED 1 Hz.
 
 **Aktiv nach Wertebereich** aktivieren. Ein RadioButton besitzt genau einen Bereich.
 Der Auswahlwert für den Klick bleibt davon unabhängig: etwa **Set 80**, aktiv
-bei **70 ≤ x < 90**.
+bei **70 ≤ x ≤ 90**.
 
 - **Aktiv ab** ist einschließlich: 70 gehört dazu.
-- **Aktiv bis** ist standardmäßig ausgeschlossen: 90 gehört zur nächsten Zone.
-- **Obergrenze einschließen** nur dann setzen, wenn die letzte Grenze dazugehören soll.
+- **Aktiv bis** ist ebenfalls einschließlich: 90 gehört dazu.
+- Ein früher gespeichertes `radioRangeIncludeUpper` ändert diesen Vergleich
+  nicht; es ist im aktuellen Laufzeitvergleich kein Umschalter für eine
+  ausgeschlossene Obergrenze.
 - **Bereich anzeigen** blendet die linke Beschriftung aus, ohne den Vergleich auszuschalten.
 
 Die Anordnung lautet **Bereich · LED · Bedeutung**. Ohne Bereichstext nimmt der
 Indikator weniger Platz ein. Mehrere benachbarte RadioButton können zusammen
 eine grüne, gelbe und rote Zone zeigen.
+
+Für eine eindeutige **Integer**-Anzeige von 0 bis 100 zum Beispiel so aufteilen:
+
+| Bedeutung | Aktiv ab | Aktiv bis | Enthaltene Randwerte |
+| --- | ---: | ---: | --- |
+| Grün | 0 | 32 | 0 und 32 |
+| Gelb | 33 | 65 | 33 und 65 |
+| Rot | 66 | 100 | 66 und 100 |
+
+32 markiert Grün, 33 Gelb, 65 Gelb, 66 Rot. Unter 0 und über 100 bleibt
+diese Dreieranzeige aus. Das Beispiel setzt eine Ganzzahlquelle voraus:
+ein REAL-Wert 32,5 liegt zwischen den beiden ersten Bereichen. Bei stetigen
+Werten die gewünschte Bedeutung von Lücken und gemeinsamen Grenzwerten
+ausdrücklich festlegen; die Runtime schließt beide Enden ein.
 
 ## 5. Grenzen und Modus über Variablen steuern
 
@@ -92,6 +111,8 @@ Auf Page5 steuert die Checkbox den LOCAL-BOOL. Die beiden Edit-Felder schreiben
 die LOCAL-Integer-Grenzen 150 und 250. Nach Bestätigung z. B. auf 140 und 260
 umstellen und den Slider über beide Grenzen bewegen. Das Umschalten bzw. Ändern
 der Grenzen schreibt nicht zusätzlich in die Auswahlvariable.
+Wenn zwei inklusive Bereiche einen Randwert gemeinsam haben, können dort
+beide LED aktiv sein; das ist keine exklusive Gruppenentscheidung.
 
 ## 6. Kurze Deaktivierung glätten
 
@@ -110,7 +131,7 @@ in die Aufnahme und kennzeichnet sie mit eigener Qualität.
 
 | Beobachtung | Zuerst prüfen |
 | --- | --- |
-| Zwei Bereichs-LED leuchten | Grenzen überlappen, beide Obergrenzen eingeschlossen oder Glättungs-Nachlauf aktiv? |
+| Zwei Bereichs-LED leuchten | Bereiche überlappen bzw. teilen einen inklusiven Randwert, oder Glättungs-Nachlauf ist aktiv? |
 | Bei 73 ist nichts markiert | Im exakten Modus mit 100/200/300 ist das richtig. |
 | Die Checkbox ist an, aber es gilt ein exakter Wert | Zusatz-BOOL false? |
 | Ein Grenzsignal fehlt | Der Bereich ist nicht bestätigt; keine Rückkehr auf den Festwert. |

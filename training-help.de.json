@@ -3,7 +3,7 @@
   "language": "de",
   "software_version": "1.54.0",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
-  "source_sha256": "d368702f0ca643da6e6b26c485c6da2eaf654d8554d898ad52129aa7b19fcac0",
+  "source_sha256": "8ec7e1ee02d46aa6d5d7ef6d9d4339bf6eeba4f025fce86af44bbc341bc66e78",
   "elements": {
     "text": "element.text",
     "button": "chapter.button",
@@ -819,6 +819,42 @@
       "number": "10.25",
       "title": "Radio-LED und Bereiche · 1.52.4"
     },
+    "elements.common": {
+      "chapter": "elements",
+      "anchor": "elements.common",
+      "number": "10.26",
+      "title": "Gemeinsame Eigenschaften und Prüfungen"
+    },
+    "elements.common.identitat-beschriftung-lage-und-gestaltung": {
+      "chapter": "elements",
+      "anchor": "elements.common.identitat-beschriftung-lage-und-gestaltung",
+      "number": "10.26.1",
+      "title": "Identität, Beschriftung, Lage und Gestaltung"
+    },
+    "elements.common.datenquelle-startwert-lesen-und-bedienen": {
+      "chapter": "elements",
+      "anchor": "elements.common.datenquelle-startwert-lesen-und-bedienen",
+      "number": "10.26.2",
+      "title": "Datenquelle, Startwert, Lesen und Bedienen"
+    },
+    "elements.common.text-und-farbschaltlisten-vollstandig-verwenden": {
+      "chapter": "elements",
+      "anchor": "elements.common.text-und-farbschaltlisten-vollstandig-verwenden",
+      "number": "10.26.3",
+      "title": "Text- und Farbschaltlisten vollständig verwenden"
+    },
+    "elements.common.python-ereignisse-und-automatische-trigger-einordnen": {
+      "chapter": "elements",
+      "anchor": "elements.common.python-ereignisse-und-automatische-trigger-einordnen",
+      "number": "10.26.4",
+      "title": "Python, Ereignisse und automatische Trigger einordnen"
+    },
+    "elements.common.gemeinsame-abschlusskontrolle": {
+      "chapter": "elements",
+      "anchor": "elements.common.gemeinsame-abschlusskontrolle",
+      "number": "10.26.5",
+      "title": "Gemeinsame Abschlusskontrolle"
+    },
     "chapter.button": {
       "chapter": "button",
       "anchor": "chapter.button",
@@ -878,6 +914,48 @@
       "anchor": "button.9-prufen-bevor-man-es-als-fertige-maske-zeigt",
       "number": "11.9",
       "title": "Prüfen, bevor man es als fertige Maske zeigt"
+    },
+    "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele": {
+      "chapter": "button",
+      "anchor": "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele",
+      "number": "11.10",
+      "title": "Aufrufvertrag und vollständige Funktionsbeispiele"
+    },
+    "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.datei-argumente-und-ruckgabe": {
+      "chapter": "button",
+      "anchor": "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.datei-argumente-und-ruckgabe",
+      "number": "11.10.1",
+      "title": "Datei, Argumente und Rückgabe"
+    },
+    "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.meldungen-mit-und-ohne-ausdrucklich-programmierte-meldungsklasse": {
+      "chapter": "button",
+      "anchor": "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.meldungen-mit-und-ohne-ausdrucklich-programmierte-meldungsklasse",
+      "number": "11.10.2",
+      "title": "Meldungen mit und ohne ausdrücklich programmierte Meldungsklasse"
+    },
+    "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.dialogseite-und-kettenbeobachtung-offnen": {
+      "chapter": "button",
+      "anchor": "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.dialogseite-und-kettenbeobachtung-offnen",
+      "number": "11.10.3",
+      "title": "Dialogseite und Kettenbeobachtung öffnen"
+    },
+    "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.local-quittierung-und-local-reset-nachbauen": {
+      "chapter": "button",
+      "anchor": "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.local-quittierung-und-local-reset-nachbauen",
+      "number": "11.10.4",
+      "title": "LOCAL-Quittierung und LOCAL-Reset nachbauen"
+    },
+    "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.unit-auftrag-genaue-auswahldaten": {
+      "chapter": "button",
+      "anchor": "button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele.unit-auftrag-genaue-auswahldaten",
+      "number": "11.10.5",
+      "title": "Unit-Auftrag: genaue Auswahldaten"
+    },
+    "button.11-kombinationen-und-grenzen-gezielt-prufen": {
+      "chapter": "button",
+      "anchor": "button.11-kombinationen-und-grenzen-gezielt-prufen",
+      "number": "11.11",
+      "title": "Kombinationen und Grenzen gezielt prüfen"
     },
     "chapter.radio-button": {
       "chapter": "radio-button",
@@ -945,6 +1023,12 @@
       "number": "13.2",
       "title": "Eine kleine Definition anlegen"
     },
+    "recipe.definition.felder-grenzen-und-zielnummern-nachbauen": {
+      "chapter": "recipes",
+      "anchor": "recipe.definition.felder-grenzen-und-zielnummern-nachbauen",
+      "number": "13.2.1",
+      "title": "Felder, Grenzen und Zielnummern nachbauen"
+    },
     "recipe.dataset": {
       "chapter": "recipes",
       "anchor": "recipe.dataset",
@@ -957,17 +1041,65 @@
       "number": "13.4",
       "title": "Was die Schaltflächen bedeuten"
     },
+    "recipe.actions.auswahl-revision-und-ungultige-eingaben": {
+      "chapter": "recipes",
+      "anchor": "recipe.actions.auswahl-revision-und-ungultige-eingaben",
+      "number": "13.4.1",
+      "title": "Auswahl, Revision und ungültige Eingaben"
+    },
+    "recipe.actions.lesen-vergleichen-und-ausdrucklich-ubernehmen": {
+      "chapter": "recipes",
+      "anchor": "recipe.actions.lesen-vergleichen-und-ausdrucklich-ubernehmen",
+      "number": "13.4.2",
+      "title": "Lesen, vergleichen und ausdrücklich übernehmen"
+    },
+    "recipe.actions.historie-csv-und-loschen": {
+      "chapter": "recipes",
+      "anchor": "recipe.actions.historie-csv-und-loschen",
+      "number": "13.4.3",
+      "title": "Historie, CSV und Löschen"
+    },
     "recipe.embed": {
       "chapter": "recipes",
       "anchor": "recipe.embed",
       "number": "13.5",
       "title": "Eine Rezepturansicht in die eigene Maske einbetten"
     },
+    "recipe.embed.alle-verfugbaren-ansichtsoptionen": {
+      "chapter": "recipes",
+      "anchor": "recipe.embed.alle-verfugbaren-ansichtsoptionen",
+      "number": "13.5.1",
+      "title": "Alle verfügbaren Ansichtsoptionen"
+    },
     "recipes.6-haufige-fragen": {
       "chapter": "recipes",
       "anchor": "recipes.6-haufige-fragen",
       "number": "13.6",
       "title": "Häufige Fragen"
+    },
+    "recipes.7-ein-eigenstandiger-rezeptur-button-mit-aufrufbarer-funktion": {
+      "chapter": "recipes",
+      "anchor": "recipes.7-ein-eigenstandiger-rezeptur-button-mit-aufrufbarer-funktion",
+      "number": "13.7",
+      "title": "Ein eigenständiger Rezeptur-Button mit aufrufbarer Funktion"
+    },
+    "recipes.7-ein-eigenstandiger-rezeptur-button-mit-aufrufbarer-funktion.eine-gespeicherte-kursrezeptur-kopieren": {
+      "chapter": "recipes",
+      "anchor": "recipes.7-ein-eigenstandiger-rezeptur-button-mit-aufrufbarer-funktion.eine-gespeicherte-kursrezeptur-kopieren",
+      "number": "13.7.1",
+      "title": "Eine gespeicherte Kursrezeptur kopieren"
+    },
+    "recipes.8-api-vertrag-fur-vorbereitete-seitenfunktionen": {
+      "chapter": "recipes",
+      "anchor": "recipes.8-api-vertrag-fur-vorbereitete-seitenfunktionen",
+      "number": "13.8",
+      "title": "API-Vertrag für vorbereitete Seitenfunktionen"
+    },
+    "recipes.9-abnahmeszenarien-fur-die-eigene-rezepturmaske": {
+      "chapter": "recipes",
+      "anchor": "recipes.9-abnahmeszenarien-fur-die-eigene-rezepturmaske",
+      "number": "13.9",
+      "title": "Abnahmeszenarien für die eigene Rezepturmaske"
     },
     "chapter.advanced": {
       "chapter": "advanced",
@@ -1227,6 +1359,24 @@
       "number": "21.2.1",
       "title": "So entsteht diese Ansicht"
     },
+    "sequence.properties": {
+      "chapter": "advanced-visualizers",
+      "anchor": "sequence.properties",
+      "number": "21.2.2",
+      "title": "Eigenschaften und lokale Ansichtsänderungen auseinanderhalten"
+    },
+    "sequence.viewcontrols": {
+      "chapter": "advanced-visualizers",
+      "anchor": "sequence.viewcontrols",
+      "number": "21.2.3",
+      "title": "Das eigene F-Menü und die Details bedienen"
+    },
+    "sequence.overview": {
+      "chapter": "advanced-visualizers",
+      "anchor": "sequence.overview",
+      "number": "21.2.4",
+      "title": "Optional mehrere Ketten in einer Übersicht vergleichen"
+    },
     "element.sequenceviewer": {
       "chapter": "advanced-visualizers",
       "anchor": "element.sequenceviewer",
@@ -1239,16 +1389,34 @@
       "number": "21.3.1",
       "title": "Den Katalog projektieren"
     },
+    "sequenceviewer.scope": {
+      "chapter": "advanced-visualizers",
+      "anchor": "sequenceviewer.scope",
+      "number": "21.3.2",
+      "title": "Den leeren und den eingeschränkten Katalog nachvollziehen"
+    },
+    "sequenceviewer.instances": {
+      "chapter": "advanced-visualizers",
+      "anchor": "sequenceviewer.instances",
+      "number": "21.3.3",
+      "title": "Bei Bibliotheksketten die konkrete Instanz wählen"
+    },
+    "sequence.observation": {
+      "chapter": "advanced-visualizers",
+      "anchor": "sequence.observation",
+      "number": "21.4",
+      "title": "Aktuelle Daten und letzten Stand unterscheiden"
+    },
     "advanced-visualizers.welches-element-passt": {
       "chapter": "advanced-visualizers",
       "anchor": "advanced-visualizers.welches-element-passt",
-      "number": "21.4",
+      "number": "21.5",
       "title": "Welches Element passt?"
     },
     "advanced-visualizers.abschlusskontrolle": {
       "chapter": "advanced-visualizers",
       "anchor": "advanced-visualizers.abschlusskontrolle",
-      "number": "21.5",
+      "number": "21.6",
       "title": "Abschlusskontrolle"
     },
     "chapter.quickguide": {
@@ -1473,52 +1641,70 @@
       "number": "28.2.2",
       "title": "Anzeige und Aufzeichnung an einem Ort"
     },
+    "trend.channels": {
+      "chapter": "trend-1500",
+      "anchor": "trend.channels",
+      "number": "28.3",
+      "title": "Alle Kanaleinstellungen bewusst wählen"
+    },
     "trend-1500.farbige-zonen-und-eine-sollwertlinie": {
       "chapter": "trend-1500",
       "anchor": "trend-1500.farbige-zonen-und-eine-sollwertlinie",
-      "number": "28.3",
+      "number": "28.4",
       "title": "Farbige Zonen und eine Sollwertlinie"
     },
     "trend.recording": {
       "chapter": "trend-1500",
       "anchor": "trend.recording",
-      "number": "28.4",
+      "number": "28.5",
       "title": "Aufnahme und Ansicht unterscheiden"
     },
     "trend-1500.einen-ausschnitt-mit-dem-cursor-untersuchen": {
       "chapter": "trend-1500",
       "anchor": "trend-1500.einen-ausschnitt-mit-dem-cursor-untersuchen",
-      "number": "28.5",
+      "number": "28.6",
       "title": "Einen Ausschnitt mit dem Cursor untersuchen"
     },
     "trend-1500.xy-und-optionale-aufnahmebefehle": {
       "chapter": "trend-1500",
       "anchor": "trend-1500.xy-und-optionale-aufnahmebefehle",
-      "number": "28.6",
+      "number": "28.7",
       "title": "XY und optionale Aufnahmebefehle"
     },
     "trend-1500.optional-dateiprotokoll-als-minutenring": {
       "chapter": "trend-1500",
       "anchor": "trend-1500.optional-dateiprotokoll-als-minutenring",
-      "number": "28.7",
+      "number": "28.8",
       "title": "Optional: Dateiprotokoll als Minutenring"
+    },
+    "trend.settings": {
+      "chapter": "trend-1500",
+      "anchor": "trend.settings",
+      "number": "28.9",
+      "title": "Achsen, Takte und Speicher passend einstellen"
+    },
+    "trend.quality": {
+      "chapter": "trend-1500",
+      "anchor": "trend.quality",
+      "number": "28.10",
+      "title": "Gültigkeit und Fehler am konkreten Beispiel prüfen"
     },
     "trend-1500.lesbare-qml-konfiguration-1-52-0": {
       "chapter": "trend-1500",
       "anchor": "trend-1500.lesbare-qml-konfiguration-1-52-0",
-      "number": "28.8",
+      "number": "28.11",
       "title": "Lesbare QML-Konfiguration (1.52.0)"
     },
     "trend.smoothing": {
       "chapter": "trend-1500",
       "anchor": "trend.smoothing",
-      "number": "28.9",
+      "number": "28.12",
       "title": "Kurze Sensoraussetzer bewusst überbrücken · 1.52.4"
     },
     "trend-1500.glattung-bewusst-prufen": {
       "chapter": "trend-1500",
       "anchor": "trend-1500.glattung-bewusst-prufen",
-      "number": "28.10",
+      "number": "28.13",
       "title": "Glättung bewusst prüfen"
     },
     "chapter.overview": {
