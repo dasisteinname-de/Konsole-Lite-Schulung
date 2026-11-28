@@ -27,7 +27,10 @@ body[data-page="start"] #main { max-width: none; padding: 23px 36px 28px; height
 .compact-console-lab .console-training-label { flex: none; padding: 12px; }
 .compact-console-lab .console-toolbar { flex: none; }
 .compact-console-lab .console-working-area { flex: 1; min-height: 0; }
-.compact-console-lab .console-viewport { height: 100%; min-height: 0; }
+.compact-console-lab .console-viewport { height: 100%; min-height: 0; overflow: hidden; }
+/* Feste Leisten beim Vergrößern verhindern den Wechsel zwischen zwei
+   Messflächen. Bei 100 % passt die Maske ohne äußere Scrollleisten hinein. */
+.compact-console-lab .console-viewport.is-zoomed { overflow: scroll; }
 .compact-console-lab .console-sheet { padding: 9px; display: flex; align-items: center; justify-content: center; }
 .compact-console-lab .console-sheet .console-reference-image { width: 100%; height: 100%; object-fit: contain; object-position: center; }
 .compact-console-lab .console-reference-frame { width: 100%; height: 100%; }

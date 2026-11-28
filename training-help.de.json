@@ -1,0 +1,1693 @@
+{
+  "schema_version": 1,
+  "language": "de",
+  "software_version": "1.54.0",
+  "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
+  "source_sha256": "d368702f0ca643da6e6b26c485c6da2eaf654d8554d898ad52129aa7b19fcac0",
+  "elements": {
+    "text": "element.text",
+    "button": "chapter.button",
+    "edit": "element.edit",
+    "progress": "element.progress",
+    "slider": "element.slider",
+    "checkbox": "element.checkbox",
+    "radiobutton": "chapter.radio-button",
+    "shape2d": "element.shape2d",
+    "shape3d": "element.shape3d",
+    "image": "element.image",
+    "structure": "element.structure",
+    "table": "element.table",
+    "list": "element.list",
+    "imagelist": "element.imagelist",
+    "textlist": "element.textlist",
+    "recipe": "chapter.recipes",
+    "bmkled": "chapter.bmk",
+    "sequence": "element.sequence",
+    "sequenceviewer": "element.sequenceviewer",
+    "trend": "chapter.trend-1500"
+  },
+  "topics": {
+    "chapter.concept": {
+      "chapter": "concept",
+      "anchor": "chapter.concept",
+      "number": "1",
+      "title": "Das Grundkonzept · Workspace bis Element"
+    },
+    "concept.die-vier-ebenen": {
+      "chapter": "concept",
+      "anchor": "concept.die-vier-ebenen",
+      "number": "1.1",
+      "title": "Die vier Ebenen"
+    },
+    "concept.vom-entwurf-zur-bedienung": {
+      "chapter": "concept",
+      "anchor": "concept.vom-entwurf-zur-bedienung",
+      "number": "1.2",
+      "title": "Vom Entwurf zur Bedienung"
+    },
+    "chapter.interface-editor": {
+      "chapter": "interface-editor",
+      "anchor": "chapter.interface-editor",
+      "number": "2",
+      "title": "Interface Editor Schritt für Schritt"
+    },
+    "interface-editor.das-fenster-lesen": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.das-fenster-lesen",
+      "number": "2.1",
+      "title": "Das Fenster lesen"
+    },
+    "interface-editor.offnen-und-das-richtige-ziel-wahlen": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.offnen-und-das-richtige-ziel-wahlen",
+      "number": "2.2",
+      "title": "Öffnen und das richtige Ziel wählen"
+    },
+    "interface-editor.mit-einer-local-variablen-beginnen": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.mit-einer-local-variablen-beginnen",
+      "number": "2.3",
+      "title": "Mit einer LOCAL-Variablen beginnen"
+    },
+    "interface-editor.plc-variablen-importieren-drei-schritte": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.plc-variablen-importieren-drei-schritte",
+      "number": "2.4",
+      "title": "PLC-Variablen importieren · drei Schritte"
+    },
+    "interface-editor.1-python-ziel-festlegen": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.1-python-ziel-festlegen",
+      "number": "2.4.1",
+      "title": "Python-Ziel festlegen"
+    },
+    "interface-editor.2-def-dateien-auswahlen": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.2-def-dateien-auswahlen",
+      "number": "2.4.2",
+      "title": "DEF-Dateien auswählen"
+    },
+    "interface-editor.3-einzelne-signale-ubernehmen": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.3-einzelne-signale-ubernehmen",
+      "number": "2.4.3",
+      "title": "Einzelne Signale übernehmen"
+    },
+    "interface-editor.anbindung-und-schreibrichtung-unterscheiden": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.anbindung-und-schreibrichtung-unterscheiden",
+      "number": "2.5",
+      "title": "Anbindung und Schreibrichtung unterscheiden"
+    },
+    "interface-editor.bestehende-variablen-bearbeiten-und-speichern": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.bestehende-variablen-bearbeiten-und-speichern",
+      "number": "2.6",
+      "title": "Bestehende Variablen bearbeiten und speichern"
+    },
+    "interface-editor.die-variable-im-qml-editor-verwenden": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.die-variable-im-qml-editor-verwenden",
+      "number": "2.7",
+      "title": "Die Variable im QML Editor verwenden"
+    },
+    "interface-editor.umbenennen-entfernen-und-module-weitergeben": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.umbenennen-entfernen-und-module-weitergeben",
+      "number": "2.8",
+      "title": "Umbenennen, Entfernen und Module weitergeben"
+    },
+    "interface-editor.ergebnis-prufen": {
+      "chapter": "interface-editor",
+      "anchor": "interface-editor.ergebnis-prufen",
+      "number": "2.9",
+      "title": "Ergebnis prüfen"
+    },
+    "chapter.plc-interface": {
+      "chapter": "plc-interface",
+      "anchor": "chapter.plc-interface",
+      "number": "3",
+      "title": "PLC–Python-Schnittstelle"
+    },
+    "plc-interface.was-der-interface-editor-heute-macht": {
+      "chapter": "plc-interface",
+      "anchor": "plc-interface.was-der-interface-editor-heute-macht",
+      "number": "3.1",
+      "title": "Was der Interface Editor heute macht"
+    },
+    "plc-interface.zielbild-input-python-output": {
+      "chapter": "plc-interface",
+      "anchor": "plc-interface.zielbild-input-python-output",
+      "number": "3.2",
+      "title": "Zielbild: INPUT → Python → OUTPUT"
+    },
+    "plc-interface.was-wir-zur-ubergabe-noch-festlegen": {
+      "chapter": "plc-interface",
+      "anchor": "plc-interface.was-wir-zur-ubergabe-noch-festlegen",
+      "number": "3.3",
+      "title": "Was wir zur Übergabe noch festlegen"
+    },
+    "plc-interface.dateien-je-modul-und-zwei-zentrale-einstiege": {
+      "chapter": "plc-interface",
+      "anchor": "plc-interface.dateien-je-modul-und-zwei-zentrale-einstiege",
+      "number": "3.4",
+      "title": "Dateien je Modul und zwei zentrale Einstiege"
+    },
+    "plc-interface.apppool-das-vollstandige-modul-weitergeben": {
+      "chapter": "plc-interface",
+      "anchor": "plc-interface.apppool-das-vollstandige-modul-weitergeben",
+      "number": "3.5",
+      "title": "AppPool: das vollständige Modul weitergeben"
+    },
+    "plc-interface.ungenutzte-verbindungen-sauber-entfernen": {
+      "chapter": "plc-interface",
+      "anchor": "plc-interface.ungenutzte-verbindungen-sauber-entfernen",
+      "number": "3.6",
+      "title": "Ungenutzte Verbindungen sauber entfernen"
+    },
+    "chapter.basic": {
+      "chapter": "basic",
+      "anchor": "chapter.basic",
+      "number": "4",
+      "title": "Einstieg & Tagesplan"
+    },
+    "basic.so-arbeitest-du-mit-den-bildkapiteln": {
+      "chapter": "basic",
+      "anchor": "basic.so-arbeitest-du-mit-den-bildkapiteln",
+      "number": "4.1",
+      "title": "So arbeitest du mit den Bildkapiteln"
+    },
+    "basic.tag-1-konsole-verstehen-und-die-erste-sensorubersicht-gestalten": {
+      "chapter": "basic",
+      "anchor": "basic.tag-1-konsole-verstehen-und-die-erste-sensorubersicht-gestalten",
+      "number": "4.2",
+      "title": "Tag 1 Konsole verstehen und die erste Sensorübersicht gestalten"
+    },
+    "basic.erst-die-konsole-bedienen": {
+      "chapter": "basic",
+      "anchor": "basic.erst-die-konsole-bedienen",
+      "number": "4.2.1",
+      "title": "Erst die Konsole bedienen"
+    },
+    "basic.modulbereich-seite-und-funktionstasten-vorbereiten": {
+      "chapter": "basic",
+      "anchor": "basic.modulbereich-seite-und-funktionstasten-vorbereiten",
+      "number": "4.2.2",
+      "title": "Modulbereich Seite und Funktionstasten vorbereiten"
+    },
+    "basic.die-oberflache-mit-der-maus-bedienen": {
+      "chapter": "basic",
+      "anchor": "basic.die-oberflache-mit-der-maus-bedienen",
+      "number": "4.2.3",
+      "title": "Die Oberfläche mit der Maus bedienen"
+    },
+    "basic.das-maschinenbild-einfugen": {
+      "chapter": "basic",
+      "anchor": "basic.das-maschinenbild-einfugen",
+      "number": "4.2.4",
+      "title": "Das Maschinenbild einfügen"
+    },
+    "basic.die-bmk-led-bildfolge-selbst-nachbauen": {
+      "chapter": "basic",
+      "anchor": "basic.die-bmk-led-bildfolge-selbst-nachbauen",
+      "number": "4.2.5",
+      "title": "Die BMK LED Bildfolge selbst nachbauen"
+    },
+    "basic.tageskontrolle": {
+      "chapter": "basic",
+      "anchor": "basic.tageskontrolle",
+      "number": "4.2.6",
+      "title": "Tageskontrolle"
+    },
+    "basic.tag-2-aus-grundelementen-eine-verstandliche-maske-bauen": {
+      "chapter": "basic",
+      "anchor": "basic.tag-2-aus-grundelementen-eine-verstandliche-maske-bauen",
+      "number": "4.3",
+      "title": "Tag 2 Aus Grundelementen eine verständliche Maske bauen"
+    },
+    "basic.die-passenden-grundelemente-auswahlen": {
+      "chapter": "basic",
+      "anchor": "basic.die-passenden-grundelemente-auswahlen",
+      "number": "4.3.1",
+      "title": "Die passenden Grundelemente auswählen"
+    },
+    "basic.vorhandene-variablen-lesbar-zuordnen": {
+      "chapter": "basic",
+      "anchor": "basic.vorhandene-variablen-lesbar-zuordnen",
+      "number": "4.3.2",
+      "title": "Vorhandene Variablen lesbar zuordnen"
+    },
+    "basic.die-hgm-ubungsmaske-zusammensetzen": {
+      "chapter": "basic",
+      "anchor": "basic.die-hgm-ubungsmaske-zusammensetzen",
+      "number": "4.3.3",
+      "title": "Die HGM Übungsmaske zusammensetzen"
+    },
+    "basic.abschlussvorfuhrung-basic": {
+      "chapter": "basic",
+      "anchor": "basic.abschlussvorfuhrung-basic",
+      "number": "4.3.4",
+      "title": "Abschlussvorführung Basic"
+    },
+    "chapter.orientation": {
+      "chapter": "orientation",
+      "anchor": "chapter.orientation",
+      "number": "5",
+      "title": "ConsoleLite kennenlernen"
+    },
+    "orientation.1-die-feste-bedienleiste-erkennen": {
+      "chapter": "orientation",
+      "anchor": "orientation.1-die-feste-bedienleiste-erkennen",
+      "number": "5.1",
+      "title": "1 Die feste Bedienleiste erkennen"
+    },
+    "orientation.2-von-main-in-ein-modul-wechseln": {
+      "chapter": "orientation",
+      "anchor": "orientation.2-von-main-in-ein-modul-wechseln",
+      "number": "5.2",
+      "title": "2 Von MAIN in ein Modul wechseln"
+    },
+    "orientation.3-innerhalb-eines-moduls-seiten-wechseln": {
+      "chapter": "orientation",
+      "anchor": "orientation.3-innerhalb-eines-moduls-seiten-wechseln",
+      "number": "5.3",
+      "title": "3 Innerhalb eines Moduls Seiten wechseln"
+    },
+    "orientation.4-die-arbeitsflache-vergro-ern": {
+      "chapter": "orientation",
+      "anchor": "orientation.4-die-arbeitsflache-vergro-ern",
+      "number": "5.4",
+      "title": "4 Die Arbeitsfläche vergrößern"
+    },
+    "orientation.5-meldungen-lesen-und-schlie-en": {
+      "chapter": "orientation",
+      "anchor": "orientation.5-meldungen-lesen-und-schlie-en",
+      "number": "5.5",
+      "title": "5 Meldungen lesen und schließen"
+    },
+    "orientation.6-informationen-und-dokumente-finden": {
+      "chapter": "orientation",
+      "anchor": "orientation.6-informationen-und-dokumente-finden",
+      "number": "5.6",
+      "title": "6 Informationen und Dokumente finden"
+    },
+    "orientation.7-f1-bis-f8-gehoren-zur-aktuellen-seite": {
+      "chapter": "orientation",
+      "anchor": "orientation.7-f1-bis-f8-gehoren-zur-aktuellen-seite",
+      "number": "5.7",
+      "title": "7 F1 bis F8 gehören zur aktuellen Seite"
+    },
+    "orientation.8-abschluss-der-bedienprobe": {
+      "chapter": "orientation",
+      "anchor": "orientation.8-abschluss-der-bedienprobe",
+      "number": "5.8",
+      "title": "8 Abschluss der Bedienprobe"
+    },
+    "chapter.project": {
+      "chapter": "project",
+      "anchor": "chapter.project",
+      "number": "7",
+      "title": "Module Seiten und F1–F8"
+    },
+    "project.modul-und-seite-unterscheiden": {
+      "chapter": "project",
+      "anchor": "project.modul-und-seite-unterscheiden",
+      "number": "7.1",
+      "title": "Modul und Seite unterscheiden"
+    },
+    "project.module-und-seiten-zentral-konfigurieren": {
+      "chapter": "project",
+      "anchor": "project.module-und-seiten-zentral-konfigurieren",
+      "number": "7.2",
+      "title": "Module und Seiten zentral konfigurieren"
+    },
+    "project.eine-neue-kursseite-anlegen": {
+      "chapter": "project",
+      "anchor": "project.eine-neue-kursseite-anlegen",
+      "number": "7.3",
+      "title": "Eine neue Kursseite anlegen"
+    },
+    "project.anzeigenamen-bearbeiten": {
+      "chapter": "project",
+      "anchor": "project.anzeigenamen-bearbeiten",
+      "number": "7.4",
+      "title": "Anzeigenamen bearbeiten"
+    },
+    "project.bestehende-seiten-bearbeiten": {
+      "chapter": "project",
+      "anchor": "project.bestehende-seiten-bearbeiten",
+      "number": "7.5",
+      "title": "Bestehende Seiten bearbeiten"
+    },
+    "common.functionbuttons": {
+      "chapter": "project",
+      "anchor": "common.functionbuttons",
+      "number": "7.6",
+      "title": "F1 bis F8 auswählen und beschriften"
+    },
+    "project.module-und-seiten-ausblenden-oder-sperren": {
+      "chapter": "project",
+      "anchor": "project.module-und-seiten-ausblenden-oder-sperren",
+      "number": "7.7",
+      "title": "Module und Seiten ausblenden oder sperren"
+    },
+    "project.mehrere-elemente-entfernen": {
+      "chapter": "project",
+      "anchor": "project.mehrere-elemente-entfernen",
+      "number": "7.8",
+      "title": "Mehrere Elemente entfernen"
+    },
+    "project.interface-oder-projektmodul-entfernen": {
+      "chapter": "project",
+      "anchor": "project.interface-oder-projektmodul-entfernen",
+      "number": "7.9",
+      "title": "Interface oder Projektmodul entfernen"
+    },
+    "project.von-der-projektstruktur-zur-seitengestaltung": {
+      "chapter": "project",
+      "anchor": "project.von-der-projektstruktur-zur-seitengestaltung",
+      "number": "7.10",
+      "title": "Von der Projektstruktur zur Seitengestaltung"
+    },
+    "common.binding": {
+      "chapter": "project",
+      "anchor": "common.binding",
+      "number": "7.11",
+      "title": "Python-Modell statt QML-Kontextname"
+    },
+    "project.lehrseiten-und-cfg-test-in-1-52-1": {
+      "chapter": "project",
+      "anchor": "project.lehrseiten-und-cfg-test-in-1-52-1",
+      "number": "7.12",
+      "title": "Lehrseiten und CFG-Test in 1.52.1"
+    },
+    "project.dnc-profil-als-einziger-verbindungsname-1-52-4": {
+      "chapter": "project",
+      "anchor": "project.dnc-profil-als-einziger-verbindungsname-1-52-4",
+      "number": "7.13",
+      "title": "DNC-Profil als einziger Verbindungsname · 1.52.4"
+    },
+    "chapter.layout-1540": {
+      "chapter": "layout-1540",
+      "anchor": "chapter.layout-1540",
+      "number": "8",
+      "title": "Bereiche und wiederholte Elemente"
+    },
+    "layout.containers": {
+      "chapter": "layout-1540",
+      "anchor": "layout.containers",
+      "number": "8.1",
+      "title": "Den richtigen Bereich auswählen"
+    },
+    "layout.repeater": {
+      "chapter": "layout-1540",
+      "anchor": "layout.repeater",
+      "number": "8.2",
+      "title": "Eine wiederholte Vorlage erkennen"
+    },
+    "layout.verify": {
+      "chapter": "layout-1540",
+      "anchor": "layout.verify",
+      "number": "8.3",
+      "title": "Speichern und die echte Ansicht prüfen"
+    },
+    "chapter.bmk": {
+      "chapter": "bmk",
+      "anchor": "chapter.bmk",
+      "number": "9",
+      "title": "BMK LED Schritt für Schritt"
+    },
+    "bmk.1-die-aufgabe-auf-der-fertigen-seite-erkennen": {
+      "chapter": "bmk",
+      "anchor": "bmk.1-die-aufgabe-auf-der-fertigen-seite-erkennen",
+      "number": "9.1",
+      "title": "1 Die Aufgabe auf der fertigen Seite erkennen"
+    },
+    "bmk.2-das-element-einfugen": {
+      "chapter": "bmk",
+      "anchor": "bmk.2-das-element-einfugen",
+      "number": "9.2",
+      "title": "2 Das Element einfügen"
+    },
+    "bmk.3-die-textkarte-passend-positionieren": {
+      "chapter": "bmk",
+      "anchor": "bmk.3-die-textkarte-passend-positionieren",
+      "number": "9.3",
+      "title": "3 Die Textkarte passend positionieren"
+    },
+    "bmk.4-kennzeichnung-und-beschreibung-eintragen": {
+      "chapter": "bmk",
+      "anchor": "bmk.4-kennzeichnung-und-beschreibung-eintragen",
+      "number": "9.4",
+      "title": "4 Kennzeichnung und Beschreibung eintragen"
+    },
+    "bmk.5-den-zielkreis-auf-den-sensor-ziehen": {
+      "chapter": "bmk",
+      "anchor": "bmk.5-den-zielkreis-auf-den-sensor-ziehen",
+      "number": "9.5",
+      "title": "5 Den Zielkreis auf den Sensor ziehen"
+    },
+    "bmk.6-die-passende-variable-auswahlen": {
+      "chapter": "bmk",
+      "anchor": "bmk.6-die-passende-variable-auswahlen",
+      "number": "9.6",
+      "title": "6 Die passende Variable auswählen"
+    },
+    "bmk.7-farben-einstellen": {
+      "chapter": "bmk",
+      "anchor": "bmk.7-farben-einstellen",
+      "number": "9.7",
+      "title": "7 Farben einstellen"
+    },
+    "bmk.8-speichern-und-wieder-offnen": {
+      "chapter": "bmk",
+      "anchor": "bmk.8-speichern-und-wieder-offnen",
+      "number": "9.8",
+      "title": "8 Speichern und wieder öffnen"
+    },
+    "bmk.9-eine-zweite-positionskarte-erganzen": {
+      "chapter": "bmk",
+      "anchor": "bmk.9-eine-zweite-positionskarte-erganzen",
+      "number": "9.9",
+      "title": "9 Eine zweite Positionskarte ergänzen"
+    },
+    "chapter.elements": {
+      "chapter": "elements",
+      "anchor": "chapter.elements",
+      "number": "10",
+      "title": "Die Grundelemente"
+    },
+    "element.text": {
+      "chapter": "elements",
+      "anchor": "element.text",
+      "number": "10.1",
+      "title": "Text und Wert"
+    },
+    "element.text.live": {
+      "chapter": "elements",
+      "anchor": "element.text.live",
+      "number": "10.1.1",
+      "title": "Live Ansicht"
+    },
+    "element.text.design": {
+      "chapter": "elements",
+      "anchor": "element.text.design",
+      "number": "10.1.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.image": {
+      "chapter": "elements",
+      "anchor": "element.image",
+      "number": "10.2",
+      "title": "Bild"
+    },
+    "element.image.live": {
+      "chapter": "elements",
+      "anchor": "element.image.live",
+      "number": "10.2.1",
+      "title": "Live Ansicht"
+    },
+    "element.image.design": {
+      "chapter": "elements",
+      "anchor": "element.image.design",
+      "number": "10.2.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.bmkled": {
+      "chapter": "elements",
+      "anchor": "element.bmkled",
+      "number": "10.3",
+      "title": "BMK LED"
+    },
+    "element.bmkled.live": {
+      "chapter": "elements",
+      "anchor": "element.bmkled.live",
+      "number": "10.3.1",
+      "title": "Live Ansicht"
+    },
+    "element.bmkled.design": {
+      "chapter": "elements",
+      "anchor": "element.bmkled.design",
+      "number": "10.3.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.button": {
+      "chapter": "elements",
+      "anchor": "element.button",
+      "number": "10.4",
+      "title": "Button"
+    },
+    "element.button.live": {
+      "chapter": "elements",
+      "anchor": "element.button.live",
+      "number": "10.4.1",
+      "title": "Live Ansicht"
+    },
+    "element.button.design": {
+      "chapter": "elements",
+      "anchor": "element.button.design",
+      "number": "10.4.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.edit": {
+      "chapter": "elements",
+      "anchor": "element.edit",
+      "number": "10.5",
+      "title": "Edit Feld"
+    },
+    "element.edit.live": {
+      "chapter": "elements",
+      "anchor": "element.edit.live",
+      "number": "10.5.1",
+      "title": "Live Ansicht"
+    },
+    "element.edit.design": {
+      "chapter": "elements",
+      "anchor": "element.edit.design",
+      "number": "10.5.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.progress": {
+      "chapter": "elements",
+      "anchor": "element.progress",
+      "number": "10.6",
+      "title": "Progress Bar"
+    },
+    "element.progress.live": {
+      "chapter": "elements",
+      "anchor": "element.progress.live",
+      "number": "10.6.1",
+      "title": "Live Ansicht"
+    },
+    "element.progress.design": {
+      "chapter": "elements",
+      "anchor": "element.progress.design",
+      "number": "10.6.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.slider": {
+      "chapter": "elements",
+      "anchor": "element.slider",
+      "number": "10.7",
+      "title": "Slider"
+    },
+    "element.slider.live": {
+      "chapter": "elements",
+      "anchor": "element.slider.live",
+      "number": "10.7.1",
+      "title": "Live Ansicht"
+    },
+    "element.slider.design": {
+      "chapter": "elements",
+      "anchor": "element.slider.design",
+      "number": "10.7.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.checkbox": {
+      "chapter": "elements",
+      "anchor": "element.checkbox",
+      "number": "10.8",
+      "title": "Checkbox"
+    },
+    "element.checkbox.live": {
+      "chapter": "elements",
+      "anchor": "element.checkbox.live",
+      "number": "10.8.1",
+      "title": "Live Ansicht"
+    },
+    "element.checkbox.design": {
+      "chapter": "elements",
+      "anchor": "element.checkbox.design",
+      "number": "10.8.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.radiobutton": {
+      "chapter": "elements",
+      "anchor": "element.radiobutton",
+      "number": "10.9",
+      "title": "RadioButton"
+    },
+    "element.radiobutton.live": {
+      "chapter": "elements",
+      "anchor": "element.radiobutton.live",
+      "number": "10.9.1",
+      "title": "Live Ansicht"
+    },
+    "element.radiobutton.design": {
+      "chapter": "elements",
+      "anchor": "element.radiobutton.design",
+      "number": "10.9.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.shape2d": {
+      "chapter": "elements",
+      "anchor": "element.shape2d",
+      "number": "10.10",
+      "title": "2D Fläche"
+    },
+    "element.shape2d.live": {
+      "chapter": "elements",
+      "anchor": "element.shape2d.live",
+      "number": "10.10.1",
+      "title": "Live Ansicht"
+    },
+    "element.shape2d.design": {
+      "chapter": "elements",
+      "anchor": "element.shape2d.design",
+      "number": "10.10.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.shape3d": {
+      "chapter": "elements",
+      "anchor": "element.shape3d",
+      "number": "10.11",
+      "title": "3D Szene"
+    },
+    "element.shape3d.live": {
+      "chapter": "elements",
+      "anchor": "element.shape3d.live",
+      "number": "10.11.1",
+      "title": "Live Ansicht"
+    },
+    "element.shape3d.design": {
+      "chapter": "elements",
+      "anchor": "element.shape3d.design",
+      "number": "10.11.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.list": {
+      "chapter": "elements",
+      "anchor": "element.list",
+      "number": "10.12",
+      "title": "Index Liste"
+    },
+    "element.list.live": {
+      "chapter": "elements",
+      "anchor": "element.list.live",
+      "number": "10.12.1",
+      "title": "Live Ansicht"
+    },
+    "element.list.design": {
+      "chapter": "elements",
+      "anchor": "element.list.design",
+      "number": "10.12.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.table": {
+      "chapter": "elements",
+      "anchor": "element.table",
+      "number": "10.13",
+      "title": "Tabelle"
+    },
+    "element.table.live": {
+      "chapter": "elements",
+      "anchor": "element.table.live",
+      "number": "10.13.1",
+      "title": "Live Ansicht"
+    },
+    "element.table.design": {
+      "chapter": "elements",
+      "anchor": "element.table.design",
+      "number": "10.13.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.structure": {
+      "chapter": "elements",
+      "anchor": "element.structure",
+      "number": "10.14",
+      "title": "Struktur als Baum (1.52.1)"
+    },
+    "element.imagelist": {
+      "chapter": "elements",
+      "anchor": "element.imagelist",
+      "number": "10.15",
+      "title": "ImageList"
+    },
+    "element.imagelist.live": {
+      "chapter": "elements",
+      "anchor": "element.imagelist.live",
+      "number": "10.15.1",
+      "title": "Live Ansicht"
+    },
+    "element.imagelist.design": {
+      "chapter": "elements",
+      "anchor": "element.imagelist.design",
+      "number": "10.15.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.textlist": {
+      "chapter": "elements",
+      "anchor": "element.textlist",
+      "number": "10.16",
+      "title": "TextList"
+    },
+    "element.textlist.live": {
+      "chapter": "elements",
+      "anchor": "element.textlist.live",
+      "number": "10.16.1",
+      "title": "Live Ansicht"
+    },
+    "element.textlist.design": {
+      "chapter": "elements",
+      "anchor": "element.textlist.design",
+      "number": "10.16.2",
+      "title": "Entwurfsansicht"
+    },
+    "element.recipe": {
+      "chapter": "elements",
+      "anchor": "element.recipe",
+      "number": "10.17",
+      "title": "Rezeptur Ansicht"
+    },
+    "element.recipe.live": {
+      "chapter": "elements",
+      "anchor": "element.recipe.live",
+      "number": "10.17.1",
+      "title": "Live Ansicht"
+    },
+    "element.recipe.design": {
+      "chapter": "elements",
+      "anchor": "element.recipe.design",
+      "number": "10.17.2",
+      "title": "Entwurfsansicht"
+    },
+    "elements.aus-den-elementen-eine-maske-zusammenstellen": {
+      "chapter": "elements",
+      "anchor": "elements.aus-den-elementen-eine-maske-zusammenstellen",
+      "number": "10.18",
+      "title": "Aus den Elementen eine Maske zusammenstellen"
+    },
+    "common.geometry": {
+      "chapter": "elements",
+      "anchor": "common.geometry",
+      "number": "10.19",
+      "title": "Elemente bequem platzieren und gemeinsam gestalten (1.52.0)"
+    },
+    "elements.vertiefung-fur-komplexe-elemente": {
+      "chapter": "elements",
+      "anchor": "elements.vertiefung-fur-komplexe-elemente",
+      "number": "10.20",
+      "title": "Vertiefung für komplexe Elemente"
+    },
+    "elements.radiobutton-einen-festen-wert-einmal-schreiben": {
+      "chapter": "elements",
+      "anchor": "elements.radiobutton-einen-festen-wert-einmal-schreiben",
+      "number": "10.21",
+      "title": "RadioButton: einen festen Wert einmal schreiben"
+    },
+    "elements.neue-lehrseiten-direkt-in-der-console": {
+      "chapter": "elements",
+      "anchor": "elements.neue-lehrseiten-direkt-in-der-console",
+      "number": "10.22",
+      "title": "Neue Lehrseiten direkt in der Console"
+    },
+    "common.access": {
+      "chapter": "elements",
+      "anchor": "common.access",
+      "number": "10.23",
+      "title": "Zwei gemeinsame Zugriffsbedingungen"
+    },
+    "elements.anzeigeverbesserungen-in-1-52-3": {
+      "chapter": "elements",
+      "anchor": "elements.anzeigeverbesserungen-in-1-52-3",
+      "number": "10.24",
+      "title": "Anzeigeverbesserungen in 1.52.3"
+    },
+    "elements.radio-led-und-bereiche-1-52-4": {
+      "chapter": "elements",
+      "anchor": "elements.radio-led-und-bereiche-1-52-4",
+      "number": "10.25",
+      "title": "Radio-LED und Bereiche · 1.52.4"
+    },
+    "chapter.button": {
+      "chapter": "button",
+      "anchor": "chapter.button",
+      "number": "11",
+      "title": "Button Schritt für Schritt"
+    },
+    "button.overview": {
+      "chapter": "button",
+      "anchor": "button.overview",
+      "number": "11.1",
+      "title": "Zwei Fragen statt einer langen Eigenschaftsliste"
+    },
+    "button.actions": {
+      "chapter": "button",
+      "anchor": "button.actions",
+      "number": "11.2",
+      "title": "Die Aktionsart bewusst wählen"
+    },
+    "button.variable.set": {
+      "chapter": "button",
+      "anchor": "button.variable.set",
+      "number": "11.3",
+      "title": "Eine Zahl einmal setzen"
+    },
+    "button.variable.operations": {
+      "chapter": "button",
+      "anchor": "button.variable.operations",
+      "number": "11.4",
+      "title": "set, add und subtract unterscheiden"
+    },
+    "button.interaction": {
+      "chapter": "button",
+      "anchor": "button.interaction",
+      "number": "11.5",
+      "title": "Das Tastenverhalten verstehen"
+    },
+    "button.navigate": {
+      "chapter": "button",
+      "anchor": "button.navigate",
+      "number": "11.6",
+      "title": "Navigation: die Taste wechselt die Ansicht"
+    },
+    "button.python": {
+      "chapter": "button",
+      "anchor": "button.python",
+      "number": "11.7",
+      "title": "Python: eine vorhandene Funktion aufrufen"
+    },
+    "button.radio": {
+      "chapter": "button",
+      "anchor": "button.radio",
+      "number": "11.8",
+      "title": "Radio bei Button ist nicht dieselbe Rückmeldung wie RadioButton"
+    },
+    "button.9-prufen-bevor-man-es-als-fertige-maske-zeigt": {
+      "chapter": "button",
+      "anchor": "button.9-prufen-bevor-man-es-als-fertige-maske-zeigt",
+      "number": "11.9",
+      "title": "Prüfen, bevor man es als fertige Maske zeigt"
+    },
+    "chapter.radio-button": {
+      "chapter": "radio-button",
+      "anchor": "chapter.radio-button",
+      "number": "12",
+      "title": "RadioButton Schritt für Schritt"
+    },
+    "radio.overview": {
+      "chapter": "radio-button",
+      "anchor": "radio.overview",
+      "number": "12.1",
+      "title": "Zuerst ohne Bereiche beginnen"
+    },
+    "radio.configure": {
+      "chapter": "radio-button",
+      "anchor": "radio.configure",
+      "number": "12.2",
+      "title": "Dieselbe Funktion im Editor projektieren"
+    },
+    "radio.appearance": {
+      "chapter": "radio-button",
+      "anchor": "radio.appearance",
+      "number": "12.3",
+      "title": "LED-Farbe und Beschriftung trennen"
+    },
+    "radio.range": {
+      "chapter": "radio-button",
+      "anchor": "radio.range",
+      "number": "12.4",
+      "title": "Von einem Punktwert zu einem Bereich"
+    },
+    "radio.range.bindings": {
+      "chapter": "radio-button",
+      "anchor": "radio.range.bindings",
+      "number": "12.5",
+      "title": "Grenzen und Modus über Variablen steuern"
+    },
+    "radio.smoothing": {
+      "chapter": "radio-button",
+      "anchor": "radio.smoothing",
+      "number": "12.6",
+      "title": "Kurze Deaktivierung glätten"
+    },
+    "radio-button.7-wenn-das-ergebnis-uberrascht": {
+      "chapter": "radio-button",
+      "anchor": "radio-button.7-wenn-das-ergebnis-uberrascht",
+      "number": "12.7",
+      "title": "Wenn das Ergebnis überrascht"
+    },
+    "chapter.recipes": {
+      "chapter": "recipes",
+      "anchor": "chapter.recipes",
+      "number": "13",
+      "title": "Rezepturen Schritt für Schritt"
+    },
+    "recipe.overview": {
+      "chapter": "recipes",
+      "anchor": "recipe.overview",
+      "number": "13.1",
+      "title": "Die beiden Rezepturenseiten finden"
+    },
+    "recipe.definition": {
+      "chapter": "recipes",
+      "anchor": "recipe.definition",
+      "number": "13.2",
+      "title": "Eine kleine Definition anlegen"
+    },
+    "recipe.dataset": {
+      "chapter": "recipes",
+      "anchor": "recipe.dataset",
+      "number": "13.3",
+      "title": "Einen Datensatz in der Projektablage speichern"
+    },
+    "recipe.actions": {
+      "chapter": "recipes",
+      "anchor": "recipe.actions",
+      "number": "13.4",
+      "title": "Was die Schaltflächen bedeuten"
+    },
+    "recipe.embed": {
+      "chapter": "recipes",
+      "anchor": "recipe.embed",
+      "number": "13.5",
+      "title": "Eine Rezepturansicht in die eigene Maske einbetten"
+    },
+    "recipes.6-haufige-fragen": {
+      "chapter": "recipes",
+      "anchor": "recipes.6-haufige-fragen",
+      "number": "13.6",
+      "title": "Häufige Fragen"
+    },
+    "chapter.advanced": {
+      "chapter": "advanced",
+      "anchor": "chapter.advanced",
+      "number": "15",
+      "title": "Fortgeschrittene · Tagesplan"
+    },
+    "advanced.dein-ergebnis": {
+      "chapter": "advanced",
+      "anchor": "advanced.dein-ergebnis",
+      "number": "15.1",
+      "title": "Dein Ergebnis"
+    },
+    "advanced.tag-1-verstehen-und-aufbauen": {
+      "chapter": "advanced",
+      "anchor": "advanced.tag-1-verstehen-und-aufbauen",
+      "number": "15.2",
+      "title": "Tag 1: Verstehen und aufbauen"
+    },
+    "advanced.tag-2-fehler-verstehen-und-darstellen": {
+      "chapter": "advanced",
+      "anchor": "advanced.tag-2-fehler-verstehen-und-darstellen",
+      "number": "15.3",
+      "title": "Tag 2: Fehler verstehen und darstellen"
+    },
+    "advanced.arbeitsplatz-vorbereiten": {
+      "chapter": "advanced",
+      "anchor": "advanced.arbeitsplatz-vorbereiten",
+      "number": "15.4",
+      "title": "Arbeitsplatz vorbereiten"
+    },
+    "advanced.abschlussaufgabe": {
+      "chapter": "advanced",
+      "anchor": "advanced.abschlussaufgabe",
+      "number": "15.5",
+      "title": "Abschlussaufgabe"
+    },
+    "advanced.was-der-kurs-nachweist": {
+      "chapter": "advanced",
+      "anchor": "advanced.was-der-kurs-nachweist",
+      "number": "15.6",
+      "title": "Was der Kurs nachweist"
+    },
+    "chapter.advanced-units": {
+      "chapter": "advanced-units",
+      "anchor": "chapter.advanced-units",
+      "number": "16",
+      "title": "Grundtyp & Unit"
+    },
+    "advanced-units.zuerst-die-rollen-lesen": {
+      "chapter": "advanced-units",
+      "anchor": "advanced-units.zuerst-die-rollen-lesen",
+      "number": "16.1",
+      "title": "Zuerst die Rollen lesen"
+    },
+    "advanced-units.werte-benennen-statt-zahlen-verteilen": {
+      "chapter": "advanced-units",
+      "anchor": "advanced-units.werte-benennen-statt-zahlen-verteilen",
+      "number": "16.2",
+      "title": "Werte benennen statt Zahlen verteilen"
+    },
+    "advanced-units.eine-aktion-verknupft-anforderung-und-bestatigung": {
+      "chapter": "advanced-units",
+      "anchor": "advanced-units.eine-aktion-verknupft-anforderung-und-bestatigung",
+      "number": "16.3",
+      "title": "Eine Aktion verknüpft Anforderung und Bestätigung"
+    },
+    "advanced-units.die-unit-ordnet-ein-konkretes-gerat-zu": {
+      "chapter": "advanced-units",
+      "anchor": "advanced-units.die-unit-ordnet-ein-konkretes-gerat-zu",
+      "number": "16.4",
+      "title": "Die Unit ordnet ein konkretes Gerät zu"
+    },
+    "advanced-units.wertrevision-oder-neue-struktur": {
+      "chapter": "advanced-units",
+      "anchor": "advanced-units.wertrevision-oder-neue-struktur",
+      "number": "16.5",
+      "title": "Wertrevision oder neue Struktur?"
+    },
+    "advanced-units.selbstkontrolle": {
+      "chapter": "advanced-units",
+      "anchor": "advanced-units.selbstkontrolle",
+      "number": "16.6",
+      "title": "Selbstkontrolle"
+    },
+    "chapter.advanced-chain": {
+      "chapter": "advanced-chain",
+      "anchor": "chapter.advanced-chain",
+      "number": "17",
+      "title": "Eine Schrittkette aufbauen"
+    },
+    "advanced-chain.das-zielbild-lesen": {
+      "chapter": "advanced-chain",
+      "anchor": "advanced-chain.das-zielbild-lesen",
+      "number": "17.1",
+      "title": "Das Zielbild lesen"
+    },
+    "advanced-chain.die-eigene-kopie-vorbereiten": {
+      "chapter": "advanced-chain",
+      "anchor": "advanced-chain.die-eigene-kopie-vorbereiten",
+      "number": "17.2",
+      "title": "Die eigene Kopie vorbereiten"
+    },
+    "advanced-chain.eine-ausdruckliche-bedingung-einstellen": {
+      "chapter": "advanced-chain",
+      "anchor": "advanced-chain.eine-ausdruckliche-bedingung-einstellen",
+      "number": "17.3",
+      "title": "Eine ausdrückliche Bedingung einstellen"
+    },
+    "advanced-chain.zielbestatigung-ist-ein-vergleich": {
+      "chapter": "advanced-chain",
+      "anchor": "advanced-chain.zielbestatigung-ist-ein-vergleich",
+      "number": "17.4",
+      "title": "Zielbestätigung ist ein Vergleich"
+    },
+    "advanced-chain.parallelitat-erst-nach-dem-einfachen-lauf": {
+      "chapter": "advanced-chain",
+      "anchor": "advanced-chain.parallelitat-erst-nach-dem-einfachen-lauf",
+      "number": "17.5",
+      "title": "Parallelität erst nach dem einfachen Lauf"
+    },
+    "advanced-chain.selbstkontrolle": {
+      "chapter": "advanced-chain",
+      "anchor": "advanced-chain.selbstkontrolle",
+      "number": "17.6",
+      "title": "Selbstkontrolle"
+    },
+    "chapter.advanced-call": {
+      "chapter": "advanced-call",
+      "anchor": "chapter.advanced-call",
+      "number": "18",
+      "title": "CALL SK · AUTO & HAND"
+    },
+    "advanced-call.unit-aktion-und-uberwachung-wahlen": {
+      "chapter": "advanced-call",
+      "anchor": "advanced-call.unit-aktion-und-uberwachung-wahlen",
+      "number": "18.1",
+      "title": "Unit, Aktion und Überwachung wählen"
+    },
+    "advanced-call.technische-details-nur-lesen": {
+      "chapter": "advanced-call",
+      "anchor": "advanced-call.technische-details-nur-lesen",
+      "number": "18.2",
+      "title": "Technische Details nur lesen"
+    },
+    "advanced-call.auto-vorbereiten": {
+      "chapter": "advanced-call",
+      "anchor": "advanced-call.auto-vorbereiten",
+      "number": "18.3",
+      "title": "AUTO vorbereiten"
+    },
+    "advanced-call.hand-braucht-bewusste-betatigung": {
+      "chapter": "advanced-call",
+      "anchor": "advanced-call.hand-braucht-bewusste-betatigung",
+      "number": "18.4",
+      "title": "HAND braucht bewusste Betätigung"
+    },
+    "advanced-call.selbstkontrolle": {
+      "chapter": "advanced-call",
+      "anchor": "advanced-call.selbstkontrolle",
+      "number": "18.5",
+      "title": "Selbstkontrolle"
+    },
+    "chapter.advanced-diagnostics": {
+      "chapter": "advanced-diagnostics",
+      "anchor": "chapter.advanced-diagnostics",
+      "number": "19",
+      "title": "Diagnose & Wiederanlauf"
+    },
+    "advanced-diagnostics.erst-die-ursache-lesen": {
+      "chapter": "advanced-diagnostics",
+      "anchor": "advanced-diagnostics.erst-die-ursache-lesen",
+      "number": "19.1",
+      "title": "Erst die Ursache lesen"
+    },
+    "advanced-diagnostics.einen-timeout-absichtlich-erzeugen": {
+      "chapter": "advanced-diagnostics",
+      "anchor": "advanced-diagnostics.einen-timeout-absichtlich-erzeugen",
+      "number": "19.2",
+      "title": "Einen Timeout absichtlich erzeugen"
+    },
+    "advanced-diagnostics.am-gehaltenen-schritt-quittieren": {
+      "chapter": "advanced-diagnostics",
+      "anchor": "advanced-diagnostics.am-gehaltenen-schritt-quittieren",
+      "number": "19.3",
+      "title": "Am gehaltenen Schritt quittieren"
+    },
+    "advanced-diagnostics.das-prufblatt-ausfullen": {
+      "chapter": "advanced-diagnostics",
+      "anchor": "advanced-diagnostics.das-prufblatt-ausfullen",
+      "number": "19.4",
+      "title": "Das Prüfblatt ausfüllen"
+    },
+    "advanced-diagnostics.partnerubung": {
+      "chapter": "advanced-diagnostics",
+      "anchor": "advanced-diagnostics.partnerubung",
+      "number": "19.5",
+      "title": "Partnerübung"
+    },
+    "chapter.advanced-station": {
+      "chapter": "advanced-station",
+      "anchor": "chapter.advanced-station",
+      "number": "20",
+      "title": "Verbindung & Transfer prüfen"
+    },
+    "advanced-station.das-richtige-dnc-profil-wahlen": {
+      "chapter": "advanced-station",
+      "anchor": "advanced-station.das-richtige-dnc-profil-wahlen",
+      "number": "20.1",
+      "title": "Das richtige DNC-Profil wählen"
+    },
+    "advanced-station.gespeicherten-stand-ubertragen": {
+      "chapter": "advanced-station",
+      "anchor": "advanced-station.gespeicherten-stand-ubertragen",
+      "number": "20.2",
+      "title": "Gespeicherten Stand übertragen"
+    },
+    "advanced-station.was-ein-nachweis-jeweils-bedeutet": {
+      "chapter": "advanced-station",
+      "anchor": "advanced-station.was-ein-nachweis-jeweils-bedeutet",
+      "number": "20.3",
+      "title": "Was ein Nachweis jeweils bedeutet"
+    },
+    "advanced-station.partnerkontrolle": {
+      "chapter": "advanced-station",
+      "anchor": "advanced-station.partnerkontrolle",
+      "number": "20.4",
+      "title": "Partnerkontrolle"
+    },
+    "chapter.advanced-visualizers": {
+      "chapter": "advanced-visualizers",
+      "anchor": "chapter.advanced-visualizers",
+      "number": "21",
+      "title": "Unit-Taste & Ablaufanzeigen"
+    },
+    "advanced-visualizers.unit-aktion-zuerst-die-live-ansicht": {
+      "chapter": "advanced-visualizers",
+      "anchor": "advanced-visualizers.unit-aktion-zuerst-die-live-ansicht",
+      "number": "21.1",
+      "title": "Unit-Aktion: zuerst die Live-Ansicht"
+    },
+    "advanced-visualizers.danach-im-editor-zuordnen": {
+      "chapter": "advanced-visualizers",
+      "anchor": "advanced-visualizers.danach-im-editor-zuordnen",
+      "number": "21.1.1",
+      "title": "Danach im Editor zuordnen"
+    },
+    "element.sequence": {
+      "chapter": "advanced-visualizers",
+      "anchor": "element.sequence",
+      "number": "21.2",
+      "title": "Sequence: eine feste Kette anzeigen"
+    },
+    "advanced-visualizers.so-entsteht-diese-ansicht": {
+      "chapter": "advanced-visualizers",
+      "anchor": "advanced-visualizers.so-entsteht-diese-ansicht",
+      "number": "21.2.1",
+      "title": "So entsteht diese Ansicht"
+    },
+    "element.sequenceviewer": {
+      "chapter": "advanced-visualizers",
+      "anchor": "element.sequenceviewer",
+      "number": "21.3",
+      "title": "Sequence Viewer: den Ablauf auswählen"
+    },
+    "advanced-visualizers.den-katalog-projektieren": {
+      "chapter": "advanced-visualizers",
+      "anchor": "advanced-visualizers.den-katalog-projektieren",
+      "number": "21.3.1",
+      "title": "Den Katalog projektieren"
+    },
+    "advanced-visualizers.welches-element-passt": {
+      "chapter": "advanced-visualizers",
+      "anchor": "advanced-visualizers.welches-element-passt",
+      "number": "21.4",
+      "title": "Welches Element passt?"
+    },
+    "advanced-visualizers.abschlusskontrolle": {
+      "chapter": "advanced-visualizers",
+      "anchor": "advanced-visualizers.abschlusskontrolle",
+      "number": "21.5",
+      "title": "Abschlusskontrolle"
+    },
+    "chapter.quickguide": {
+      "chapter": "quickguide",
+      "anchor": "chapter.quickguide",
+      "number": "22",
+      "title": "CALL SK Kurzbedienung"
+    },
+    "quickguide.aufruf-einfugen-und-ubernehmen": {
+      "chapter": "quickguide",
+      "anchor": "quickguide.aufruf-einfugen-und-ubernehmen",
+      "number": "22.1",
+      "title": "Aufruf einfügen und übernehmen"
+    },
+    "quickguide.lokale-testfreigaben-einstellen": {
+      "chapter": "quickguide",
+      "anchor": "quickguide.lokale-testfreigaben-einstellen",
+      "number": "22.2",
+      "title": "Lokale Testfreigaben einstellen"
+    },
+    "quickguide.zielruckmeldung-testen": {
+      "chapter": "quickguide",
+      "anchor": "quickguide.zielruckmeldung-testen",
+      "number": "22.3",
+      "title": "Zielrückmeldung testen"
+    },
+    "quickguide.anzeige-und-fehler-verstehen": {
+      "chapter": "quickguide",
+      "anchor": "quickguide.anzeige-und-fehler-verstehen",
+      "number": "22.4",
+      "title": "Anzeige und Fehler verstehen"
+    },
+    "chapter.access-1500": {
+      "chapter": "access-1500",
+      "anchor": "chapter.access-1500",
+      "number": "24",
+      "title": "1.50.0 · Konsolen & Zugriffsrechte"
+    },
+    "access-1500.drei-konsolen-eine-quelle": {
+      "chapter": "access-1500",
+      "anchor": "access-1500.drei-konsolen-eine-quelle",
+      "number": "24.1",
+      "title": "Drei Konsolen, eine Quelle"
+    },
+    "access-1500.hidden-und-enabled-je-modul-oder-seite": {
+      "chapter": "access-1500",
+      "anchor": "access-1500.hidden-und-enabled-je-modul-oder-seite",
+      "number": "24.2",
+      "title": "Hidden und Enabled je Modul oder Seite"
+    },
+    "access-1500.benannte-stufen-von-0-bis-5": {
+      "chapter": "access-1500",
+      "anchor": "access-1500.benannte-stufen-von-0-bis-5",
+      "number": "24.3",
+      "title": "Benannte Stufen von 0 bis 5"
+    },
+    "access-1500.profile-im-pc-live-vergleichen": {
+      "chapter": "access-1500",
+      "anchor": "access-1500.profile-im-pc-live-vergleichen",
+      "number": "24.4",
+      "title": "Profile im PC Live vergleichen"
+    },
+    "access-1500.explorer-und-cfg-zentral-einstellen": {
+      "chapter": "access-1500",
+      "anchor": "access-1500.explorer-und-cfg-zentral-einstellen",
+      "number": "24.5",
+      "title": "Explorer und CFG zentral einstellen"
+    },
+    "chapter.transfer-1500": {
+      "chapter": "transfer-1500",
+      "anchor": "chapter.transfer-1500",
+      "number": "25",
+      "title": "Vom Editor auf die TNC"
+    },
+    "transfer-1500.vorbereiten-und-vergleichen": {
+      "chapter": "transfer-1500",
+      "anchor": "transfer-1500.vorbereiten-und-vergleichen",
+      "number": "25.1",
+      "title": "Vorbereiten und vergleichen"
+    },
+    "transfer-1500.das-konkrete-paket-ubernehmen": {
+      "chapter": "transfer-1500",
+      "anchor": "transfer-1500.das-konkrete-paket-ubernehmen",
+      "number": "25.2",
+      "title": "Das konkrete Paket übernehmen"
+    },
+    "transfer-1500.fehler-verstandlich-eingrenzen": {
+      "chapter": "transfer-1500",
+      "anchor": "transfer-1500.fehler-verstandlich-eingrenzen",
+      "number": "25.3",
+      "title": "Fehler verständlich eingrenzen"
+    },
+    "transfer-1500.kurze-videodemonstration": {
+      "chapter": "transfer-1500",
+      "anchor": "transfer-1500.kurze-videodemonstration",
+      "number": "25.4",
+      "title": "Kurze Videodemonstration"
+    },
+    "chapter.pool-1500": {
+      "chapter": "pool-1500",
+      "anchor": "chapter.pool-1500",
+      "number": "26",
+      "title": "AppPool · veröffentlichen & importieren"
+    },
+    "pool-1500.apps-finden-und-ihren-status-erkennen": {
+      "chapter": "pool-1500",
+      "anchor": "pool-1500.apps-finden-und-ihren-status-erkennen",
+      "number": "26.1",
+      "title": "Apps finden und ihren Status erkennen"
+    },
+    "pool-1500.bilder-funktionen-und-dokumentation-ansehen": {
+      "chapter": "pool-1500",
+      "anchor": "pool-1500.bilder-funktionen-und-dokumentation-ansehen",
+      "number": "26.2",
+      "title": "Bilder, Funktionen und Dokumentation ansehen"
+    },
+    "pool-1500.gemeinsame-bewertungen-und-kommentare": {
+      "chapter": "pool-1500",
+      "anchor": "pool-1500.gemeinsame-bewertungen-und-kommentare",
+      "number": "26.3",
+      "title": "Gemeinsame Bewertungen und Kommentare"
+    },
+    "pool-1500.eigentumer-verwalten-gemeinsame-app-veroffentlichungen": {
+      "chapter": "pool-1500",
+      "anchor": "pool-1500.eigentumer-verwalten-gemeinsame-app-veroffentlichungen",
+      "number": "26.4",
+      "title": "Eigentümer verwalten gemeinsame App-Veröffentlichungen"
+    },
+    "pool-1500.vom-eigenen-projekt-in-einen-pool": {
+      "chapter": "pool-1500",
+      "anchor": "pool-1500.vom-eigenen-projekt-in-einen-pool",
+      "number": "26.5",
+      "title": "Vom eigenen Projekt in einen Pool"
+    },
+    "pool-1500.ohne-github-zip-per-e-mail-oder-usb-austauschen": {
+      "chapter": "pool-1500",
+      "anchor": "pool-1500.ohne-github-zip-per-e-mail-oder-usb-austauschen",
+      "number": "26.6",
+      "title": "Ohne GitHub: ZIP per E-Mail oder USB austauschen"
+    },
+    "pool-1500.aus-dem-pool-ins-eigene-projekt": {
+      "chapter": "pool-1500",
+      "anchor": "pool-1500.aus-dem-pool-ins-eigene-projekt",
+      "number": "26.7",
+      "title": "Aus dem Pool ins eigene Projekt"
+    },
+    "pool-1500.aus-dem-projekt-oder-aus-der-bibliothek-entfernen": {
+      "chapter": "pool-1500",
+      "anchor": "pool-1500.aus-dem-projekt-oder-aus-der-bibliothek-entfernen",
+      "number": "26.8",
+      "title": "Aus dem Projekt oder aus der Bibliothek entfernen"
+    },
+    "pool-1500.gemeinsamer-apppool-heutiger-stand-und-nachster-schritt": {
+      "chapter": "pool-1500",
+      "anchor": "pool-1500.gemeinsamer-apppool-heutiger-stand-und-nachster-schritt",
+      "number": "26.9",
+      "title": "Gemeinsamer AppPool: heutiger Stand und nächster Schritt"
+    },
+    "chapter.cfg-1500": {
+      "chapter": "cfg-1500",
+      "anchor": "chapter.cfg-1500",
+      "number": "27",
+      "title": "CFG · Vollkatalog & Rezepturvorlagen"
+    },
+    "cfg-1500.einmaliger-vollkatalog-auf-der-vm": {
+      "chapter": "cfg-1500",
+      "anchor": "cfg-1500.einmaliger-vollkatalog-auf-der-vm",
+      "number": "27.1",
+      "title": "Einmaliger Vollkatalog auf der VM"
+    },
+    "cfg-1500.ressourcen-und-vollstandigkeit-bewerten": {
+      "chapter": "cfg-1500",
+      "anchor": "cfg-1500.ressourcen-und-vollstandigkeit-bewerten",
+      "number": "27.2",
+      "title": "Ressourcen und Vollständigkeit bewerten"
+    },
+    "cfg-1500.im-katalog-suchen-und-aktuelle-werte-offnen": {
+      "chapter": "cfg-1500",
+      "anchor": "cfg-1500.im-katalog-suchen-und-aktuelle-werte-offnen",
+      "number": "27.3",
+      "title": "Im Katalog suchen und aktuelle Werte öffnen"
+    },
+    "cfg-1500.von-der-parameterliste-zur-rezepturstruktur": {
+      "chapter": "cfg-1500",
+      "anchor": "cfg-1500.von-der-parameterliste-zur-rezepturstruktur",
+      "number": "27.4",
+      "title": "Von der Parameterliste zur Rezepturstruktur"
+    },
+    "chapter.trend-1500": {
+      "chapter": "trend-1500",
+      "anchor": "chapter.trend-1500",
+      "number": "28",
+      "title": "Trend-/XY-Diagramm · Aufnahme & Ansicht"
+    },
+    "trend-1500.das-ergebnis-zuerst-vakuum-spannstelle": {
+      "chapter": "trend-1500",
+      "anchor": "trend-1500.das-ergebnis-zuerst-vakuum-spannstelle",
+      "number": "28.1",
+      "title": "Das Ergebnis zuerst: Vakuum-Spannstelle"
+    },
+    "trend-1500.so-liest-du-die-aufnahme": {
+      "chapter": "trend-1500",
+      "anchor": "trend-1500.so-liest-du-die-aufnahme",
+      "number": "28.1.1",
+      "title": "So liest du die Aufnahme"
+    },
+    "element.trend": {
+      "chapter": "trend-1500",
+      "anchor": "element.trend",
+      "number": "28.2",
+      "title": "Einen Trend im QML Editor vorbereiten"
+    },
+    "trend.channel": {
+      "chapter": "trend-1500",
+      "anchor": "trend.channel",
+      "number": "28.2.1",
+      "title": "Kanal und Messquelle auswählen"
+    },
+    "trend-1500.anzeige-und-aufzeichnung-an-einem-ort": {
+      "chapter": "trend-1500",
+      "anchor": "trend-1500.anzeige-und-aufzeichnung-an-einem-ort",
+      "number": "28.2.2",
+      "title": "Anzeige und Aufzeichnung an einem Ort"
+    },
+    "trend-1500.farbige-zonen-und-eine-sollwertlinie": {
+      "chapter": "trend-1500",
+      "anchor": "trend-1500.farbige-zonen-und-eine-sollwertlinie",
+      "number": "28.3",
+      "title": "Farbige Zonen und eine Sollwertlinie"
+    },
+    "trend.recording": {
+      "chapter": "trend-1500",
+      "anchor": "trend.recording",
+      "number": "28.4",
+      "title": "Aufnahme und Ansicht unterscheiden"
+    },
+    "trend-1500.einen-ausschnitt-mit-dem-cursor-untersuchen": {
+      "chapter": "trend-1500",
+      "anchor": "trend-1500.einen-ausschnitt-mit-dem-cursor-untersuchen",
+      "number": "28.5",
+      "title": "Einen Ausschnitt mit dem Cursor untersuchen"
+    },
+    "trend-1500.xy-und-optionale-aufnahmebefehle": {
+      "chapter": "trend-1500",
+      "anchor": "trend-1500.xy-und-optionale-aufnahmebefehle",
+      "number": "28.6",
+      "title": "XY und optionale Aufnahmebefehle"
+    },
+    "trend-1500.optional-dateiprotokoll-als-minutenring": {
+      "chapter": "trend-1500",
+      "anchor": "trend-1500.optional-dateiprotokoll-als-minutenring",
+      "number": "28.7",
+      "title": "Optional: Dateiprotokoll als Minutenring"
+    },
+    "trend-1500.lesbare-qml-konfiguration-1-52-0": {
+      "chapter": "trend-1500",
+      "anchor": "trend-1500.lesbare-qml-konfiguration-1-52-0",
+      "number": "28.8",
+      "title": "Lesbare QML-Konfiguration (1.52.0)"
+    },
+    "trend.smoothing": {
+      "chapter": "trend-1500",
+      "anchor": "trend.smoothing",
+      "number": "28.9",
+      "title": "Kurze Sensoraussetzer bewusst überbrücken · 1.52.4"
+    },
+    "trend-1500.glattung-bewusst-prufen": {
+      "chapter": "trend-1500",
+      "anchor": "trend-1500.glattung-bewusst-prufen",
+      "number": "28.10",
+      "title": "Glättung bewusst prüfen"
+    },
+    "chapter.overview": {
+      "chapter": "overview",
+      "anchor": "chapter.overview",
+      "number": "29",
+      "title": "Kurs & Vorbereitung"
+    },
+    "overview.erganzungen-1-50-0": {
+      "chapter": "overview",
+      "anchor": "overview.erganzungen-1-50-0",
+      "number": "29.1",
+      "title": "Ergänzungen 1.50.0"
+    },
+    "overview.ablage-und-trennung-von-der-konsole": {
+      "chapter": "overview",
+      "anchor": "overview.ablage-und-trennung-von-der-konsole",
+      "number": "29.2",
+      "title": "Ablage und Trennung von der Konsole"
+    },
+    "overview.lernweg-uber-vier-tage": {
+      "chapter": "overview",
+      "anchor": "overview.lernweg-uber-vier-tage",
+      "number": "29.3",
+      "title": "Lernweg über vier Tage"
+    },
+    "overview.bildunterlagen-fur-basic": {
+      "chapter": "overview",
+      "anchor": "overview.bildunterlagen-fur-basic",
+      "number": "29.4",
+      "title": "Bildunterlagen für Basic"
+    },
+    "overview.die-werkzeuge-in-einem-blick": {
+      "chapter": "overview",
+      "anchor": "overview.die-werkzeuge-in-einem-blick",
+      "number": "29.5",
+      "title": "Die Werkzeuge in einem Blick"
+    },
+    "overview.kurs-vorbereiten": {
+      "chapter": "overview",
+      "anchor": "overview.kurs-vorbereiten",
+      "number": "29.6",
+      "title": "Kurs vorbereiten"
+    },
+    "overview.was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird": {
+      "chapter": "overview",
+      "anchor": "overview.was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird",
+      "number": "29.7",
+      "title": "Was in dieser Kursfassung noch nicht als fertig gelehrt wird"
+    },
+    "chapter.manager-installation": {
+      "chapter": "manager-installation",
+      "anchor": "chapter.manager-installation",
+      "number": "31",
+      "title": "Anhang A · Manager installieren und starten"
+    },
+    "manager-installation.das-erhaltene-paket-vollstandig-entpacken": {
+      "chapter": "manager-installation",
+      "anchor": "manager-installation.das-erhaltene-paket-vollstandig-entpacken",
+      "number": "31.1",
+      "title": "Das erhaltene Paket vollständig entpacken"
+    },
+    "manager-installation.den-ersten-start-erkennen": {
+      "chapter": "manager-installation",
+      "anchor": "manager-installation.den-ersten-start-erkennen",
+      "number": "31.2",
+      "title": "Den ersten Start erkennen"
+    },
+    "manager-installation.nach-der-aktivierung": {
+      "chapter": "manager-installation",
+      "anchor": "manager-installation.nach-der-aktivierung",
+      "number": "31.3",
+      "title": "Nach der Aktivierung"
+    },
+    "manager-installation.wenn-das-fenster-nicht-erscheint": {
+      "chapter": "manager-installation",
+      "anchor": "manager-installation.wenn-das-fenster-nicht-erscheint",
+      "number": "31.4",
+      "title": "Wenn das Fenster nicht erscheint"
+    },
+    "manager-installation.programmupdate-auf-diesem-arbeitsplatz": {
+      "chapter": "manager-installation",
+      "anchor": "manager-installation.programmupdate-auf-diesem-arbeitsplatz",
+      "number": "31.5",
+      "title": "Programmupdate auf diesem Arbeitsplatz"
+    },
+    "manager-installation.erster-wechsel-von-einem-alteren-piloten": {
+      "chapter": "manager-installation",
+      "anchor": "manager-installation.erster-wechsel-von-einem-alteren-piloten",
+      "number": "31.5.1",
+      "title": "Erster Wechsel von einem älteren Piloten"
+    },
+    "manager-installation.wenn-windows-den-updatehelfer-blockiert": {
+      "chapter": "manager-installation",
+      "anchor": "manager-installation.wenn-windows-den-updatehelfer-blockiert",
+      "number": "31.5.2",
+      "title": "Wenn Windows den Updatehelfer blockiert"
+    },
+    "chapter.manager-activation": {
+      "chapter": "manager-activation",
+      "anchor": "chapter.manager-activation",
+      "number": "32",
+      "title": "Anhang B · Arbeitsplatz aktivieren"
+    },
+    "manager-activation.aktivierung-offnen": {
+      "chapter": "manager-activation",
+      "anchor": "manager-activation.aktivierung-offnen",
+      "number": "32.1",
+      "title": "Aktivierung öffnen"
+    },
+    "manager-activation.antrag-speichern-und-ubergeben": {
+      "chapter": "manager-activation",
+      "anchor": "manager-activation.antrag-speichern-und-ubergeben",
+      "number": "32.2",
+      "title": "Antrag speichern und übergeben"
+    },
+    "manager-activation.die-erhaltene-lizenz-importieren": {
+      "chapter": "manager-activation",
+      "anchor": "manager-activation.die-erhaltene-lizenz-importieren",
+      "number": "32.3",
+      "title": "Die erhaltene Lizenz importieren"
+    },
+    "manager-activation.antrag-und-lizenz-auseinanderhalten": {
+      "chapter": "manager-activation",
+      "anchor": "manager-activation.antrag-und-lizenz-auseinanderhalten",
+      "number": "32.4",
+      "title": "Antrag und Lizenz auseinanderhalten"
+    },
+    "manager-activation.wenn-die-werkzeuge-gesperrt-bleiben": {
+      "chapter": "manager-activation",
+      "anchor": "manager-activation.wenn-die-werkzeuge-gesperrt-bleiben",
+      "number": "32.5",
+      "title": "Wenn die Werkzeuge gesperrt bleiben"
+    },
+    "chapter.manager-project": {
+      "chapter": "manager-project",
+      "anchor": "chapter.manager-project",
+      "number": "33",
+      "title": "Anhang C · Projekt wählen und beginnen"
+    },
+    "manager-project.ein-vorhandenes-projekt-offnen": {
+      "chapter": "manager-project",
+      "anchor": "manager-project.ein-vorhandenes-projekt-offnen",
+      "number": "33.1",
+      "title": "Ein vorhandenes Projekt öffnen"
+    },
+    "manager-project.wann-die-ordnerfrage-erscheint": {
+      "chapter": "manager-project",
+      "anchor": "manager-project.wann-die-ordnerfrage-erscheint",
+      "number": "33.2",
+      "title": "Wann die Ordnerfrage erscheint"
+    },
+    "manager-project.der-interface-editor-zeigt-die-vorhandenen-module": {
+      "chapter": "manager-project",
+      "anchor": "manager-project.der-interface-editor-zeigt-die-vorhandenen-module",
+      "number": "33.3",
+      "title": "Der Interface Editor zeigt die vorhandenen Module"
+    },
+    "manager-project.ohne-vorhandenes-projekt-beginnen": {
+      "chapter": "manager-project",
+      "anchor": "manager-project.ohne-vorhandenes-projekt-beginnen",
+      "number": "33.4",
+      "title": "Ohne vorhandenes Projekt beginnen"
+    },
+    "manager-project.dnc-erst-als-eigenen-schritt-einrichten": {
+      "chapter": "manager-project",
+      "anchor": "manager-project.dnc-erst-als-eigenen-schritt-einrichten",
+      "number": "33.5",
+      "title": "DNC erst als eigenen Schritt einrichten"
+    }
+  }
+}

@@ -82,6 +82,36 @@ Der Status steht unter Settings → Pages beziehungsweise Actions.
 
 ## Aufbau und Pflege
 
+### Nummerierte Artikel und Editor-Kontexthilfe · 1.54.0
+
+`content/catalog.de.json` bestimmt die Reihenfolge und ausdrücklich vergebenen
+Kapitelnummern. Das Einfügen oder Verschieben eines Kapitels nummeriert andere
+Kapitel nicht automatisch um. Übersicht und interaktive Lernmodelle tragen eine
+Menünummer; nur die eigentlichen Markdown-Kursartikel besitzen Abschnittsnummern.
+Die Artikel-IDs bleiben davon unabhängig. Bei einer umbenannten Überschrift
+deren `source` im Katalog anpassen und die bestehende `id` erhalten. Neue
+Überschriften benötigen einen eigenen Eintrag. Der Build prüft fehlende und
+doppelte IDs; die bisherigen Überschriftenanker bleiben als direkte Ziele erhalten.
+Menü, Inhaltsverzeichnis, Überschriften und Nummernsuche verwenden denselben Stand.
+
+`npm run build:content` erzeugt zusätzlich `training-help.de.json`. Für die
+bewusste Übergabe an einen Editor-Checkout verwenden:
+
+```powershell
+node tools/build-content.cjs --export-editor=D:/Pfad/Zum/Editor/Tools/Docs
+```
+
+Der Export enthält ausschließlich öffentliche Artikelziele mit Nummer und Titel.
+Die Editorhilfe liest diese Datei lokal und öffnet erst beim Klick die Website.
+Ohne Internet bleiben die kurze Eigenschaftserklärung und das mitgelieferte
+Handbuch verfügbar. Ein Browserstart bestätigt keine erreichbare Website.
+Die nummerierten neuen Artikel sind bis zur getrennten Veröffentlichung nur
+im RC-Checkout erreichbar; ein Export veröffentlicht nichts.
+
+`npm test` prüft Katalog, Nummern, alte und neue Linkziele, den Hilfeexport sowie
+die Nummernsuche. Eine native Editorprüfung und eine Browser-Sichtprüfung kommen
+als eigene Nachweise hinzu.
+
 - `index.html`: Seitengerüst und Kursnavigation.
 - `styles.css`: zurückhaltende, responsive Darstellung.
 - `app.js`: Navigation, Bildvergrößerung und lokale Lernmodelle.

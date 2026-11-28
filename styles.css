@@ -19,3 +19,15 @@
 @media(max-width:600px){.concept-workspace{padding:10px}.concept-console{padding:10px}.concept-navigation{flex-direction:column;align-items:stretch;gap:10px}.concept-nav-controls select{flex:1;max-width:none}.concept-content{gap:8px;padding-top:18px}.concept-elements{grid-template-columns:1fr;gap:7px;margin-top:12px}.concept-elements>div{padding:8px;gap:3px}.concept-elements small,.concept-elements span{font-size:9px}.concept-elements svg{height:22px}.concept-sheet{padding:9px}.concept-page{padding:9px}.concept-sheet>header,.concept-page-heading{align-items:flex-start;flex-direction:column;gap:3px}.concept-pair{flex-direction:column;align-items:stretch;gap:9px}.concept-pair>b{align-self:center;transform:rotate(90deg)}.concept-file-tree{padding:12px}.concept-tree-children{padding-left:9px;margin-left:6px}.concept-file-tree summary small{display:block}.concept-file-tree ul{padding-left:9px}.concept-file-tree:fullscreen{padding:16px}.concept-file-tree:fullscreen .concept-tree-columns{grid-template-columns:1fr}}
 /* Im Präsentationsbild bleiben auch die unteren Projektordner im Blick. */
 .concept-file-tree:fullscreen details{margin:3px 0}.concept-file-tree:fullscreen summary{padding:3px;line-height:1.3}.concept-file-tree:fullscreen li{padding:3px 6px;line-height:1.3}.concept-file-tree:fullscreen .concept-tree-columns{margin-top:16px}.concept-file-tree:fullscreen .concept-system{margin-top:14px}.concept-file-tree:fullscreen .concept-tree-note{margin:10px 0 0}
+
+/* Nummerierte Schulungsnavigation 1.54 */
+.article-number{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:600}
+.nav-number{width:2.2em;flex-shrink:0;font-variant-numeric:tabular-nums}
+.article-alias{display:block;scroll-margin-top:90px}
+.prose h1[id],.prose h2[id],.prose h3[id],.prose h4[id]{scroll-margin-top:90px}
+.contents li.contents-level-3{padding-left:16px}
+.contents li.contents-level-4{padding-left:32px}
+.search-results{font-size:12px;margin-bottom:16px}
+.search-results ul{list-style:none;padding:0;max-height:40vh;overflow:auto}
+.search-results li a{display:block;color:#e6eae7;padding:7px 4px;border-bottom:1px solid #59655d;line-height:1.4}
+.search-results p{color:#bac5be;font-size:11px}

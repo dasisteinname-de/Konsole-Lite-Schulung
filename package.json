@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "description": "Public training website; this flag prevents accidental npm publication.",
-  "scripts": { "build:content": "node tools/build-content.cjs" },
+  "scripts": {
+    "build:content": "node tools/build-content.cjs",
+    "test": "node --test tools/tests/*.test.cjs"
+  },
   "devDependencies": { "marked": "17.0.5" },
   "engines": { "node": ">=20" }
 }

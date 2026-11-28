@@ -6,7 +6,9 @@
   const dialog = document.querySelector('#image-dialog');
   const chapters = window.COURSE || {};
   const titles = { start: 'Übersicht', 'navigation-lab': 'Konsolenbedienung ausprobieren', 'bmk-lab': 'BMK selbst ausprobieren', 'sequence-lab': 'Eine Schrittkette verstehen', reference: 'Begriffe & Grenzen' };
-  const ordered = ['concept', 'interface-editor', 'plc-interface', 'basic', 'orientation', 'project', 'bmk', 'elements', 'button', 'radio-button', 'recipes', 'advanced', 'advanced-units', 'advanced-chain', 'advanced-call', 'advanced-diagnostics', 'advanced-station', 'advanced-visualizers', 'access-1500', 'transfer-1500', 'pool-1500', 'cfg-1500', 'trend-1500', 'quickguide', 'manager-installation', 'manager-activation', 'manager-project'];
+  const navigation = window.COURSE_NAV || [];
+  const ordered = navigation.map(entry => entry.id);
+  const chapterLabel = id => { const entry = navigation.find(item => item.id === id); return entry ? `${entry.number} ${entry.title}` : (chapters[id]?.title || titles[id]); };
   let cleanup = () => {};
   const escape = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const readProgress = () => { try { return JSON.parse(localStorage.getItem('konsole-training-read') || '{}'); } catch { return {}; } };
@@ -16,13 +18,13 @@
     const read = !!readProgress()[id];
     const next = ordered[ordered.indexOf(id) + 1];
     const endLink = id.startsWith('manager-') ? '<a href="#/manager-installation">Zum Manager-Anhang</a>' : '<a href="#/sequence-lab">Zum Ablauf-Lernmodell →</a>';
-    const group = id.startsWith('manager-') ? 'Anhang' : id.endsWith('-1500') ? '1.50.0' : id.startsWith('advanced') || id === 'quickguide' ? 'Fortgeschrittene' : id === 'overview' ? 'Nachschlagen' : 'Basic';
-    main.innerHTML = `<div class="chapter-toolbar"><span>${group} / ${escape(item.title)}</span><button class="complete-button" aria-pressed="${read}" id="mark-read">${read ? '✓ Als gelesen markiert' : 'Kapitel als gelesen markieren'}</button></div><article class="prose">${item.html}</article><div class="chapter-next"><a href="#/start">← Zum Lernweg</a>${next ? `<a class="button" href="#/${next}">Weiter: ${escape(chapters[next].title)} →</a>` : endLink}</div>`;
+    const group = item.group;
+    main.innerHTML = `<div class="chapter-toolbar"><span>${group} / ${escape(chapterLabel(id))}</span><button class="complete-button" aria-pressed="${read}" id="mark-read">${read ? '✓ Als gelesen markiert' : 'Kapitel als gelesen markieren'}</button></div><article class="prose">${item.html}</article><div class="chapter-next"><a href="#/start">← Zum Lernweg</a>${next ? `<a class="button" href="#/${next}">Weiter: ${escape(chapterLabel(next))} →</a>` : endLink}</div>`;
     installAccessTraining();
     const h1 = main.querySelector('h1');
-    if (item.headings.length > 2 && h1) {
+    if (item.headings.length && h1) {
       const toc = document.createElement('details'); toc.className = 'contents';
-      toc.innerHTML = `<summary>In diesem Kapitel</summary><ul>${item.headings.map(h => `<li><a href="#/${id}/${h.anchor}">${escape(h.text)}</a></li>`).join('')}</ul>`;
+      toc.innerHTML = `<summary>In diesem Kapitel</summary><ul>${item.headings.map(h => `<li class="contents-level-${h.level}"><a href="#/${id}/${h.anchor}"><span class="article-number">${h.number}</span> ${escape(h.text)}</a></li>`).join('')}</ul>`;
       h1.after(toc);
     }
     main.querySelector('#mark-read').addEventListener('click', e => {
@@ -164,32 +166,49 @@
     });
   }
   function render() {
+    if (location.hash === '#main') { main.focus(); return; }
     cleanup(); cleanup = () => {};
-    const [requested, anchor] = (location.hash.replace(/^#\/?/, '') || 'start').split('/');
-    const id = chapters[requested] || titles[requested] ? requested : 'start';
+    const [requested, rawAnchor] = (location.hash.replace(/^#\/?/, '') || 'start').split('/');
+    const known = !!(chapters[requested] || titles[requested]);
+    const id = known ? requested : 'start';
     sidebar.classList.remove('open'); menu.setAttribute('aria-expanded', 'false');
     document.body.dataset.page = id;
-    if (id === 'start') cleanup = window.createWorkshopOverview({ main, escape });
+    if (!known) main.innerHTML = '<article class="prose"><h1>Kapitel nicht gefunden</h1><p>Dieses Hilfeziel ist in dieser Schulungsfassung nicht vorhanden. Über das Kursmenü oder die Nummernsuche findest du die vorhandenen Artikel.</p><a href="#/start">Zur Übersicht</a></article>';
+    else if (id === 'start') cleanup = window.createWorkshopOverview({ main, escape });
     else if (chapters[id]) { renderChapter(id); if (id === 'concept') cleanup = window.createConceptLab({ main, escape }); }
     else if (id === 'navigation-lab') cleanup = window.createConsoleNavigationLab({ main, escape });
     else if (id === 'bmk-lab') bmkLab();
     else if (id === 'sequence-lab') sequenceLab();
     else main.innerHTML = reference();
-    const title = chapters[id]?.title || titles[id];
+    const title = known ? chapterLabel(id) : 'Kapitel nicht gefunden';
     document.title = `${title} · ConsoleLite Lernwerkstatt`;
     document.querySelector('#breadcrumb').textContent = `Lernwerkstatt / ${title}`;
-    document.querySelectorAll('nav a').forEach(a => { const active = a.dataset.page === id; a.classList.toggle('active', active); if (active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    document.querySelectorAll('nav a').forEach(a => { const active = known && a.dataset.page === id; a.classList.toggle('active', active); if (active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     setupImages();
-    if (anchor) requestAnimationFrame(() => document.getElementById(decodeURIComponent(anchor))?.scrollIntoView());
-    else { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
+    let anchor = '';
+    try { anchor = decodeURIComponent(rawAnchor || ''); } catch { anchor = '__invalid__'; }
+    const target = known && anchor ? main.querySelector(`[id="${CSS.escape(anchor)}"]`) : null;
+    if (target) requestAnimationFrame(() => { target.scrollIntoView(); target.setAttribute('tabindex', '-1'); target.focus({ preventScroll: true }); });
+    else {
+      if (known && anchor) {
+        const notice = document.createElement('p'); notice.className = 'notice warning'; notice.setAttribute('role', 'status');
+        notice.textContent = 'Der verlinkte Artikel fehlt in dieser Schulungsfassung. Das Kapitel und sein Inhaltsverzeichnis sind weiterhin verfügbar.';
+        main.prepend(notice);
+      }
+      window.scrollTo(0, 0); main.focus({ preventScroll: true });
+    }
   }
   menu.addEventListener('click', () => { const open = sidebar.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open)); });
   document.addEventListener('click', e => { if (!sidebar.contains(e.target) && !menu.contains(e.target)) { sidebar.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); } });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { sidebar.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); } });
   document.querySelector('#search').addEventListener('input', e => {
-    const term = e.target.value.trim().toLocaleLowerCase('de'); let visible = 0;
-    document.querySelectorAll('nav a').forEach(a => { const text = `${a.textContent} ${chapters[a.dataset.page]?.search || ''}`.toLocaleLowerCase('de'); a.hidden = !!term && !text.includes(term); if (!a.hidden) visible++; });
-    document.querySelector('#search-empty').hidden = visible !== 0;
+    const term = e.target.value.trim();
+    const { matches, visible } = window.courseNavigation.findArticles(navigation, chapters, term);
+    document.querySelectorAll('nav a').forEach(link => { link.hidden = !visible.includes(link.dataset.page); });
+    const results = document.querySelector('#search-results');
+    results.hidden = !term;
+    results.innerHTML = term ? `<p role="status">${matches.length} Treffer${matches.length > 40 ? ' · erste 40 angezeigt' : ''}</p><ul>${matches.slice(0, 40).map(match => `<li><a href="${match.href}">${escape(match.label)}</a></li>`).join('')}</ul>` : '';
+    document.querySelector('#search-empty').hidden = !term || matches.length !== 0;
   });
   document.querySelector('#image-close').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', e => { if (e.target === dialog) { const r = dialog.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close(); } });

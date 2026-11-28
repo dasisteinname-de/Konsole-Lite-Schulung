@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<title>Console-Lernmodell · Geometrieprüfung</title>
+<base href="../../">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="console-lab.css">
+<link rel="stylesheet" href="overview.css">
+<style>
+  body { padding: 16px; }
+  #fixture { width: 1080.5px; height: 440.5px; }
+  /* Klassische Windows-Leisten auch bei Browsern mit Overlay-Leisten prüfen. */
+  .console-viewport::-webkit-scrollbar { width: 17px; height: 17px; }
+  .console-viewport::-webkit-scrollbar-thumb { background: #889685; }
+  #results { white-space: pre-wrap; }
+</style>
+<h1>Console-Lernmodell: Zoom und Scrollgrenzen</h1>
+<p>Automatischer Browsertest ohne Maschinenverbindung. Ergebnis nach wenigen Sekunden.</p>
+<div id="fixture" class="overview-stage"></div>
+<pre id="results" role="status">Prüfung läuft …</pre>
+<script src="console-lab.js"></script>
+<script>
+  'use strict';
+  const fixture = document.querySelector('#fixture');
+  const result = document.querySelector('#results');
+  const dispose = window.createConsoleNavigationLab({
+    main: fixture, compact: true,
+    escape: value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
+  });
+  const q = selector => fixture.querySelector(selector);
+  const frame = () => new Promise(resolve => requestAnimationFrame(resolve));
+  const frames = async count => { for (let i = 0; i < count; i++) await frame(); };
+  const near = (actual, expected) => Math.abs(actual - expected) <= 1;
+  const geometry = () => {
+    const viewport = q('#console-viewport');
+    const sheet = q('#console-sheet');
+    const space = q('#console-space');
+    const transform = new DOMMatrixReadOnly(getComputedStyle(sheet).transform);
+    return {
+      viewport: [viewport.clientWidth, viewport.clientHeight],
+      scroll: [viewport.scrollWidth, viewport.scrollHeight],
+      offset: [viewport.scrollLeft, viewport.scrollTop],
+      space: [parseFloat(space.style.width), parseFloat(space.style.height)],
+      scale: [transform.a, transform.d],
+      sheet: sheet.getAttribute('style'),
+      overflow: getComputedStyle(viewport).overflow
+    };
+  };
+  async function stableGeometry() {
+    await frames(12);
+    const samples = new Set();
+    let last;
+    // Auch einen langsamen Wechsel um 0,5–1 Hz über mehrere Perioden sehen.
+    const until = performance.now() + 2200;
+    while (performance.now() < until) {
+      await frame(); last = geometry(); samples.add(JSON.stringify(last));
+    }
+    return { stableStates: samples.size, last };
+  }
+  function selectZoom(value) {
+    q('#console-zoom').click();
+    q(`[data-zoom="${value}"]`).click();
+  }
+  function fullyVisible(element, container) {
+    const box = element.getBoundingClientRect();
+    const region = container.getBoundingClientRect();
+    return box.top >= region.top - 1 && box.left >= region.left - 1 &&
+      box.bottom <= region.top + container.clientHeight + 1 &&
+      box.right <= region.left + container.clientWidth + 1;
+  }
+  const cases = [];
+  function record(name, checks, details) {
+    cases.push({ name, passed: Object.values(checks).every(Boolean), checks, ...details });
+    result.textContent = JSON.stringify({ running: true, cases }, null, 2);
+  }
+  async function run() {
+    const imageSource = q('.console-reference-frame image').href.baseVal;
+    const image = new Image();
+    image.src = imageSource;
+    await image.decode();
+    record('HGM · echte Referenzaufnahme geladen', {
+      decodedImage: image.naturalWidth > 0 && image.naturalHeight > 0
+    }, { source: imageSource, image: [image.naturalWidth, image.naturalHeight] });
+    for (const [width, height, zoom] of [
+      [1080.75, 440.75, 1], [1080.75, 440.75, 1.5],
+      [1080.75, 440.75, 2], [1080.75, 440.75, 1], [590.75, 390.75, 1],
+      [590.75, 390.75, 2], [590.75, 390.75, 1],
+      [280.75, 390.75, 1], [280.75, 390.75, 2], [280.75, 390.75, 1]
+    ]) {
+      fixture.style.width = `${width}px`;
+      fixture.style.height = `${height}px`;
+      const viewport = q('#console-viewport');
+      viewport.focus({ preventScroll: true });
+      selectZoom(zoom);
+      const { stableStates, last } = await stableGeometry();
+      const checks = {
+        stable: stableStates === 1,
+        actualScale: Math.abs(last.scale[0] - zoom) < 0.001 && Math.abs(last.scale[1] - zoom) < 0.001,
+        focusRetained: document.activeElement === viewport,
+        expectedExtent: near(last.space[0], last.viewport[0] * zoom) &&
+          near(last.space[1], last.viewport[1] * zoom)
+      };
+      if (zoom === 1) {
+        checks.fit = last.scroll[0] <= last.viewport[0] && last.scroll[1] <= last.viewport[1];
+        checks.scrollReset = last.offset.every(value => value === 0);
+      } else {
+        checks.magnifiedContent = last.scroll[0] > last.viewport[0] && last.scroll[1] > last.viewport[1];
+        viewport.scrollLeft = viewport.scrollWidth;
+        viewport.scrollTop = viewport.scrollHeight;
+        await frames(3);
+        checks.rightReachable = near(viewport.scrollLeft, viewport.scrollWidth - viewport.clientWidth);
+        checks.bottomReachable = near(viewport.scrollTop, viewport.scrollHeight - viewport.clientHeight);
+        const sheetBox = q('#console-sheet').getBoundingClientRect();
+        const viewportBox = viewport.getBoundingClientRect();
+        checks.visibleBottomRight = near(sheetBox.right, viewportBox.left + viewport.clientWidth) &&
+          near(sheetBox.bottom, viewportBox.top + viewport.clientHeight);
+      }
+      record('HGM · Zoom und äußere Scrollgrenzen', checks, { width, height, zoom, stableStates, last });
+    }
+
+    // MAIN bleibt innerhalb der festen Bühne scrollbar. Fokus auf die letzte
+    // echte Kachel muss sie sichtbar machen, ohne die äußere Seite zu verschieben.
+    fixture.style.width = '590.75px';
+    // Kleiner als der gesamte Text/Kachelbereich, aber hoch genug für eine
+    // einzelne Kachel bzw. den letzten Absatz: Fokus kann sie ganz zeigen.
+    fixture.style.height = '380.75px';
+    const outerScroll = [window.scrollX, window.scrollY];
+    q('#console-main').click();
+    await frames(12);
+    let sheet = q('#console-sheet');
+    const tile = q('.console-module-tiles button:last-child');
+    q('#console-main').focus({ preventScroll: true });
+    tile.focus();
+    await frames(3);
+    record('MAIN · innere Scrollfläche und Kachelfokus', {
+      innerOverflow: sheet.scrollHeight > sheet.clientHeight && getComputedStyle(sheet).overflowY === 'auto',
+      focusedTile: document.activeElement === tile,
+      finalTileReachable: fullyVisible(tile, sheet),
+      outerPageStable: window.scrollX === outerScroll[0] && window.scrollY === outerScroll[1],
+      outerFit: q('#console-viewport').scrollHeight <= q('#console-viewport').clientHeight
+    }, { inner: [sheet.clientHeight, sheet.scrollHeight, sheet.scrollTop] });
+
+    // INFO ist Text statt Referenzbild: auch den letzten Absatz erreichbar
+    // halten. Der öffentliche fokussierbare Viewport bleibt dabei verfügbar.
+    q('#console-module').click();
+    q('[data-module="2"]').click();
+    await frames(12);
+    sheet = q('#console-sheet');
+    sheet.scrollTop = sheet.scrollHeight;
+    await frames(3);
+    q('#console-viewport').focus({ preventScroll: true });
+    record('INFO · Textende und Arbeitsflächenfokus', {
+      innerOverflow: sheet.scrollHeight > sheet.clientHeight && getComputedStyle(sheet).overflowY === 'auto',
+      bottomReachable: near(sheet.scrollTop, sheet.scrollHeight - sheet.clientHeight),
+      finalParagraphReachable: fullyVisible(q('.console-document p:last-child'), sheet),
+      viewportFocusable: document.activeElement === q('#console-viewport'),
+      outerPageStable: window.scrollX === outerScroll[0] && window.scrollY === outerScroll[1]
+    }, { inner: [sheet.clientHeight, sheet.scrollHeight, sheet.scrollTop] });
+
+    const passed = cases.every(item => item.passed);
+    result.textContent = JSON.stringify({ passed, cases }, null, 2);
+    result.dataset.passed = String(passed);
+    document.title = `${passed ? 'PASS' : 'FAIL'} · Console-Geometrie`;
+    dispose();
+  }
+  run().catch(error => { result.textContent = error.stack; result.dataset.passed = 'false'; });
+</script>
+</html>

@@ -135,7 +135,11 @@ window.createConsoleNavigationLab = function ({ main, escape, compact = false, o
   function drawScale() {
     if (disposed) return;
     const viewport = q('console-viewport');
-    const baseWidth = Math.max(240, viewport.clientWidth);
+    // In der kompakten Übersicht bedeutet 100 %: vollständig einpassen.
+    // Der Scrollmodus steht vor der Messung fest. Automatische Leisten dürfen
+    // nicht selbst die Messgröße des nächsten ResizeObserver-Aufrufs ändern.
+    if (compact) viewport.classList.toggle('is-zoomed', zoom > 1);
+    const baseWidth = Math.max(compact ? 1 : 240, viewport.clientWidth);
     if (compact) {
       // Derselbe Navigationsbaustein, aber in der festen Präsentationsfläche.
       const height = viewport.clientHeight;

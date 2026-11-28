@@ -1,0 +1,1320 @@
+{
+  "schema_version": 1,
+  "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
+  "entries": [
+    {
+      "id": "start",
+      "title": "Übersicht",
+      "group": "Übersicht",
+      "number": "0"
+    },
+    {
+      "id": "concept",
+      "title": "Das Grundkonzept · Workspace bis Element",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Grundkonzept.de.md",
+      "imageVersion": "1.52.4",
+      "imageOrigin": "Infografik",
+      "sections": [
+        {
+          "source": "die-vier-ebenen",
+          "id": "concept.die-vier-ebenen"
+        },
+        {
+          "source": "vom-entwurf-zur-bedienung",
+          "id": "concept.vom-entwurf-zur-bedienung"
+        }
+      ],
+      "number": "1"
+    },
+    {
+      "id": "interface-editor",
+      "title": "Interface Editor Schritt für Schritt",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Interface-Editor.de.md",
+      "imageVersion": "1.52.4",
+      "imageOrigin": "LOCAL-Kurskopie",
+      "sections": [
+        {
+          "source": "das-fenster-lesen",
+          "id": "interface-editor.das-fenster-lesen"
+        },
+        {
+          "source": "offnen-und-das-richtige-ziel-wahlen",
+          "id": "interface-editor.offnen-und-das-richtige-ziel-wahlen"
+        },
+        {
+          "source": "mit-einer-local-variablen-beginnen",
+          "id": "interface-editor.mit-einer-local-variablen-beginnen"
+        },
+        {
+          "source": "plc-variablen-importieren-drei-schritte",
+          "id": "interface-editor.plc-variablen-importieren-drei-schritte"
+        },
+        {
+          "source": "1-python-ziel-festlegen",
+          "id": "interface-editor.1-python-ziel-festlegen"
+        },
+        {
+          "source": "2-def-dateien-auswahlen",
+          "id": "interface-editor.2-def-dateien-auswahlen"
+        },
+        {
+          "source": "3-einzelne-signale-ubernehmen",
+          "id": "interface-editor.3-einzelne-signale-ubernehmen"
+        },
+        {
+          "source": "anbindung-und-schreibrichtung-unterscheiden",
+          "id": "interface-editor.anbindung-und-schreibrichtung-unterscheiden"
+        },
+        {
+          "source": "bestehende-variablen-bearbeiten-und-speichern",
+          "id": "interface-editor.bestehende-variablen-bearbeiten-und-speichern"
+        },
+        {
+          "source": "die-variable-im-qml-editor-verwenden",
+          "id": "interface-editor.die-variable-im-qml-editor-verwenden"
+        },
+        {
+          "source": "umbenennen-entfernen-und-module-weitergeben",
+          "id": "interface-editor.umbenennen-entfernen-und-module-weitergeben"
+        },
+        {
+          "source": "ergebnis-prufen",
+          "id": "interface-editor.ergebnis-prufen"
+        }
+      ],
+      "number": "2"
+    },
+    {
+      "id": "plc-interface",
+      "title": "PLC–Python-Schnittstelle",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "PLC-Python-Schnittstelle.de.md",
+      "imageVersion": "26.11.2026",
+      "imageOrigin": "Konzeptgrafik · Entwurf",
+      "sections": [
+        {
+          "source": "was-der-interface-editor-heute-macht",
+          "id": "plc-interface.was-der-interface-editor-heute-macht"
+        },
+        {
+          "source": "zielbild-input-python-output",
+          "id": "plc-interface.zielbild-input-python-output"
+        },
+        {
+          "source": "was-wir-zur-ubergabe-noch-festlegen",
+          "id": "plc-interface.was-wir-zur-ubergabe-noch-festlegen"
+        },
+        {
+          "source": "dateien-je-modul-und-zwei-zentrale-einstiege",
+          "id": "plc-interface.dateien-je-modul-und-zwei-zentrale-einstiege"
+        },
+        {
+          "source": "apppool-das-vollstandige-modul-weitergeben",
+          "id": "plc-interface.apppool-das-vollstandige-modul-weitergeben"
+        },
+        {
+          "source": "ungenutzte-verbindungen-sauber-entfernen",
+          "id": "plc-interface.ungenutzte-verbindungen-sauber-entfernen"
+        }
+      ],
+      "number": "3"
+    },
+    {
+      "id": "basic",
+      "title": "Einstieg & Tagesplan",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Basic.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "so-arbeitest-du-mit-den-bildkapiteln",
+          "id": "basic.so-arbeitest-du-mit-den-bildkapiteln"
+        },
+        {
+          "source": "tag-1-konsole-verstehen-und-die-erste-sensorubersicht-gestalten",
+          "id": "basic.tag-1-konsole-verstehen-und-die-erste-sensorubersicht-gestalten"
+        },
+        {
+          "source": "erst-die-konsole-bedienen",
+          "id": "basic.erst-die-konsole-bedienen"
+        },
+        {
+          "source": "modulbereich-seite-und-funktionstasten-vorbereiten",
+          "id": "basic.modulbereich-seite-und-funktionstasten-vorbereiten"
+        },
+        {
+          "source": "die-oberflache-mit-der-maus-bedienen",
+          "id": "basic.die-oberflache-mit-der-maus-bedienen"
+        },
+        {
+          "source": "das-maschinenbild-einfugen",
+          "id": "basic.das-maschinenbild-einfugen"
+        },
+        {
+          "source": "die-bmk-led-bildfolge-selbst-nachbauen",
+          "id": "basic.die-bmk-led-bildfolge-selbst-nachbauen"
+        },
+        {
+          "source": "tageskontrolle",
+          "id": "basic.tageskontrolle"
+        },
+        {
+          "source": "tag-2-aus-grundelementen-eine-verstandliche-maske-bauen",
+          "id": "basic.tag-2-aus-grundelementen-eine-verstandliche-maske-bauen"
+        },
+        {
+          "source": "die-passenden-grundelemente-auswahlen",
+          "id": "basic.die-passenden-grundelemente-auswahlen"
+        },
+        {
+          "source": "vorhandene-variablen-lesbar-zuordnen",
+          "id": "basic.vorhandene-variablen-lesbar-zuordnen"
+        },
+        {
+          "source": "die-hgm-ubungsmaske-zusammensetzen",
+          "id": "basic.die-hgm-ubungsmaske-zusammensetzen"
+        },
+        {
+          "source": "abschlussvorfuhrung-basic",
+          "id": "basic.abschlussvorfuhrung-basic"
+        }
+      ],
+      "number": "4"
+    },
+    {
+      "id": "orientation",
+      "title": "ConsoleLite kennenlernen",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Navigation.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "1-die-feste-bedienleiste-erkennen",
+          "id": "orientation.1-die-feste-bedienleiste-erkennen"
+        },
+        {
+          "source": "2-von-main-in-ein-modul-wechseln",
+          "id": "orientation.2-von-main-in-ein-modul-wechseln"
+        },
+        {
+          "source": "3-innerhalb-eines-moduls-seiten-wechseln",
+          "id": "orientation.3-innerhalb-eines-moduls-seiten-wechseln"
+        },
+        {
+          "source": "4-die-arbeitsflache-vergro-ern",
+          "id": "orientation.4-die-arbeitsflache-vergro-ern"
+        },
+        {
+          "source": "5-meldungen-lesen-und-schlie-en",
+          "id": "orientation.5-meldungen-lesen-und-schlie-en"
+        },
+        {
+          "source": "6-informationen-und-dokumente-finden",
+          "id": "orientation.6-informationen-und-dokumente-finden"
+        },
+        {
+          "source": "7-f1-bis-f8-gehoren-zur-aktuellen-seite",
+          "id": "orientation.7-f1-bis-f8-gehoren-zur-aktuellen-seite"
+        },
+        {
+          "source": "8-abschluss-der-bedienprobe",
+          "id": "orientation.8-abschluss-der-bedienprobe"
+        }
+      ],
+      "number": "5"
+    },
+    {
+      "id": "navigation-lab",
+      "title": "Konsolenbedienung ausprobieren",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "number": "6"
+    },
+    {
+      "id": "project",
+      "title": "Module Seiten und F1–F8",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Projektaufbau.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "modul-und-seite-unterscheiden",
+          "id": "project.modul-und-seite-unterscheiden"
+        },
+        {
+          "source": "module-und-seiten-zentral-konfigurieren",
+          "id": "project.module-und-seiten-zentral-konfigurieren"
+        },
+        {
+          "source": "eine-neue-kursseite-anlegen",
+          "id": "project.eine-neue-kursseite-anlegen"
+        },
+        {
+          "source": "anzeigenamen-bearbeiten",
+          "id": "project.anzeigenamen-bearbeiten"
+        },
+        {
+          "source": "bestehende-seiten-bearbeiten",
+          "id": "project.bestehende-seiten-bearbeiten"
+        },
+        {
+          "source": "f1-bis-f8-auswahlen-und-beschriften",
+          "id": "common.functionbuttons"
+        },
+        {
+          "source": "module-und-seiten-ausblenden-oder-sperren",
+          "id": "project.module-und-seiten-ausblenden-oder-sperren"
+        },
+        {
+          "source": "mehrere-elemente-entfernen",
+          "id": "project.mehrere-elemente-entfernen"
+        },
+        {
+          "source": "interface-oder-projektmodul-entfernen",
+          "id": "project.interface-oder-projektmodul-entfernen"
+        },
+        {
+          "source": "von-der-projektstruktur-zur-seitengestaltung",
+          "id": "project.von-der-projektstruktur-zur-seitengestaltung"
+        },
+        {
+          "source": "python-modell-statt-qml-kontextname",
+          "id": "common.binding"
+        },
+        {
+          "source": "lehrseiten-und-cfg-test-in-1-52-1",
+          "id": "project.lehrseiten-und-cfg-test-in-1-52-1"
+        },
+        {
+          "source": "dnc-profil-als-einziger-verbindungsname-1-52-4",
+          "id": "project.dnc-profil-als-einziger-verbindungsname-1-52-4"
+        }
+      ],
+      "number": "7"
+    },
+    {
+      "id": "layout-1540",
+      "title": "Bereiche und wiederholte Elemente",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Layout-1540.de.md",
+      "sections": [
+        {
+          "source": "den-richtigen-bereich-auswahlen",
+          "id": "layout.containers"
+        },
+        {
+          "source": "eine-wiederholte-vorlage-erkennen",
+          "id": "layout.repeater"
+        },
+        {
+          "source": "speichern-und-die-echte-ansicht-prufen",
+          "id": "layout.verify"
+        }
+      ],
+      "number": "8"
+    },
+    {
+      "id": "bmk",
+      "title": "BMK LED Schritt für Schritt",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "BMK-LED.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "1-die-aufgabe-auf-der-fertigen-seite-erkennen",
+          "id": "bmk.1-die-aufgabe-auf-der-fertigen-seite-erkennen"
+        },
+        {
+          "source": "2-das-element-einfugen",
+          "id": "bmk.2-das-element-einfugen"
+        },
+        {
+          "source": "3-die-textkarte-passend-positionieren",
+          "id": "bmk.3-die-textkarte-passend-positionieren"
+        },
+        {
+          "source": "4-kennzeichnung-und-beschreibung-eintragen",
+          "id": "bmk.4-kennzeichnung-und-beschreibung-eintragen"
+        },
+        {
+          "source": "5-den-zielkreis-auf-den-sensor-ziehen",
+          "id": "bmk.5-den-zielkreis-auf-den-sensor-ziehen"
+        },
+        {
+          "source": "6-die-passende-variable-auswahlen",
+          "id": "bmk.6-die-passende-variable-auswahlen"
+        },
+        {
+          "source": "7-farben-einstellen",
+          "id": "bmk.7-farben-einstellen"
+        },
+        {
+          "source": "8-speichern-und-wieder-offnen",
+          "id": "bmk.8-speichern-und-wieder-offnen"
+        },
+        {
+          "source": "9-eine-zweite-positionskarte-erganzen",
+          "id": "bmk.9-eine-zweite-positionskarte-erganzen"
+        }
+      ],
+      "number": "9"
+    },
+    {
+      "id": "elements",
+      "title": "Die Grundelemente",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Elemente.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "text-und-wert",
+          "id": "element.text"
+        },
+        {
+          "source": "live-ansicht",
+          "id": "element.text.live"
+        },
+        {
+          "source": "entwurfsansicht",
+          "id": "element.text.design"
+        },
+        {
+          "source": "bild",
+          "id": "element.image"
+        },
+        {
+          "source": "live-ansicht-2",
+          "id": "element.image.live"
+        },
+        {
+          "source": "entwurfsansicht-2",
+          "id": "element.image.design"
+        },
+        {
+          "source": "bmk-led",
+          "id": "element.bmkled"
+        },
+        {
+          "source": "live-ansicht-3",
+          "id": "element.bmkled.live"
+        },
+        {
+          "source": "entwurfsansicht-3",
+          "id": "element.bmkled.design"
+        },
+        {
+          "source": "button",
+          "id": "element.button"
+        },
+        {
+          "source": "live-ansicht-4",
+          "id": "element.button.live"
+        },
+        {
+          "source": "entwurfsansicht-4",
+          "id": "element.button.design"
+        },
+        {
+          "source": "edit-feld",
+          "id": "element.edit"
+        },
+        {
+          "source": "live-ansicht-5",
+          "id": "element.edit.live"
+        },
+        {
+          "source": "entwurfsansicht-5",
+          "id": "element.edit.design"
+        },
+        {
+          "source": "progress-bar",
+          "id": "element.progress"
+        },
+        {
+          "source": "live-ansicht-6",
+          "id": "element.progress.live"
+        },
+        {
+          "source": "entwurfsansicht-6",
+          "id": "element.progress.design"
+        },
+        {
+          "source": "slider",
+          "id": "element.slider"
+        },
+        {
+          "source": "live-ansicht-7",
+          "id": "element.slider.live"
+        },
+        {
+          "source": "entwurfsansicht-7",
+          "id": "element.slider.design"
+        },
+        {
+          "source": "checkbox",
+          "id": "element.checkbox"
+        },
+        {
+          "source": "live-ansicht-8",
+          "id": "element.checkbox.live"
+        },
+        {
+          "source": "entwurfsansicht-8",
+          "id": "element.checkbox.design"
+        },
+        {
+          "source": "radiobutton",
+          "id": "element.radiobutton"
+        },
+        {
+          "source": "live-ansicht-9",
+          "id": "element.radiobutton.live"
+        },
+        {
+          "source": "entwurfsansicht-9",
+          "id": "element.radiobutton.design"
+        },
+        {
+          "source": "2d-flache",
+          "id": "element.shape2d"
+        },
+        {
+          "source": "live-ansicht-10",
+          "id": "element.shape2d.live"
+        },
+        {
+          "source": "entwurfsansicht-10",
+          "id": "element.shape2d.design"
+        },
+        {
+          "source": "3d-szene",
+          "id": "element.shape3d"
+        },
+        {
+          "source": "live-ansicht-11",
+          "id": "element.shape3d.live"
+        },
+        {
+          "source": "entwurfsansicht-11",
+          "id": "element.shape3d.design"
+        },
+        {
+          "source": "index-liste",
+          "id": "element.list"
+        },
+        {
+          "source": "live-ansicht-12",
+          "id": "element.list.live"
+        },
+        {
+          "source": "entwurfsansicht-12",
+          "id": "element.list.design"
+        },
+        {
+          "source": "tabelle",
+          "id": "element.table"
+        },
+        {
+          "source": "live-ansicht-13",
+          "id": "element.table.live"
+        },
+        {
+          "source": "entwurfsansicht-13",
+          "id": "element.table.design"
+        },
+        {
+          "source": "struktur-als-baum-1-52-1",
+          "id": "element.structure"
+        },
+        {
+          "source": "imagelist",
+          "id": "element.imagelist"
+        },
+        {
+          "source": "live-ansicht-14",
+          "id": "element.imagelist.live"
+        },
+        {
+          "source": "entwurfsansicht-14",
+          "id": "element.imagelist.design"
+        },
+        {
+          "source": "textlist",
+          "id": "element.textlist"
+        },
+        {
+          "source": "live-ansicht-15",
+          "id": "element.textlist.live"
+        },
+        {
+          "source": "entwurfsansicht-15",
+          "id": "element.textlist.design"
+        },
+        {
+          "source": "rezeptur-ansicht",
+          "id": "element.recipe"
+        },
+        {
+          "source": "live-ansicht-16",
+          "id": "element.recipe.live"
+        },
+        {
+          "source": "entwurfsansicht-16",
+          "id": "element.recipe.design"
+        },
+        {
+          "source": "aus-den-elementen-eine-maske-zusammenstellen",
+          "id": "elements.aus-den-elementen-eine-maske-zusammenstellen"
+        },
+        {
+          "source": "elemente-bequem-platzieren-und-gemeinsam-gestalten-1-52-0",
+          "id": "common.geometry"
+        },
+        {
+          "source": "vertiefung-fur-komplexe-elemente",
+          "id": "elements.vertiefung-fur-komplexe-elemente"
+        },
+        {
+          "source": "radiobutton-einen-festen-wert-einmal-schreiben",
+          "id": "elements.radiobutton-einen-festen-wert-einmal-schreiben"
+        },
+        {
+          "source": "neue-lehrseiten-direkt-in-der-console",
+          "id": "elements.neue-lehrseiten-direkt-in-der-console"
+        },
+        {
+          "source": "zwei-gemeinsame-zugriffsbedingungen",
+          "id": "common.access"
+        },
+        {
+          "source": "anzeigeverbesserungen-in-1-52-3",
+          "id": "elements.anzeigeverbesserungen-in-1-52-3"
+        },
+        {
+          "source": "radio-led-und-bereiche-1-52-4",
+          "id": "elements.radio-led-und-bereiche-1-52-4"
+        }
+      ],
+      "number": "10"
+    },
+    {
+      "id": "button",
+      "title": "Button Schritt für Schritt",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Button.de.md",
+      "imageVersion": "1.52.4",
+      "sections": [
+        {
+          "source": "1-zwei-fragen-statt-einer-langen-eigenschaftsliste",
+          "id": "button.overview"
+        },
+        {
+          "source": "2-die-aktionsart-bewusst-wahlen",
+          "id": "button.actions"
+        },
+        {
+          "source": "3-eine-zahl-einmal-setzen",
+          "id": "button.variable.set"
+        },
+        {
+          "source": "4-set-add-und-subtract-unterscheiden",
+          "id": "button.variable.operations"
+        },
+        {
+          "source": "5-das-tastenverhalten-verstehen",
+          "id": "button.interaction"
+        },
+        {
+          "source": "6-navigation-die-taste-wechselt-die-ansicht",
+          "id": "button.navigate"
+        },
+        {
+          "source": "7-python-eine-vorhandene-funktion-aufrufen",
+          "id": "button.python"
+        },
+        {
+          "source": "8-radio-bei-button-ist-nicht-dieselbe-ruckmeldung-wie-radiobutton",
+          "id": "button.radio"
+        },
+        {
+          "source": "9-prufen-bevor-man-es-als-fertige-maske-zeigt",
+          "id": "button.9-prufen-bevor-man-es-als-fertige-maske-zeigt"
+        }
+      ],
+      "number": "11"
+    },
+    {
+      "id": "radio-button",
+      "title": "RadioButton Schritt für Schritt",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "RadioButton.de.md",
+      "imageVersion": "1.52.4",
+      "sections": [
+        {
+          "source": "1-zuerst-ohne-bereiche-beginnen",
+          "id": "radio.overview"
+        },
+        {
+          "source": "2-dieselbe-funktion-im-editor-projektieren",
+          "id": "radio.configure"
+        },
+        {
+          "source": "3-led-farbe-und-beschriftung-trennen",
+          "id": "radio.appearance"
+        },
+        {
+          "source": "4-von-einem-punktwert-zu-einem-bereich",
+          "id": "radio.range"
+        },
+        {
+          "source": "5-grenzen-und-modus-uber-variablen-steuern",
+          "id": "radio.range.bindings"
+        },
+        {
+          "source": "6-kurze-deaktivierung-glatten",
+          "id": "radio.smoothing"
+        },
+        {
+          "source": "7-wenn-das-ergebnis-uberrascht",
+          "id": "radio-button.7-wenn-das-ergebnis-uberrascht"
+        }
+      ],
+      "number": "12"
+    },
+    {
+      "id": "recipes",
+      "title": "Rezepturen Schritt für Schritt",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Rezepturen.de.md",
+      "imageVersion": "1.52.4",
+      "sections": [
+        {
+          "source": "1-die-beiden-rezepturenseiten-finden",
+          "id": "recipe.overview"
+        },
+        {
+          "source": "2-eine-kleine-definition-anlegen",
+          "id": "recipe.definition"
+        },
+        {
+          "source": "3-einen-datensatz-in-der-projektablage-speichern",
+          "id": "recipe.dataset"
+        },
+        {
+          "source": "4-was-die-schaltflachen-bedeuten",
+          "id": "recipe.actions"
+        },
+        {
+          "source": "5-eine-rezepturansicht-in-die-eigene-maske-einbetten",
+          "id": "recipe.embed"
+        },
+        {
+          "source": "6-haufige-fragen",
+          "id": "recipes.6-haufige-fragen"
+        }
+      ],
+      "number": "13"
+    },
+    {
+      "id": "bmk-lab",
+      "title": "BMK selbst ausprobieren",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "number": "14"
+    },
+    {
+      "id": "advanced",
+      "title": "Fortgeschrittene · Tagesplan",
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
+      "file": "Fortgeschrittene.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "dein-ergebnis",
+          "id": "advanced.dein-ergebnis"
+        },
+        {
+          "source": "tag-1-verstehen-und-aufbauen",
+          "id": "advanced.tag-1-verstehen-und-aufbauen"
+        },
+        {
+          "source": "tag-2-fehler-verstehen-und-darstellen",
+          "id": "advanced.tag-2-fehler-verstehen-und-darstellen"
+        },
+        {
+          "source": "arbeitsplatz-vorbereiten",
+          "id": "advanced.arbeitsplatz-vorbereiten"
+        },
+        {
+          "source": "abschlussaufgabe",
+          "id": "advanced.abschlussaufgabe"
+        },
+        {
+          "source": "was-der-kurs-nachweist",
+          "id": "advanced.was-der-kurs-nachweist"
+        }
+      ],
+      "number": "15"
+    },
+    {
+      "id": "advanced-units",
+      "title": "Grundtyp & Unit",
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
+      "file": "Fortgeschrittene-Units.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "zuerst-die-rollen-lesen",
+          "id": "advanced-units.zuerst-die-rollen-lesen"
+        },
+        {
+          "source": "werte-benennen-statt-zahlen-verteilen",
+          "id": "advanced-units.werte-benennen-statt-zahlen-verteilen"
+        },
+        {
+          "source": "eine-aktion-verknupft-anforderung-und-bestatigung",
+          "id": "advanced-units.eine-aktion-verknupft-anforderung-und-bestatigung"
+        },
+        {
+          "source": "die-unit-ordnet-ein-konkretes-gerat-zu",
+          "id": "advanced-units.die-unit-ordnet-ein-konkretes-gerat-zu"
+        },
+        {
+          "source": "wertrevision-oder-neue-struktur",
+          "id": "advanced-units.wertrevision-oder-neue-struktur"
+        },
+        {
+          "source": "selbstkontrolle",
+          "id": "advanced-units.selbstkontrolle"
+        }
+      ],
+      "number": "16"
+    },
+    {
+      "id": "advanced-chain",
+      "title": "Eine Schrittkette aufbauen",
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
+      "file": "Fortgeschrittene-Kette.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "das-zielbild-lesen",
+          "id": "advanced-chain.das-zielbild-lesen"
+        },
+        {
+          "source": "die-eigene-kopie-vorbereiten",
+          "id": "advanced-chain.die-eigene-kopie-vorbereiten"
+        },
+        {
+          "source": "eine-ausdruckliche-bedingung-einstellen",
+          "id": "advanced-chain.eine-ausdruckliche-bedingung-einstellen"
+        },
+        {
+          "source": "zielbestatigung-ist-ein-vergleich",
+          "id": "advanced-chain.zielbestatigung-ist-ein-vergleich"
+        },
+        {
+          "source": "parallelitat-erst-nach-dem-einfachen-lauf",
+          "id": "advanced-chain.parallelitat-erst-nach-dem-einfachen-lauf"
+        },
+        {
+          "source": "selbstkontrolle",
+          "id": "advanced-chain.selbstkontrolle"
+        }
+      ],
+      "number": "17"
+    },
+    {
+      "id": "advanced-call",
+      "title": "CALL SK · AUTO & HAND",
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
+      "file": "Fortgeschrittene-CALL.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "unit-aktion-und-uberwachung-wahlen",
+          "id": "advanced-call.unit-aktion-und-uberwachung-wahlen"
+        },
+        {
+          "source": "technische-details-nur-lesen",
+          "id": "advanced-call.technische-details-nur-lesen"
+        },
+        {
+          "source": "auto-vorbereiten",
+          "id": "advanced-call.auto-vorbereiten"
+        },
+        {
+          "source": "hand-braucht-bewusste-betatigung",
+          "id": "advanced-call.hand-braucht-bewusste-betatigung"
+        },
+        {
+          "source": "selbstkontrolle",
+          "id": "advanced-call.selbstkontrolle"
+        }
+      ],
+      "number": "18"
+    },
+    {
+      "id": "advanced-diagnostics",
+      "title": "Diagnose & Wiederanlauf",
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
+      "file": "Fortgeschrittene-Diagnose.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "erst-die-ursache-lesen",
+          "id": "advanced-diagnostics.erst-die-ursache-lesen"
+        },
+        {
+          "source": "einen-timeout-absichtlich-erzeugen",
+          "id": "advanced-diagnostics.einen-timeout-absichtlich-erzeugen"
+        },
+        {
+          "source": "am-gehaltenen-schritt-quittieren",
+          "id": "advanced-diagnostics.am-gehaltenen-schritt-quittieren"
+        },
+        {
+          "source": "das-prufblatt-ausfullen",
+          "id": "advanced-diagnostics.das-prufblatt-ausfullen"
+        },
+        {
+          "source": "partnerubung",
+          "id": "advanced-diagnostics.partnerubung"
+        }
+      ],
+      "number": "19"
+    },
+    {
+      "id": "advanced-station",
+      "title": "Verbindung & Transfer prüfen",
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
+      "file": "Fortgeschrittene-Station.de.md",
+      "imageVersion": "1.52.4",
+      "sections": [
+        {
+          "source": "das-richtige-dnc-profil-wahlen",
+          "id": "advanced-station.das-richtige-dnc-profil-wahlen"
+        },
+        {
+          "source": "gespeicherten-stand-ubertragen",
+          "id": "advanced-station.gespeicherten-stand-ubertragen"
+        },
+        {
+          "source": "was-ein-nachweis-jeweils-bedeutet",
+          "id": "advanced-station.was-ein-nachweis-jeweils-bedeutet"
+        },
+        {
+          "source": "partnerkontrolle",
+          "id": "advanced-station.partnerkontrolle"
+        }
+      ],
+      "number": "20"
+    },
+    {
+      "id": "advanced-visualizers",
+      "title": "Unit-Taste & Ablaufanzeigen",
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
+      "file": "Fortgeschrittene-Anzeigen.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "unit-aktion-zuerst-die-live-ansicht",
+          "id": "advanced-visualizers.unit-aktion-zuerst-die-live-ansicht"
+        },
+        {
+          "source": "danach-im-editor-zuordnen",
+          "id": "advanced-visualizers.danach-im-editor-zuordnen"
+        },
+        {
+          "source": "sequence-eine-feste-kette-anzeigen",
+          "id": "element.sequence"
+        },
+        {
+          "source": "so-entsteht-diese-ansicht",
+          "id": "advanced-visualizers.so-entsteht-diese-ansicht"
+        },
+        {
+          "source": "sequence-viewer-den-ablauf-auswahlen",
+          "id": "element.sequenceviewer"
+        },
+        {
+          "source": "den-katalog-projektieren",
+          "id": "advanced-visualizers.den-katalog-projektieren"
+        },
+        {
+          "source": "welches-element-passt",
+          "id": "advanced-visualizers.welches-element-passt"
+        },
+        {
+          "source": "abschlusskontrolle",
+          "id": "advanced-visualizers.abschlusskontrolle"
+        }
+      ],
+      "number": "21"
+    },
+    {
+      "id": "quickguide",
+      "title": "CALL SK Kurzbedienung",
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
+      "file": "KURZANLEITUNG.de.md",
+      "sections": [
+        {
+          "source": "aufruf-einfugen-und-ubernehmen",
+          "id": "quickguide.aufruf-einfugen-und-ubernehmen"
+        },
+        {
+          "source": "lokale-testfreigaben-einstellen",
+          "id": "quickguide.lokale-testfreigaben-einstellen"
+        },
+        {
+          "source": "zielruckmeldung-testen",
+          "id": "quickguide.zielruckmeldung-testen"
+        },
+        {
+          "source": "anzeige-und-fehler-verstehen",
+          "id": "quickguide.anzeige-und-fehler-verstehen"
+        }
+      ],
+      "number": "22"
+    },
+    {
+      "id": "sequence-lab",
+      "title": "Eine Schrittkette verstehen",
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
+      "number": "23"
+    },
+    {
+      "id": "access-1500",
+      "title": "1.50.0 · Konsolen & Zugriffsrechte",
+      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "file": "Zugriff-1500.de.md",
+      "sections": [
+        {
+          "source": "drei-konsolen-eine-quelle",
+          "id": "access-1500.drei-konsolen-eine-quelle"
+        },
+        {
+          "source": "hidden-und-enabled-je-modul-oder-seite",
+          "id": "access-1500.hidden-und-enabled-je-modul-oder-seite"
+        },
+        {
+          "source": "benannte-stufen-von-0-bis-5",
+          "id": "access-1500.benannte-stufen-von-0-bis-5"
+        },
+        {
+          "source": "profile-im-pc-live-vergleichen",
+          "id": "access-1500.profile-im-pc-live-vergleichen"
+        },
+        {
+          "source": "explorer-und-cfg-zentral-einstellen",
+          "id": "access-1500.explorer-und-cfg-zentral-einstellen"
+        }
+      ],
+      "number": "24"
+    },
+    {
+      "id": "transfer-1500",
+      "title": "Vom Editor auf die TNC",
+      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "file": "Transfer-1500.de.md",
+      "sections": [
+        {
+          "source": "vorbereiten-und-vergleichen",
+          "id": "transfer-1500.vorbereiten-und-vergleichen"
+        },
+        {
+          "source": "das-konkrete-paket-ubernehmen",
+          "id": "transfer-1500.das-konkrete-paket-ubernehmen"
+        },
+        {
+          "source": "fehler-verstandlich-eingrenzen",
+          "id": "transfer-1500.fehler-verstandlich-eingrenzen"
+        },
+        {
+          "source": "kurze-videodemonstration",
+          "id": "transfer-1500.kurze-videodemonstration"
+        }
+      ],
+      "number": "25"
+    },
+    {
+      "id": "pool-1500",
+      "title": "AppPool · veröffentlichen & importieren",
+      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "file": "Bausteinpool-1500.de.md",
+      "imageVersion": "1.50.0",
+      "imageOrigin": "LOCAL-Editoraufnahme",
+      "sections": [
+        {
+          "source": "apps-finden-und-ihren-status-erkennen",
+          "id": "pool-1500.apps-finden-und-ihren-status-erkennen"
+        },
+        {
+          "source": "bilder-funktionen-und-dokumentation-ansehen",
+          "id": "pool-1500.bilder-funktionen-und-dokumentation-ansehen"
+        },
+        {
+          "source": "gemeinsame-bewertungen-und-kommentare",
+          "id": "pool-1500.gemeinsame-bewertungen-und-kommentare"
+        },
+        {
+          "source": "eigentumer-verwalten-gemeinsame-app-veroffentlichungen",
+          "id": "pool-1500.eigentumer-verwalten-gemeinsame-app-veroffentlichungen"
+        },
+        {
+          "source": "vom-eigenen-projekt-in-einen-pool",
+          "id": "pool-1500.vom-eigenen-projekt-in-einen-pool"
+        },
+        {
+          "source": "ohne-github-zip-per-e-mail-oder-usb-austauschen",
+          "id": "pool-1500.ohne-github-zip-per-e-mail-oder-usb-austauschen"
+        },
+        {
+          "source": "aus-dem-pool-ins-eigene-projekt",
+          "id": "pool-1500.aus-dem-pool-ins-eigene-projekt"
+        },
+        {
+          "source": "aus-dem-projekt-oder-aus-der-bibliothek-entfernen",
+          "id": "pool-1500.aus-dem-projekt-oder-aus-der-bibliothek-entfernen"
+        },
+        {
+          "source": "gemeinsamer-apppool-heutiger-stand-und-nachster-schritt",
+          "id": "pool-1500.gemeinsamer-apppool-heutiger-stand-und-nachster-schritt"
+        }
+      ],
+      "number": "26"
+    },
+    {
+      "id": "cfg-1500",
+      "title": "CFG · Vollkatalog & Rezepturvorlagen",
+      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "file": "CFG-1500.de.md",
+      "sections": [
+        {
+          "source": "einmaliger-vollkatalog-auf-der-vm",
+          "id": "cfg-1500.einmaliger-vollkatalog-auf-der-vm"
+        },
+        {
+          "source": "ressourcen-und-vollstandigkeit-bewerten",
+          "id": "cfg-1500.ressourcen-und-vollstandigkeit-bewerten"
+        },
+        {
+          "source": "im-katalog-suchen-und-aktuelle-werte-offnen",
+          "id": "cfg-1500.im-katalog-suchen-und-aktuelle-werte-offnen"
+        },
+        {
+          "source": "von-der-parameterliste-zur-rezepturstruktur",
+          "id": "cfg-1500.von-der-parameterliste-zur-rezepturstruktur"
+        }
+      ],
+      "number": "27"
+    },
+    {
+      "id": "trend-1500",
+      "title": "Trend-/XY-Diagramm · Aufnahme & Ansicht",
+      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "file": "Trend-1500.de.md",
+      "imageVersion": "1.50.0",
+      "imageOrigin": "Anwenderaufnahme",
+      "sections": [
+        {
+          "source": "das-ergebnis-zuerst-vakuum-spannstelle",
+          "id": "trend-1500.das-ergebnis-zuerst-vakuum-spannstelle"
+        },
+        {
+          "source": "so-liest-du-die-aufnahme",
+          "id": "trend-1500.so-liest-du-die-aufnahme"
+        },
+        {
+          "source": "einen-trend-im-qml-editor-vorbereiten",
+          "id": "element.trend"
+        },
+        {
+          "source": "kanal-und-messquelle-auswahlen",
+          "id": "trend.channel"
+        },
+        {
+          "source": "anzeige-und-aufzeichnung-an-einem-ort",
+          "id": "trend-1500.anzeige-und-aufzeichnung-an-einem-ort"
+        },
+        {
+          "source": "farbige-zonen-und-eine-sollwertlinie",
+          "id": "trend-1500.farbige-zonen-und-eine-sollwertlinie"
+        },
+        {
+          "source": "aufnahme-und-ansicht-unterscheiden",
+          "id": "trend.recording"
+        },
+        {
+          "source": "einen-ausschnitt-mit-dem-cursor-untersuchen",
+          "id": "trend-1500.einen-ausschnitt-mit-dem-cursor-untersuchen"
+        },
+        {
+          "source": "xy-und-optionale-aufnahmebefehle",
+          "id": "trend-1500.xy-und-optionale-aufnahmebefehle"
+        },
+        {
+          "source": "optional-dateiprotokoll-als-minutenring",
+          "id": "trend-1500.optional-dateiprotokoll-als-minutenring"
+        },
+        {
+          "source": "lesbare-qml-konfiguration-1-52-0",
+          "id": "trend-1500.lesbare-qml-konfiguration-1-52-0"
+        },
+        {
+          "source": "kurze-sensoraussetzer-bewusst-uberbrucken-1-52-4",
+          "id": "trend.smoothing"
+        },
+        {
+          "source": "glattung-bewusst-prufen",
+          "id": "trend-1500.glattung-bewusst-prufen"
+        }
+      ],
+      "number": "28"
+    },
+    {
+      "id": "overview",
+      "title": "Kurs & Vorbereitung",
+      "group": "NACHSCHLAGEN",
+      "file": "README.de.md",
+      "sections": [
+        {
+          "source": "erganzungen-1-50-0",
+          "id": "overview.erganzungen-1-50-0"
+        },
+        {
+          "source": "ablage-und-trennung-von-der-konsole",
+          "id": "overview.ablage-und-trennung-von-der-konsole"
+        },
+        {
+          "source": "lernweg-uber-vier-tage",
+          "id": "overview.lernweg-uber-vier-tage"
+        },
+        {
+          "source": "bildunterlagen-fur-basic",
+          "id": "overview.bildunterlagen-fur-basic"
+        },
+        {
+          "source": "die-werkzeuge-in-einem-blick",
+          "id": "overview.die-werkzeuge-in-einem-blick"
+        },
+        {
+          "source": "kurs-vorbereiten",
+          "id": "overview.kurs-vorbereiten"
+        },
+        {
+          "source": "was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird",
+          "id": "overview.was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird"
+        }
+      ],
+      "number": "29"
+    },
+    {
+      "id": "reference",
+      "title": "Begriffe & Grenzen",
+      "group": "NACHSCHLAGEN",
+      "number": "30"
+    },
+    {
+      "id": "manager-installation",
+      "title": "Anhang A · Manager installieren und starten",
+      "group": "ANHANG · MANAGER & ARBEITSPLATZ",
+      "file": "Manager-Installation.de.md",
+      "imageVersion": "1.52.6",
+      "imageOrigin": "LOCAL-Dokumentationsaufnahme",
+      "sections": [
+        {
+          "source": "das-erhaltene-paket-vollstandig-entpacken",
+          "id": "manager-installation.das-erhaltene-paket-vollstandig-entpacken"
+        },
+        {
+          "source": "den-ersten-start-erkennen",
+          "id": "manager-installation.den-ersten-start-erkennen"
+        },
+        {
+          "source": "nach-der-aktivierung",
+          "id": "manager-installation.nach-der-aktivierung"
+        },
+        {
+          "source": "wenn-das-fenster-nicht-erscheint",
+          "id": "manager-installation.wenn-das-fenster-nicht-erscheint"
+        },
+        {
+          "source": "programmupdate-auf-diesem-arbeitsplatz",
+          "id": "manager-installation.programmupdate-auf-diesem-arbeitsplatz"
+        },
+        {
+          "source": "erster-wechsel-von-einem-alteren-piloten",
+          "id": "manager-installation.erster-wechsel-von-einem-alteren-piloten"
+        },
+        {
+          "source": "wenn-windows-den-updatehelfer-blockiert",
+          "id": "manager-installation.wenn-windows-den-updatehelfer-blockiert"
+        }
+      ],
+      "number": "31"
+    },
+    {
+      "id": "manager-activation",
+      "title": "Anhang B · Arbeitsplatz aktivieren",
+      "group": "ANHANG · MANAGER & ARBEITSPLATZ",
+      "file": "Manager-Aktivierung.de.md",
+      "imageVersion": "1.52.6",
+      "imageOrigin": "LOCAL-Dokumentationsaufnahme",
+      "sections": [
+        {
+          "source": "aktivierung-offnen",
+          "id": "manager-activation.aktivierung-offnen"
+        },
+        {
+          "source": "antrag-speichern-und-ubergeben",
+          "id": "manager-activation.antrag-speichern-und-ubergeben"
+        },
+        {
+          "source": "die-erhaltene-lizenz-importieren",
+          "id": "manager-activation.die-erhaltene-lizenz-importieren"
+        },
+        {
+          "source": "antrag-und-lizenz-auseinanderhalten",
+          "id": "manager-activation.antrag-und-lizenz-auseinanderhalten"
+        },
+        {
+          "source": "wenn-die-werkzeuge-gesperrt-bleiben",
+          "id": "manager-activation.wenn-die-werkzeuge-gesperrt-bleiben"
+        }
+      ],
+      "number": "32"
+    },
+    {
+      "id": "manager-project",
+      "title": "Anhang C · Projekt wählen und beginnen",
+      "group": "ANHANG · MANAGER & ARBEITSPLATZ",
+      "file": "Manager-Projekt.de.md",
+      "imageVersion": "1.52.6",
+      "imageOrigin": "LOCAL-Dokumentationsaufnahme",
+      "sections": [
+        {
+          "source": "ein-vorhandenes-projekt-offnen",
+          "id": "manager-project.ein-vorhandenes-projekt-offnen"
+        },
+        {
+          "source": "wann-die-ordnerfrage-erscheint",
+          "id": "manager-project.wann-die-ordnerfrage-erscheint"
+        },
+        {
+          "source": "der-interface-editor-zeigt-die-vorhandenen-module",
+          "id": "manager-project.der-interface-editor-zeigt-die-vorhandenen-module"
+        },
+        {
+          "source": "ohne-vorhandenes-projekt-beginnen",
+          "id": "manager-project.ohne-vorhandenes-projekt-beginnen"
+        },
+        {
+          "source": "dnc-erst-als-eigenen-schritt-einrichten",
+          "id": "manager-project.dnc-erst-als-eigenen-schritt-einrichten"
+        }
+      ],
+      "number": "33"
+    }
+  ]
+}
