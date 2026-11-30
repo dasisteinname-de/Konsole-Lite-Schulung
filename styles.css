@@ -31,3 +31,19 @@
 .search-results ul{list-style:none;padding:0;max-height:40vh;overflow:auto}
 .search-results li a{display:block;color:#e6eae7;padding:7px 4px;border-bottom:1px solid #59655d;line-height:1.4}
 .search-results p{color:#bac5be;font-size:11px}
+
+/* Der Leitsatz sitzt zwischen zwei gleich breiten Kopfbereichen. Auf schmalen
+   Geräten erhält er eine eigene Zeile statt Logo oder Kursmenü zu überdecken. */
+.topbar { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+.topbar-start, .topbar-end { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.topbar-end { justify-content: flex-end; }
+.topbar-end .breadcrumb { min-width: 0; flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.topbar-end .print-button { flex: none; }
+.topbar-tagline { color: #526134; font-size: 13px; font-weight: 600; line-height: 1.4; text-align: center; white-space: nowrap; }
+@media (max-width: 1050px) { .topbar-tagline { font-size: 12px; } }
+@media (max-width: 760px) {
+  .topbar { height: auto; min-height: 84px; padding-block: 8px; grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; }
+  .topbar-start { grid-column: 1; grid-row: 1; gap: 12px; }
+  .topbar-end { grid-column: 2; grid-row: 1; }
+  .topbar-tagline { grid-column: 1 / -1; grid-row: 2; white-space: normal; }
+}

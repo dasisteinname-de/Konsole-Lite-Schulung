@@ -35,10 +35,12 @@ die jeweilige Seite projektiert.
 
 Die schematische Darstellung zeigt den Aufbau, keine echte Steuerungsverbindung. Dateiinhalte werden nicht geöffnet.
 
-[Navigation selbst ausprobieren →](#/navigation-lab)
-
-[Module, Seiten und F1–F8 selbst projektieren →](#/project)
+[ConsoleLite Manager starten und den Arbeitsplatz aktivieren →](#/manager)
 
 [Interface Editor Schritt für Schritt →](#/interface-editor)
+
+[Im QML Editor Module, Seiten und F1–F8 projektieren →](#/project)
+
+[Navigation selbst ausprobieren →](#/navigation-lab)
 
 [PLC–Python-Schnittstelle: Datenwege, Interface Editor und Dateien →](#/plc-interface)

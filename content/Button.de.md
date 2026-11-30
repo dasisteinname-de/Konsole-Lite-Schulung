@@ -41,7 +41,8 @@ Der Editor zeigt die zur gewählten Aufgabe passenden Felder.
 
 Für `recipe`, `dialog`, `message`, `acknowledge`, `sequence` und `reset` gibt
 es derzeit keinen zusätzlichen eingebauten Dispatcher: Sie benutzen den
-Seitenfunktionsweg. Die konkreten Aufrufe stehen in Abschnitt 10. Die Aufnahme
+Seitenfunktionsweg. Die [Funktionsbeispiele](#/button/button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele)
+zeigen die konkreten Aufrufe. Die Aufnahme
 oben stammt aus 1.52.4; die Verträge hier sind am Quellstand für 1.54 geprüft.
 
 ## 3. Eine Zahl einmal setzen
@@ -127,8 +128,8 @@ vorhanden und ausführbar sein. Die Taste beschreibt den Aufruf, Python enthält
 seine tatsächliche Logik. Das [Grundkonzept](#/concept) zeigt die beiden Dateien.
 
 Eine eingetragene Python-Funktion kann auch einen eigenen Eingabeweg übernehmen.
-Für die einfache direkte Variablenaktion aus Abschnitt 3 bleibt das Funktionsfeld
-deshalb leer. Nicht vorsorglich mehrere Wege gleichzeitig eintragen.
+Beim [einmaligen Setzen einer Zahl](#/button/button.variable.set) bleibt das
+Funktionsfeld leer. Für jede Taste den passenden Eingabeweg wählen.
 
 ## 8. Radio bei Button ist nicht dieselbe Rückmeldung wie RadioButton
 

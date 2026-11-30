@@ -1,9 +1,10 @@
-# Module Seiten und Funktionstasten projektieren
+# QML Editor · Module, Seiten und Funktionstasten
 
-Du kennst jetzt die Bedienung der Konsole. Als Nächstes bereitest du eine eigene
-Seite im QML Editor vor: Modulbereich wählen, Seite anlegen, Namen vergeben und
-die festen Funktionstasten erkennen. Arbeite ausschließlich in der Kurskopie.
-Vorhandene Originalseiten bleiben erhalten.
+Öffne im ConsoleLite Manager den **QML Editor** für dieselbe Kurskopie wie im
+[Interface Editor](#/interface-editor). Hier gestaltest du die Bedienoberfläche
+des Projekts. Beginne mit einer eigenen Seite im passenden Modulbereich und
+lerne danach die festen Funktionstasten kennen. Für die Gestaltung einzelner
+Anzeigen und Eingaben führt die [Elementreferenz](#/elements) durch die Übungen.
 
 **Projektstruktur 1.54.0:** Im Manager die äußere Projektwurzel mit
 `Base/CONFIG` und `Module` wählen. Die tatsächlichen Modulpfade lauten
@@ -13,7 +14,9 @@ gemeinsame Konfiguration und Daten liegen unter `Base`. Die datierten
 Version öffnen oder ausdrücklich in eine neue Kopie migrieren. Das Öffnen
 allein stellt ihre Ordner nicht automatisch um.
 
-Für Start / Manual / Run, Zugriffsrechte und Austausch siehe außerdem die Kapitel 1.50.0 im Kursmenü. Die allgemeinen Navigationsaufnahmen stammen aus der Kurskopie; die Konfigurationsaufnahmen zeigen den gemeinsamen Dialog von 1.52.0.
+Für Start / Manual / Run und Rechte siehe [Konsolen & Zugriffsrechte](#/access-1500).
+Die allgemeinen Navigationsaufnahmen stammen aus der Kurskopie, die
+Konfigurationsaufnahmen zeigen den gemeinsamen Dialog von 1.52.0.
 
 ## Modul und Seite unterscheiden
 

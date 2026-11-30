@@ -5,8 +5,7 @@
     {
       "id": "start",
       "title": "Übersicht",
-      "group": "Übersicht",
-      "number": "0"
+      "group": "Übersicht"
     },
     {
       "id": "concept",
@@ -24,8 +23,41 @@
           "source": "vom-entwurf-zur-bedienung",
           "id": "concept.vom-entwurf-zur-bedienung"
         }
-      ],
-      "number": "1"
+      ]
+    },
+    {
+      "id": "manager",
+      "title": "ConsoleLite Manager · Start und Aktivierung",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Manager.de.md",
+      "imageVersion": "1.52.6",
+      "imageOrigin": "LOCAL-Dokumentationsaufnahme",
+      "sections": [
+        {
+          "source": "den-manager-starten",
+          "id": "manager.start"
+        },
+        {
+          "source": "den-arbeitsplatz-aktivieren",
+          "id": "manager.activation"
+        },
+        {
+          "source": "das-richtige-projekt-wahlen",
+          "id": "manager.project"
+        },
+        {
+          "source": "die-werkzeuge-zuordnen",
+          "id": "manager.tools"
+        },
+        {
+          "source": "vom-interface-zur-qml-seite",
+          "id": "manager.editors"
+        },
+        {
+          "source": "den-kursstart-prufen",
+          "id": "manager.check"
+        }
+      ]
     },
     {
       "id": "interface-editor",
@@ -83,8 +115,68 @@
           "source": "ergebnis-prufen",
           "id": "interface-editor.ergebnis-prufen"
         }
-      ],
-      "number": "2"
+      ]
+    },
+    {
+      "id": "project",
+      "title": "QML Editor · Module, Seiten und F1–F8",
+      "group": "BASIC Oberflächen · 2 Tage",
+      "file": "Projektaufbau.de.md",
+      "imageVersion": "1.44",
+      "sections": [
+        {
+          "source": "modul-und-seite-unterscheiden",
+          "id": "project.modul-und-seite-unterscheiden"
+        },
+        {
+          "source": "module-und-seiten-zentral-konfigurieren",
+          "id": "project.module-und-seiten-zentral-konfigurieren"
+        },
+        {
+          "source": "eine-neue-kursseite-anlegen",
+          "id": "project.eine-neue-kursseite-anlegen"
+        },
+        {
+          "source": "anzeigenamen-bearbeiten",
+          "id": "project.anzeigenamen-bearbeiten"
+        },
+        {
+          "source": "bestehende-seiten-bearbeiten",
+          "id": "project.bestehende-seiten-bearbeiten"
+        },
+        {
+          "source": "f1-bis-f8-auswahlen-und-beschriften",
+          "id": "common.functionbuttons"
+        },
+        {
+          "source": "module-und-seiten-ausblenden-oder-sperren",
+          "id": "project.module-und-seiten-ausblenden-oder-sperren"
+        },
+        {
+          "source": "mehrere-elemente-entfernen",
+          "id": "project.mehrere-elemente-entfernen"
+        },
+        {
+          "source": "interface-oder-projektmodul-entfernen",
+          "id": "project.interface-oder-projektmodul-entfernen"
+        },
+        {
+          "source": "von-der-projektstruktur-zur-seitengestaltung",
+          "id": "project.von-der-projektstruktur-zur-seitengestaltung"
+        },
+        {
+          "source": "python-modell-statt-qml-kontextname",
+          "id": "common.binding"
+        },
+        {
+          "source": "lehrseiten-und-cfg-test-in-1-52-1",
+          "id": "project.lehrseiten-und-cfg-test-in-1-52-1"
+        },
+        {
+          "source": "dnc-profil-als-einziger-verbindungsname-1-52-4",
+          "id": "project.dnc-profil-als-einziger-verbindungsname-1-52-4"
+        }
+      ]
     },
     {
       "id": "plc-interface",
@@ -118,8 +210,7 @@
           "source": "ungenutzte-verbindungen-sauber-entfernen",
           "id": "plc-interface.ungenutzte-verbindungen-sauber-entfernen"
         }
-      ],
-      "number": "3"
+      ]
     },
     {
       "id": "basic",
@@ -180,8 +271,7 @@
           "source": "abschlussvorfuhrung-basic",
           "id": "basic.abschlussvorfuhrung-basic"
         }
-      ],
-      "number": "4"
+      ]
     },
     {
       "id": "orientation",
@@ -222,76 +312,12 @@
           "source": "8-abschluss-der-bedienprobe",
           "id": "orientation.8-abschluss-der-bedienprobe"
         }
-      ],
-      "number": "5"
+      ]
     },
     {
       "id": "navigation-lab",
       "title": "Konsolenbedienung ausprobieren",
-      "group": "BASIC Oberflächen · 2 Tage",
-      "number": "6"
-    },
-    {
-      "id": "project",
-      "title": "Module Seiten und F1–F8",
-      "group": "BASIC Oberflächen · 2 Tage",
-      "file": "Projektaufbau.de.md",
-      "imageVersion": "1.44",
-      "sections": [
-        {
-          "source": "modul-und-seite-unterscheiden",
-          "id": "project.modul-und-seite-unterscheiden"
-        },
-        {
-          "source": "module-und-seiten-zentral-konfigurieren",
-          "id": "project.module-und-seiten-zentral-konfigurieren"
-        },
-        {
-          "source": "eine-neue-kursseite-anlegen",
-          "id": "project.eine-neue-kursseite-anlegen"
-        },
-        {
-          "source": "anzeigenamen-bearbeiten",
-          "id": "project.anzeigenamen-bearbeiten"
-        },
-        {
-          "source": "bestehende-seiten-bearbeiten",
-          "id": "project.bestehende-seiten-bearbeiten"
-        },
-        {
-          "source": "f1-bis-f8-auswahlen-und-beschriften",
-          "id": "common.functionbuttons"
-        },
-        {
-          "source": "module-und-seiten-ausblenden-oder-sperren",
-          "id": "project.module-und-seiten-ausblenden-oder-sperren"
-        },
-        {
-          "source": "mehrere-elemente-entfernen",
-          "id": "project.mehrere-elemente-entfernen"
-        },
-        {
-          "source": "interface-oder-projektmodul-entfernen",
-          "id": "project.interface-oder-projektmodul-entfernen"
-        },
-        {
-          "source": "von-der-projektstruktur-zur-seitengestaltung",
-          "id": "project.von-der-projektstruktur-zur-seitengestaltung"
-        },
-        {
-          "source": "python-modell-statt-qml-kontextname",
-          "id": "common.binding"
-        },
-        {
-          "source": "lehrseiten-und-cfg-test-in-1-52-1",
-          "id": "project.lehrseiten-und-cfg-test-in-1-52-1"
-        },
-        {
-          "source": "dnc-profil-als-einziger-verbindungsname-1-52-4",
-          "id": "project.dnc-profil-als-einziger-verbindungsname-1-52-4"
-        }
-      ],
-      "number": "7"
+      "group": "BASIC Oberflächen · 2 Tage"
     },
     {
       "id": "layout-1540",
@@ -311,8 +337,7 @@
           "source": "speichern-und-die-echte-ansicht-prufen",
           "id": "layout.verify"
         }
-      ],
-      "number": "8"
+      ]
     },
     {
       "id": "bmk",
@@ -357,8 +382,7 @@
           "source": "9-eine-zweite-positionskarte-erganzen",
           "id": "bmk.9-eine-zweite-positionskarte-erganzen"
         }
-      ],
-      "number": "9"
+      ]
     },
     {
       "id": "elements",
@@ -619,8 +643,7 @@
           "source": "gemeinsame-abschlusskontrolle",
           "id": "elements.common.gemeinsame-abschlusskontrolle"
         }
-      ],
-      "number": "10"
+      ]
     },
     {
       "id": "button",
@@ -693,8 +716,7 @@
           "source": "11-kombinationen-und-grenzen-gezielt-prufen",
           "id": "button.11-kombinationen-und-grenzen-gezielt-prufen"
         }
-      ],
-      "number": "11"
+      ]
     },
     {
       "id": "radio-button",
@@ -731,8 +753,7 @@
           "source": "7-wenn-das-ergebnis-uberrascht",
           "id": "radio-button.7-wenn-das-ergebnis-uberrascht"
         }
-      ],
-      "number": "12"
+      ]
     },
     {
       "id": "recipes",
@@ -801,14 +822,12 @@
           "source": "9-abnahmeszenarien-fur-die-eigene-rezepturmaske",
           "id": "recipes.9-abnahmeszenarien-fur-die-eigene-rezepturmaske"
         }
-      ],
-      "number": "13"
+      ]
     },
     {
       "id": "bmk-lab",
       "title": "BMK selbst ausprobieren",
-      "group": "BASIC Oberflächen · 2 Tage",
-      "number": "14"
+      "group": "BASIC Oberflächen · 2 Tage"
     },
     {
       "id": "advanced",
@@ -841,8 +860,7 @@
           "source": "was-der-kurs-nachweist",
           "id": "advanced.was-der-kurs-nachweist"
         }
-      ],
-      "number": "15"
+      ]
     },
     {
       "id": "advanced-units",
@@ -875,8 +893,7 @@
           "source": "selbstkontrolle",
           "id": "advanced-units.selbstkontrolle"
         }
-      ],
-      "number": "16"
+      ]
     },
     {
       "id": "advanced-chain",
@@ -909,8 +926,7 @@
           "source": "selbstkontrolle",
           "id": "advanced-chain.selbstkontrolle"
         }
-      ],
-      "number": "17"
+      ]
     },
     {
       "id": "advanced-call",
@@ -939,8 +955,7 @@
           "source": "selbstkontrolle",
           "id": "advanced-call.selbstkontrolle"
         }
-      ],
-      "number": "18"
+      ]
     },
     {
       "id": "advanced-diagnostics",
@@ -969,8 +984,7 @@
           "source": "partnerubung",
           "id": "advanced-diagnostics.partnerubung"
         }
-      ],
-      "number": "19"
+      ]
     },
     {
       "id": "advanced-station",
@@ -995,8 +1009,7 @@
           "source": "partnerkontrolle",
           "id": "advanced-station.partnerkontrolle"
         }
-      ],
-      "number": "20"
+      ]
     },
     {
       "id": "advanced-visualizers",
@@ -1061,8 +1074,7 @@
           "source": "abschlusskontrolle",
           "id": "advanced-visualizers.abschlusskontrolle"
         }
-      ],
-      "number": "21"
+      ]
     },
     {
       "id": "quickguide",
@@ -1086,14 +1098,12 @@
           "source": "anzeige-und-fehler-verstehen",
           "id": "quickguide.anzeige-und-fehler-verstehen"
         }
-      ],
-      "number": "22"
+      ]
     },
     {
       "id": "sequence-lab",
       "title": "Eine Schrittkette verstehen",
-      "group": "FORTGESCHRITTENE Abläufe · 2 Tage",
-      "number": "23"
+      "group": "FORTGESCHRITTENE Abläufe · 2 Tage"
     },
     {
       "id": "access-1500",
@@ -1121,8 +1131,7 @@
           "source": "explorer-und-cfg-zentral-einstellen",
           "id": "access-1500.explorer-und-cfg-zentral-einstellen"
         }
-      ],
-      "number": "24"
+      ]
     },
     {
       "id": "transfer-1500",
@@ -1150,8 +1159,7 @@
           "source": "automatischer-wiederanlauf-nach-python-abbruch-1-54-0",
           "id": "transfer.recovery"
         }
-      ],
-      "number": "25"
+      ]
     },
     {
       "id": "pool-1500",
@@ -1197,8 +1205,7 @@
           "source": "gemeinsamer-apppool-heutiger-stand-und-nachster-schritt",
           "id": "pool-1500.gemeinsamer-apppool-heutiger-stand-und-nachster-schritt"
         }
-      ],
-      "number": "26"
+      ]
     },
     {
       "id": "cfg-1500",
@@ -1222,8 +1229,7 @@
           "source": "von-der-parameterliste-zur-rezepturstruktur",
           "id": "cfg-1500.von-der-parameterliste-zur-rezepturstruktur"
         }
-      ],
-      "number": "27"
+      ]
     },
     {
       "id": "trend-1500",
@@ -1297,8 +1303,7 @@
           "source": "glattung-bewusst-prufen",
           "id": "trend-1500.glattung-bewusst-prufen"
         }
-      ],
-      "number": "28"
+      ]
     },
     {
       "id": "overview",
@@ -1334,14 +1339,12 @@
           "source": "was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird",
           "id": "overview.was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird"
         }
-      ],
-      "number": "29"
+      ]
     },
     {
       "id": "reference",
       "title": "Begriffe & Grenzen",
-      "group": "NACHSCHLAGEN",
-      "number": "30"
+      "group": "NACHSCHLAGEN"
     },
     {
       "id": "manager-installation",
@@ -1379,8 +1382,7 @@
           "source": "wenn-windows-den-updatehelfer-blockiert",
           "id": "manager-installation.wenn-windows-den-updatehelfer-blockiert"
         }
-      ],
-      "number": "31"
+      ]
     },
     {
       "id": "manager-activation",
@@ -1410,8 +1412,7 @@
           "source": "wenn-die-werkzeuge-gesperrt-bleiben",
           "id": "manager-activation.wenn-die-werkzeuge-gesperrt-bleiben"
         }
-      ],
-      "number": "32"
+      ]
     },
     {
       "id": "manager-project",
@@ -1441,8 +1442,7 @@
           "source": "dnc-erst-als-eigenen-schritt-einrichten",
           "id": "manager-project.dnc-erst-als-eigenen-schritt-einrichten"
         }
-      ],
-      "number": "33"
+      ]
     }
   ]
 }

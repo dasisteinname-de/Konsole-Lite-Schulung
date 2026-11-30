@@ -38,7 +38,11 @@ async function build() {
       if (name === 'app-pool-publish-form-local-1527.png') version = '1.52.7';
       if (!version) throw new Error(`Bildstand für ${file} fehlt`);
       const digest=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/images',name))).digest('hex').slice(0,12);
-      const origin = suppliedManagerImages.has(name) || suppliedEditorImages.has(name) ? 'Anwenderaufnahme' : name === 'app-pool-publish-form-local-1527.png' || localEditorImages.has(name) ? 'LOCAL-Editoraufnahme' : imageOrigin;
+      let origin = suppliedManagerImages.has(name) || suppliedEditorImages.has(name) ? 'Anwenderaufnahme' : name === 'app-pool-publish-form-local-1527.png' || localEditorImages.has(name) ? 'LOCAL-Editoraufnahme' : imageOrigin;
+      if (name === 'manager/manager-overview-local-1540.png') {
+        version = '1.54.0';
+        origin = 'LOCAL-Dokumentationsaufnahme · Quellenstand';
+      }
       return `<figure><img src="assets/images/${name}?v=${digest}" alt="${alt} · ${origin} ${version}" loading="lazy" tabindex="0"><figcaption>${alt} · ${origin} ${version} · Anklicken zum Vergrößern</figcaption></figure>`;
     });
     data[id] = { title, number, group, html, headings, search: md.replace(/!\[[^\]]*\]\([^)]*\)/g, '') };

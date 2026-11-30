@@ -12,7 +12,7 @@ Maschinensteuerungsquellen.
 | Lernen und ausprobieren | [Lernwerkstatt](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/) |
 | Aktuelle Bedienwege | [Zugriff](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/access-1500), [Transfer](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/transfer-1500), [CFG](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/cfg-1500), [AppPool](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/pool-1500) |
 | Interface Editor | [Basic · Schritt für Schritt mit aktuellen Editoraufnahmen](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/interface-editor) |
-| Manager und Arbeitsplatz | [Installation & Update](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-installation), [Aktivierung](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-activation), [Projekt wählen](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-project) |
+| Manager und Arbeitsplatz | [Kapitel 2 · ConsoleLite Manager](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager), [Installation & Update](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-installation), [Aktivierung](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-activation) |
 | PLC–Python-Konzept | [Interface Editor, Datenwege und PLC_PY_COM · Diskussionsentwurf](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/plc-interface) |
 | Nachschlagen | [Grundelemente](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/elements), [Trend / XY](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/trend-1500), [Begriffe](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/reference) |
 
@@ -39,13 +39,13 @@ Stand wird nach dem Pages-Deployment separat geprüft.
 
 Die neue **Übersicht** ist der bildbetonte Einstieg: vorhandene interaktive
 Konsolenbedienung mit Hintergrundmagazin, Balancing, INFO, Rezepturen und
-Vakuum Clamp sowie zehn Werkzeuggalerien. Das Kursmenü öffnet die vollständigen
+Vakuum Clamp sowie die Galerien zu Manager und Werkzeugen. Das Kursmenü öffnet die vollständigen
 Unterlagen. Der [kurze Videoablauf und die Bildherkunft](docs/Uebersicht-Video.de.md)
 erklären die Präsentation und den Unterschied zwischen Bildtour und echter VM.
 
-- **Basic · zwei Tage:** zuerst Konsolenbedienung mit MAIN, Modulen, Seiten,
-  Meldungen, INFO, Zoom und F1–F8. Danach Projektaufbau und Oberflächengestaltung
-  im QML Editor, mit BMK-LED-Bildfolge und Übungen für 17 Grundelemente.
+- **Basic · zwei Tage:** Grundkonzept, Arbeitsplatz im Manager aktivieren,
+  Variablen im Interface Editor vorbereiten und Seiten im QML Editor gestalten.
+  Die Übungen vertiefen Konsolenbedienung, die BMK-LED-Bildfolge und 17 Grundelemente.
   Bei allen 17 Elementen steht die echte lokale Live-Ansicht vor dem zugehörigen
   Editorbild; die 3D-Szene setzt eine funktionierende Qt3D-Grafikumgebung voraus.
 - **Fortgeschrittene · zwei Tage:** sechs bebilderte Lektionen zu Grundtypen,
@@ -87,10 +87,10 @@ Der Status steht unter Settings → Pages beziehungsweise Actions.
 
 ### Nummerierte Artikel und Editor-Kontexthilfe · 1.54.0
 
-`content/catalog.de.json` bestimmt die Reihenfolge und ausdrücklich vergebenen
-Kapitelnummern. Das Einfügen oder Verschieben eines Kapitels nummeriert andere
-Kapitel nicht automatisch um. Übersicht und interaktive Lernmodelle tragen eine
-Menünummer; nur die eigentlichen Markdown-Kursartikel besitzen Abschnittsnummern.
+`content/catalog.de.json` bestimmt die Reihenfolge. Die Kapitelnummer ergibt
+sich aus der Menüposition, beginnend mit 0 für die Übersicht. Beim Einfügen
+oder Verschieben eines Kapitels berechnet der Build alle Nummern neu.
+Die Markdown-Kursartikel erhalten zusätzlich Abschnittsnummern.
 Die Artikel-IDs bleiben davon unabhängig. Bei einer umbenannten Überschrift
 deren `source` im Katalog anpassen und die bestehende `id` erhalten. Neue
 Überschriften benötigen einen eigenen Eintrag. Der Build prüft fehlende und
@@ -106,6 +106,8 @@ node tools/build-content.cjs --export-editor=D:/Pfad/Zum/Editor/Tools/Docs
 
 Der Export enthält ausschließlich öffentliche Artikelziele mit Nummer und Titel.
 Die Editorhilfe liest diese Datei lokal und öffnet erst beim Klick die Website.
+Installierte Editoren zeigen die mitgelieferten Nummern. Die stabilen Links
+führen bei einer späteren Umnummerierung zum gleichen Artikel.
 Ohne Internet bleiben die kurze Eigenschaftserklärung und das mitgelieferte
 Handbuch verfügbar. Ein Browserstart bestätigt keine erreichbare Website.
 Ein Hilfeexport veröffentlicht die Website nicht; die Bereitstellung erfolgt
@@ -167,12 +169,11 @@ A3-PDF gehören dazu. Die neue PLC-Generierung, Übergabesynchronisierung und
 Regel der Ausgangsübertragung sind ausdrücklich noch nicht implementiert.
 Änderungen am Konzept werden in diesem Kapitel und seinen Grafiken gepflegt.
 
-Interface Editor und PLC–Python-Schnittstelle stehen als benachbarte Basic-Kapitel
-im Kursmenü. Die Interface-Galerie führt direkt zur Editoranleitung. Vier neue
+Manager, Interface Editor und QML Editor stehen in dieser Reihenfolge im
+Basic-Kursmenü. Die Interface-Galerie führt direkt zur Editoranleitung. Vier
 Qt-Aufnahmen aus einem erfundenen LOCAL-Kursprojekt zeigen 1.52.4; der ältere
 Stationsabschnitt wurde zur aktuellen Verbindung-/Transferlektion überarbeitet.
 
 Im PLC–Python-Zielkonzept entfällt die Signal-Richtungswahl: Jede gebundene
 PLC-Variable besitzt ein vollständiges Lese- und Rückschreibmapping, auch bei
-unverändertem Wert. Die ersten drei Basic-Punkte sind Grundkonzept, Interface
-Editor und PLC–Python-Schnittstelle. Die technische Synchronisierung bleibt offen.
+unverändertem Wert. Die technische Synchronisierung bleibt offen.

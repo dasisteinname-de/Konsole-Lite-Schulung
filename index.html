@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ConsoleLite entdecken: interaktive Konsolenbedienung, zehn Werkzeuge und bebilderte Übungen für Servicetechniker.">
+  <meta name="description" content="ConsoleLite entdecken: interaktive Konsolenbedienung, Manager, Editoren und bebilderte Übungen für Servicetechniker.">
   <meta name="color-scheme" content="light">
   <title>ConsoleLite · Lernwerkstatt</title>
   <link rel="icon" href="assets/favicon.svg?v=33e8020371d2" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=c6a14b971c7f">
+  <link rel="stylesheet" href="styles.css?v=23113fba7899">
   <link rel="stylesheet" href="console-lab.css?v=5e69cef75410">
-  <link rel="stylesheet" href="overview.css?v=c81af265bd2d">
-  <script src="overview.js?v=207ae3de82a7" defer></script>
-  <script src="content.js?v=9d82e6dec3a5" defer></script>
+  <link rel="stylesheet" href="overview.css?v=a8fc71616049">
+  <script src="overview.js?v=b63a99995cce" defer></script>
+  <script src="content.js?v=6b028c163bdd" defer></script>
   <script src="console-lab.js?v=9ab416c6c88c" defer></script>
   <script src="concept-lab.js?v=687f46f3f8c1" defer></script>
   <script src="course-navigation.js?v=271f87c50efd" defer></script>
@@ -28,43 +28,44 @@
     <nav id="course-nav">
       <a href="#/start" data-page="start"><span class="nav-number">0</span>Übersicht</a>
       <p class="nav-group">BASIC Oberflächen · 2 Tage</p><a href="#/concept" data-page="concept"><span class="nav-number">1</span>Das Grundkonzept · Workspace bis Element</a>
-      <a href="#/interface-editor" data-page="interface-editor"><span class="nav-number">2</span>Interface Editor Schritt für Schritt</a>
-      <a href="#/plc-interface" data-page="plc-interface"><span class="nav-number">3</span>PLC–Python-Schnittstelle</a>
-      <a href="#/basic" data-page="basic"><span class="nav-number">4</span>Einstieg &amp; Tagesplan</a>
-      <a href="#/orientation" data-page="orientation"><span class="nav-number">5</span>ConsoleLite kennenlernen</a>
-      <a href="#/navigation-lab" data-page="navigation-lab"><span class="nav-number">6</span>Konsolenbedienung ausprobieren</a>
-      <a href="#/project" data-page="project"><span class="nav-number">7</span>Module Seiten und F1–F8</a>
-      <a href="#/layout-1540" data-page="layout-1540"><span class="nav-number">8</span>Bereiche und wiederholte Elemente</a>
-      <a href="#/bmk" data-page="bmk"><span class="nav-number">9</span>BMK LED Schritt für Schritt</a>
-      <a href="#/elements" data-page="elements"><span class="nav-number">10</span>Die Grundelemente</a>
-      <a href="#/button" data-page="button"><span class="nav-number">11</span>Button Schritt für Schritt</a>
-      <a href="#/radio-button" data-page="radio-button"><span class="nav-number">12</span>RadioButton Schritt für Schritt</a>
-      <a href="#/recipes" data-page="recipes"><span class="nav-number">13</span>Rezepturen Schritt für Schritt</a>
-      <a href="#/bmk-lab" data-page="bmk-lab"><span class="nav-number">14</span>BMK selbst ausprobieren</a>
-      <p class="nav-group">FORTGESCHRITTENE Abläufe · 2 Tage</p><a href="#/advanced" data-page="advanced"><span class="nav-number">15</span>Fortgeschrittene · Tagesplan</a>
-      <a href="#/advanced-units" data-page="advanced-units"><span class="nav-number">16</span>Grundtyp &amp; Unit</a>
-      <a href="#/advanced-chain" data-page="advanced-chain"><span class="nav-number">17</span>Eine Schrittkette aufbauen</a>
-      <a href="#/advanced-call" data-page="advanced-call"><span class="nav-number">18</span>CALL SK · AUTO &amp; HAND</a>
-      <a href="#/advanced-diagnostics" data-page="advanced-diagnostics"><span class="nav-number">19</span>Diagnose &amp; Wiederanlauf</a>
-      <a href="#/advanced-station" data-page="advanced-station"><span class="nav-number">20</span>Verbindung &amp; Transfer prüfen</a>
-      <a href="#/advanced-visualizers" data-page="advanced-visualizers"><span class="nav-number">21</span>Unit-Taste &amp; Ablaufanzeigen</a>
-      <a href="#/quickguide" data-page="quickguide"><span class="nav-number">22</span>CALL SK Kurzbedienung</a>
-      <a href="#/sequence-lab" data-page="sequence-lab"><span class="nav-number">23</span>Eine Schrittkette verstehen</a>
-      <p class="nav-group">Zugriff und Austausch · ab 1.50</p><a href="#/access-1500" data-page="access-1500"><span class="nav-number">24</span>1.50.0 · Konsolen &amp; Zugriffsrechte</a>
-      <a href="#/transfer-1500" data-page="transfer-1500"><span class="nav-number">25</span>Vom Editor auf die TNC</a>
-      <a href="#/pool-1500" data-page="pool-1500"><span class="nav-number">26</span>AppPool · veröffentlichen &amp; importieren</a>
-      <a href="#/cfg-1500" data-page="cfg-1500"><span class="nav-number">27</span>CFG · Vollkatalog &amp; Rezepturvorlagen</a>
-      <a href="#/trend-1500" data-page="trend-1500"><span class="nav-number">28</span>Trend-/XY-Diagramm · Aufnahme &amp; Ansicht</a>
-      <p class="nav-group">NACHSCHLAGEN</p><a href="#/overview" data-page="overview"><span class="nav-number">29</span>Kurs &amp; Vorbereitung</a>
-      <a href="#/reference" data-page="reference"><span class="nav-number">30</span>Begriffe &amp; Grenzen</a>
-      <p class="nav-group">ANHANG · MANAGER &amp; ARBEITSPLATZ</p><a href="#/manager-installation" data-page="manager-installation"><span class="nav-number">31</span>Anhang A · Manager installieren und starten</a>
-      <a href="#/manager-activation" data-page="manager-activation"><span class="nav-number">32</span>Anhang B · Arbeitsplatz aktivieren</a>
-      <a href="#/manager-project" data-page="manager-project"><span class="nav-number">33</span>Anhang C · Projekt wählen und beginnen</a>
+      <a href="#/manager" data-page="manager"><span class="nav-number">2</span>ConsoleLite Manager · Start und Aktivierung</a>
+      <a href="#/interface-editor" data-page="interface-editor"><span class="nav-number">3</span>Interface Editor Schritt für Schritt</a>
+      <a href="#/project" data-page="project"><span class="nav-number">4</span>QML Editor · Module, Seiten und F1–F8</a>
+      <a href="#/plc-interface" data-page="plc-interface"><span class="nav-number">5</span>PLC–Python-Schnittstelle</a>
+      <a href="#/basic" data-page="basic"><span class="nav-number">6</span>Einstieg &amp; Tagesplan</a>
+      <a href="#/orientation" data-page="orientation"><span class="nav-number">7</span>ConsoleLite kennenlernen</a>
+      <a href="#/navigation-lab" data-page="navigation-lab"><span class="nav-number">8</span>Konsolenbedienung ausprobieren</a>
+      <a href="#/layout-1540" data-page="layout-1540"><span class="nav-number">9</span>Bereiche und wiederholte Elemente</a>
+      <a href="#/bmk" data-page="bmk"><span class="nav-number">10</span>BMK LED Schritt für Schritt</a>
+      <a href="#/elements" data-page="elements"><span class="nav-number">11</span>Die Grundelemente</a>
+      <a href="#/button" data-page="button"><span class="nav-number">12</span>Button Schritt für Schritt</a>
+      <a href="#/radio-button" data-page="radio-button"><span class="nav-number">13</span>RadioButton Schritt für Schritt</a>
+      <a href="#/recipes" data-page="recipes"><span class="nav-number">14</span>Rezepturen Schritt für Schritt</a>
+      <a href="#/bmk-lab" data-page="bmk-lab"><span class="nav-number">15</span>BMK selbst ausprobieren</a>
+      <p class="nav-group">FORTGESCHRITTENE Abläufe · 2 Tage</p><a href="#/advanced" data-page="advanced"><span class="nav-number">16</span>Fortgeschrittene · Tagesplan</a>
+      <a href="#/advanced-units" data-page="advanced-units"><span class="nav-number">17</span>Grundtyp &amp; Unit</a>
+      <a href="#/advanced-chain" data-page="advanced-chain"><span class="nav-number">18</span>Eine Schrittkette aufbauen</a>
+      <a href="#/advanced-call" data-page="advanced-call"><span class="nav-number">19</span>CALL SK · AUTO &amp; HAND</a>
+      <a href="#/advanced-diagnostics" data-page="advanced-diagnostics"><span class="nav-number">20</span>Diagnose &amp; Wiederanlauf</a>
+      <a href="#/advanced-station" data-page="advanced-station"><span class="nav-number">21</span>Verbindung &amp; Transfer prüfen</a>
+      <a href="#/advanced-visualizers" data-page="advanced-visualizers"><span class="nav-number">22</span>Unit-Taste &amp; Ablaufanzeigen</a>
+      <a href="#/quickguide" data-page="quickguide"><span class="nav-number">23</span>CALL SK Kurzbedienung</a>
+      <a href="#/sequence-lab" data-page="sequence-lab"><span class="nav-number">24</span>Eine Schrittkette verstehen</a>
+      <p class="nav-group">Zugriff und Austausch · ab 1.50</p><a href="#/access-1500" data-page="access-1500"><span class="nav-number">25</span>1.50.0 · Konsolen &amp; Zugriffsrechte</a>
+      <a href="#/transfer-1500" data-page="transfer-1500"><span class="nav-number">26</span>Vom Editor auf die TNC</a>
+      <a href="#/pool-1500" data-page="pool-1500"><span class="nav-number">27</span>AppPool · veröffentlichen &amp; importieren</a>
+      <a href="#/cfg-1500" data-page="cfg-1500"><span class="nav-number">28</span>CFG · Vollkatalog &amp; Rezepturvorlagen</a>
+      <a href="#/trend-1500" data-page="trend-1500"><span class="nav-number">29</span>Trend-/XY-Diagramm · Aufnahme &amp; Ansicht</a>
+      <p class="nav-group">NACHSCHLAGEN</p><a href="#/overview" data-page="overview"><span class="nav-number">30</span>Kurs &amp; Vorbereitung</a>
+      <a href="#/reference" data-page="reference"><span class="nav-number">31</span>Begriffe &amp; Grenzen</a>
+      <p class="nav-group">ANHANG · MANAGER &amp; ARBEITSPLATZ</p><a href="#/manager-installation" data-page="manager-installation"><span class="nav-number">32</span>Anhang A · Manager installieren und starten</a>
+      <a href="#/manager-activation" data-page="manager-activation"><span class="nav-number">33</span>Anhang B · Arbeitsplatz aktivieren</a>
+      <a href="#/manager-project" data-page="manager-project"><span class="nav-number">34</span>Anhang C · Projekt wählen und beginnen</a>
     </nav>
     <p id="search-empty" hidden>Kein Kapitel gefunden.</p>
     </aside>
   <div class="workspace">
-    <header class="topbar"><button class="menu-button" id="menu-toggle" aria-expanded="false" aria-controls="sidebar">☰ <span>Kursmenü</span></button><a class="topbar-home" href="#/start" aria-label="ConsoleLite Lernwerkstatt · zur Übersicht"><img class="topbar-home-mark" src="assets/favicon.svg?v=33e8020371d2" width="40" height="40" alt="CL7"><span>ConsoleLite<small>LERNWERKSTATT</small></span></a><span class="breadcrumb" id="breadcrumb">Lernwerkstatt / Übersicht</span><span class="draft-badge">Sehen. Verstehen. Selbst gestalten.</span><button class="print-button" id="print">Drucken</button></header>
+    <header class="topbar"><div class="topbar-start"><button class="menu-button" id="menu-toggle" aria-expanded="false" aria-controls="sidebar">☰ <span>Kursmenü</span></button><a class="topbar-home" href="#/start" aria-label="ConsoleLite Lernwerkstatt · zur Übersicht"><img class="topbar-home-mark" src="assets/favicon.svg?v=33e8020371d2" width="40" height="40" alt="CL7"><span>ConsoleLite<small>LERNWERKSTATT</small></span></a></div><span class="topbar-tagline">Eine Idee. Viele Möglichkeiten.</span><div class="topbar-end"><span class="breadcrumb" id="breadcrumb">Lernwerkstatt / Übersicht</span><button class="print-button" id="print">Drucken</button></div></header>
     <main id="main" tabindex="-1"></main>
     <footer class="site-footer"><span>Technik soll dem Menschen Zeit, Klarheit und Freude zurückgeben.</span><span>Öffentliche Schulung. Softwareprojekt separat.</span></footer>
   </div>

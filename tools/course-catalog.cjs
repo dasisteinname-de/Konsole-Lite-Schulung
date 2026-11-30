@@ -7,20 +7,27 @@ const slug = text => text.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const plain = html => html.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"')
   .replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
-const displayTitle = text => text.replace(/^\d+\s*[.·]\s+/, '');
+function displayTitle(text) {
+  // Versionsstände sind Fachinhalt, keine zweite Artikelnummer. Eine nackte
+  // dreiteilige Zahl bleibt deshalb erhalten; eine Ordinalfolge wie 1.2.3.
+  // hat dagegen einen abschließenden Punkt vor dem eigentlichen Titel.
+  if (/^\d+\.\d+\.\d+(?:[-+][a-z0-9.-]+)?(?=\s|:|$)/i.test(plain(text))) return text;
+  // Auch die bisherigen BMK-/Navigationsüberschriften tragen eine alte Nummer
+  // ohne Punkt. Nur die Anzeige kürzen; slug/alias entstehen weiter unten aus
+  // dem vollständigen Originaltitel. 2D/3D und „Tag 1“ passen nicht auf dieses
+  // Muster und bleiben ebenso wie datierte Bildbeschriftungen unverändert.
+  return text.replace(/^\d+(?:\.\d+)*(?:\s*[.·])?\s+/, '');
+}
 
 function readCatalog(root) {
   const catalog = JSON.parse(fs.readFileSync(path.join(root, 'content/catalog.de.json'), 'utf8'));
   if (catalog.schema_version !== 1) throw new Error('Unbekannter Schulungskatalog');
   const ids = new Set();
-  const numbers = new Set();
-  for (const entry of catalog.entries) {
+  // Die Menüposition bestimmt die sichtbare Nummer. URLs verwenden stabile IDs.
+  for (const [position, entry] of catalog.entries.entries()) {
     if (ids.has(entry.id)) throw new Error(`Doppeltes Kapitel: ${entry.id}`);
-    if (typeof entry.number !== 'string' || !/^(0|[1-9]\d*)$/.test(entry.number) || numbers.has(entry.number)) {
-      throw new Error(`Kapitelnummer fehlt oder ist doppelt: ${entry.id}`);
-    }
     ids.add(entry.id);
-    numbers.add(entry.number);
+    entry.number = String(position);
   }
   return catalog;
 }
