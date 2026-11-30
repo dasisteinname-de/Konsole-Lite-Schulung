@@ -54,10 +54,15 @@ window.createConsoleNavigationLab = function ({ main, escape, compact = false, o
   let disposed = false;
   main.classList.toggle('compact-console-lab', compact);
   main.innerHTML = `
-    <div class="eyebrow">Basic · Konsolenbedienung ausprobieren</div>
-    <h1 class="lab-title">Erst orientieren, dann gestalten</h1>
-    <p class="lab-lead">Öffne Menüs, wechsle Module und Seiten und probiere die Lupe. Die Anordnung folgt dem Konsolenrahmen. Das Lernmodell zeigt fünf Beispielmodule mit Kursansichten und keine Maschinenfunktionen.</p>
-    <div class="console-training" aria-label="Interaktives Konsolen-Lernmodell">
+    <header class="console-lab-intro">
+      <div class="console-lab-title">
+        <span class="eyebrow">Basic · Konsolenbedienung ausprobieren</span>
+        <h1>Erst orientieren, dann gestalten</h1>
+      </div>
+      <p>Öffne Menüs, wechsle Module und Seiten und probiere die Lupe am Beispiel von fünf Modulen.</p>
+    </header>
+    <div class="console-lab-layout">
+    <section class="console-training" aria-label="Interaktives Konsolen-Lernmodell">
       <div class="console-training-label">CONSOLELITE · KONSOLENBEDIENUNG <span>Browsermodell · ohne Maschinenverbindung</span></div>
       <div class="console-toolbar">
         <button id="console-main" class="console-control">MAIN</button>
@@ -92,17 +97,28 @@ window.createConsoleNavigationLab = function ({ main, escape, compact = false, o
         </section>
       </div>
       <div class="console-location" id="console-location"></div>
+    </section>
+    <aside class="console-exercise" aria-labelledby="console-exercise-title">
+      <div class="console-exercise-heading">
+        <h2 id="console-exercise-title">Deine Bedienprobe</h2>
+        <span id="console-progress"></span>
+      </div>
+      <ul class="console-tasks" id="console-tasks"></ul>
+      <p class="console-explanation" id="console-explanation" role="status">Beginne auf MAIN. Wähle eine Kachel oder öffne die Modulliste oben.</p>
+      <button id="console-reset" class="button">Bedienprobe zurücksetzen</button>
+      <a class="console-lesson-link" href="#/orientation">Bedienung mit echten Konsolenbildern →</a>
+    </aside>
     </div>
-    <p class="console-explanation" id="console-explanation" role="status">Beginne auf MAIN. Wähle eine Kachel oder öffne die Modulliste oben.</p>
-    <section class="task-box"><h2>Deine Bedienprobe <span id="console-progress">0 / 9</span></h2><p>Die Häkchen erscheinen durch deine Bedienung. Es gibt keine Verbindung zu einer Konsole oder PLC.</p><ul class="console-tasks" id="console-tasks"></ul><div class="button-row"><button id="console-reset" class="button">Bedienprobe zurücksetzen</button><a class="button" href="#/orientation">Bedienung mit echten Konsolenbildern →</a></div></section>
-    <div class="notice blue">Das Modell bildet ausgewählte Navigationswege nach, nicht die vollständige Konsole. F1–F8 erzeugen hier nur Lernhinweise. Dokumenttexte und Meldungen sind Beispiele; Meldungsfenster schließen bedeutet nicht Fehler quittieren.</div>
     `;
   const q = id => main.querySelector('#' + id);
   const describe = text => { if (!disposed) q('console-explanation').textContent = text; };
   function task(name) { completed.add(name); drawTasks(); }
   function drawTasks() {
     if (disposed) return;
-    q('console-tasks').innerHTML = tasks.map(name => `<li class="${completed.has(name) ? 'done' : ''}"><span aria-hidden="true">${completed.has(name) ? '✓' : '○'}</span> ${escape(name)}</li>`).join('');
+    q('console-tasks').innerHTML = tasks.map(name => {
+      const done = completed.has(name);
+      return `<li class="${done ? 'done' : ''}"><span role="img" aria-label="${done ? 'Erledigt' : 'Offen'}">${done ? '✓' : '○'}</span>${escape(name)}</li>`;
+    }).join('');
     q('console-progress').textContent = `${completed.size} / ${tasks.length}`;
   }
   function drawMenu() {
@@ -135,28 +151,16 @@ window.createConsoleNavigationLab = function ({ main, escape, compact = false, o
   function drawScale() {
     if (disposed) return;
     const viewport = q('console-viewport');
-    // In der kompakten Übersicht bedeutet 100 %: vollständig einpassen.
+    // In der Übersicht und der Bedienprobe bedeutet 100 %: vollständig einpassen.
     // Der Scrollmodus steht vor der Messung fest. Automatische Leisten dürfen
     // nicht selbst die Messgröße des nächsten ResizeObserver-Aufrufs ändern.
-    if (compact) viewport.classList.toggle('is-zoomed', zoom > 1);
-    const baseWidth = Math.max(compact ? 1 : 240, viewport.clientWidth);
-    if (compact) {
-      // Derselbe Navigationsbaustein, aber in der festen Präsentationsfläche.
-      const height = viewport.clientHeight;
-      q('console-space').style.width = `${baseWidth * zoom}px`;
-      q('console-space').style.height = `${height * zoom}px`;
-      q('console-sheet').style.width = `${baseWidth}px`;
-      q('console-sheet').style.height = `${height}px`;
-      q('console-sheet').style.minHeight = '0';
-      q('console-sheet').style.transform = `scale(${zoom})`;
-      return;
-    }
-
+    viewport.classList.toggle('is-zoomed', zoom > 1);
+    const baseWidth = viewport.clientWidth;
+    const height = viewport.clientHeight;
     q('console-space').style.width = `${baseWidth * zoom}px`;
+    q('console-space').style.height = `${height * zoom}px`;
     q('console-sheet').style.width = `${baseWidth}px`;
-    q('console-sheet').style.height = 'auto';
-    q('console-sheet').style.minHeight = '360px';
-    q('console-space').style.height = `${Math.max(360, q('console-sheet').scrollHeight) * zoom}px`;
+    q('console-sheet').style.height = `${height}px`;
     q('console-sheet').style.transform = `scale(${zoom})`;
   }
   function draw() {

@@ -22,32 +22,13 @@ body[data-page="start"] #main { max-width: none; padding: 12px 36px 16px; height
 .overview-presentation { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
 .overview-stage { min-height: 0; flex: 1; border: 1px solid #465047; border-radius: 10px; overflow: hidden; background: #202427; box-shadow: 0 18px 35px #24352713; }
 .compact-console-lab { display: flex; flex-direction: column; }
-.compact-console-lab > :not(.console-training) { display: none; }
-.compact-console-lab .console-training { margin: 0; height: 100%; border: 0; border-radius: 0; display: flex; flex-direction: column; min-height: 0; }
-.compact-console-lab .console-training-label { flex: none; padding: 8px 12px; }
-.compact-console-lab .console-toolbar { flex: none; }
-.compact-console-lab .console-working-area { flex: 1; min-height: 0; }
-.compact-console-lab .console-viewport { height: 100%; min-height: 0; overflow: hidden; }
-/* Feste Leisten beim Vergrößern verhindern den Wechsel zwischen zwei
-   Messflächen. Bei 100 % passt die Maske ohne äußere Scrollleisten hinein. */
-.compact-console-lab .console-viewport.is-zoomed { overflow: scroll; }
-.compact-console-lab .console-sheet { padding: 9px; display: flex; align-items: center; justify-content: center; }
-.compact-console-lab .console-sheet .console-reference-image { width: 100%; height: 100%; object-fit: contain; object-position: center; }
-.compact-console-lab .console-reference-frame { width: 100%; height: 100%; }
-.compact-console-lab .console-sheet:has(.console-document), .compact-console-lab .console-sheet:has(.console-module-tiles) { display: block; overflow: auto; }
-.compact-console-lab .console-sheet > p { margin: 0 0 12px; }
-.compact-console-lab .console-sheet h2 { font-size: 21px; }
-.compact-console-lab .console-document { padding: clamp(18px, 3vw, 40px); }
-.compact-console-lab .console-document h3 { font-size: 27px; }
-.compact-console-lab .console-document p { font-size: 14px; }
-.compact-console-lab .console-function-bar { width: 64px; }
-.compact-console-lab .console-function-bar button { min-height: 0; }
-.compact-console-lab .console-function-bar small { display: none; }
-.compact-console-lab .console-location { flex: none; }
+.compact-console-lab .console-lab-intro, .compact-console-lab .console-exercise { display: none; }
+.compact-console-lab .console-lab-layout { display: flex; flex: 1; min-height: 0; }
+.compact-console-lab .console-training { flex: 1; height: auto; border: 0; border-radius: 0; }
 .overview-caption { display: flex; align-items: flex-end; justify-content: space-between; gap: 26px; padding: 12px 4px 0; flex: none; }
 .overview-caption > div { min-width: 0; }
 .overview-caption-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 6px; }
-.overview-caption h2 { font-size: clamp(22px, 1.65vw, 30px); margin: 0; line-height: 1.2; letter-spacing: -.7px; font-weight: 620; }
+.overview-caption h2 { font-size: clamp(17px, 1.15vw, 21px); margin: 0; line-height: 1.25; letter-spacing: -.25px; font-weight: 600; }
 .overview-caption p { margin: 0; max-width: 105ch; font-size: 14px; line-height: 1.65; color: #53605b; }
 .overview-caption > a { flex: 0 0 150px; font-size: 13px; line-height: 1.6; text-decoration: none; color: #245b3a; padding-bottom: 3px; }
 .overview-caption > a span { display: inline-block; margin-left: 5px; }
