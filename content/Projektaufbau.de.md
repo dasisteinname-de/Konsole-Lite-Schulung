@@ -5,6 +5,14 @@ Seite im QML Editor vor: Modulbereich wählen, Seite anlegen, Namen vergeben und
 die festen Funktionstasten erkennen. Arbeite ausschließlich in der Kurskopie.
 Vorhandene Originalseiten bleiben erhalten.
 
+**Projektstruktur 1.54.0:** Im Manager die äußere Projektwurzel mit
+`Base/CONFIG` und `Module` wählen. Die tatsächlichen Modulpfade lauten
+`Module/<Name>/PAGES`, `Module/<Name>/CTRL` und `Module/<Name>/INTERFACES`;
+gemeinsame Konfiguration und Daten liegen unter `Base`. Die datierten
+1.52-Aufnahmen zeigen frühere Pfadnamen. Ältere Projekte mit ihrer passenden
+Version öffnen oder ausdrücklich in eine neue Kopie migrieren. Das Öffnen
+allein stellt ihre Ordner nicht automatisch um.
+
 Für Start / Manual / Run, Zugriffsrechte und Austausch siehe außerdem die Kapitel 1.50.0 im Kursmenü. Die allgemeinen Navigationsaufnahmen stammen aus der Kurskopie; die Konfigurationsaufnahmen zeigen den gemeinsamen Dialog von 1.52.0.
 
 ## Modul und Seite unterscheiden

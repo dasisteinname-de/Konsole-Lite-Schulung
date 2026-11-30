@@ -9,8 +9,8 @@ die Arbeit am PC; sie startet keine Maschinenverbindung.
 ## Ein vorhandenes Projekt öffnen
 
 1. Im Manager **Projektordner wählen …** anklicken.
-2. Den **äußeren Projektordner** wählen, der den Unterordner **KonsoleLite**
-   enthält. Darin befindet sich **MODULES**.
+2. In **1.54.0** den **äußeren Projektordner** wählen, der **Base/CONFIG** und
+   **Module** enthält.
 3. **Ordner auswählen** bestätigen. Der gewählte vollständige Pfad erscheint
    oben im Manager.
 
@@ -18,13 +18,21 @@ die Arbeit am PC; sie startet keine Maschinenverbindung.
 
 ```text
 MeinProjekt/                    ← diesen Ordner auswählen
-└─ KonsoleLite/
-   ├─ MODULES/
-   └─ CONFIG/
+├─ Base/
+│  └─ CONFIG/
+└─ Module/
+   └─ MeinModul/
+      ├─ PAGES/
+      ├─ CTRL/
+      └─ INTERFACES/
 ```
 
-Im gezeigten Anwenderbeispiel heißt der äußere Ordner **br_sh**. Er enthält auch
-andere Projektteile. Nicht den tieferen Ordner **MODULES** oder den Programmordner
+**Historische Aufnahme 1.52.5:** Im Bild heißt die äußere Projektwurzel **br_sh**
+und enthält noch **KonsoleLite/MODULES**. Für 1.54.0 gilt die native Struktur
+oben. Ältere Projekte mit ihrer passenden Programmversion öffnen oder
+ausdrücklich in eine neue Kopie migrieren; die Auswahl stellt sie nicht um.
+
+Nicht den tieferen Ordner **Module**, ein einzelnes Modul oder den Programmordner
 **ConsoleLiteEditors** auswählen. Ein vorhandener Nachbar **KonsoleLiteSystem**
 ist für sich kein auswählbares Standortprojekt.
 
@@ -54,7 +62,7 @@ auswählen. Weiter im Kapitel [Interface Editor Schritt für Schritt](#/interfac
 
 ## Ohne vorhandenes Projekt beginnen
 
-Im aktualisierten **Manager 1.52.6** kann ein vollständig leerer eigener Ordner
+Im **Manager 1.54.0** kann ein vollständig leerer eigener Ordner
 als neues Projekt vorbereitet werden:
 
 1. Außerhalb der Programmmappe einen eigenen leeren Projektordner anlegen.
@@ -66,8 +74,10 @@ als neues Projekt vorbereitet werden:
 
 ![Bestätigung vor der Anlage eines neuen Projekts im gewählten leeren Ordner](images/manager/manager-new-project-1526.png)
 
-Es entsteht eine kleine Projektstruktur mit **KonsoleLite/MODULES** und den
-erforderlichen Projektkonfigurationen. Eigene Module werden nicht aus einem
+Die Aufnahme zeigt die Bestätigung aus **1.52.6**. In 1.54.0 entstehen
+**Base/CONFIG** und **Module** mit den erforderlichen Projektkonfigurationen.
+Das erste eigene Modul erhält seine tatsächlichen Unterordner **PAGES**,
+**CTRL** und **INTERFACES**. Eigene Module werden nicht aus einem
 fremden Projekt kopiert. Ein nichtleerer Ordner ohne gültige Projektstruktur
 wird nicht überschrieben oder stillschweigend umgewandelt.
 

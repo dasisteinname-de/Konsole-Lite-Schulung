@@ -10,29 +10,30 @@ Maschinensteuerungsquellen.
 | Ziel | Öffnen |
 | --- | --- |
 | Lernen und ausprobieren | [Lernwerkstatt](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/) |
-| Aktuelle Bedienwege | [Zugriff](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/access-1500), [Transfer](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/transfer-1500), [CFG](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/cfg-1500), [AppPool](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/pool-1500), [AppPool](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/pool-1500) |
+| Aktuelle Bedienwege | [Zugriff](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/access-1500), [Transfer](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/transfer-1500), [CFG](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/cfg-1500), [AppPool](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/pool-1500) |
 | Interface Editor | [Basic · Schritt für Schritt mit aktuellen Editoraufnahmen](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/interface-editor) |
 | Manager und Arbeitsplatz | [Installation & Update](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-installation), [Aktivierung](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-activation), [Projekt wählen](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-project) |
 | PLC–Python-Konzept | [Interface Editor, Datenwege und PLC_PY_COM · Diskussionsentwurf](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/plc-interface) |
 | Nachschlagen | [Grundelemente](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/elements), [Trend / XY](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/trend-1500), [Begriffe](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/reference) |
 
-## Teststand 1.52.4
+## Schulungsstand 1.54.0 RC
 
-Im Testzweig `codex/stabilization-1520` erklären die Kapitel Grundelemente und
-Projektaufbau den Strukturbaum, Page9 und die korrigierte Lehrseitennavigation.
-Die öffentliche Website erhält diese Änderungen erst durch eine eigene
-Übernahme nach main.
+Die gepflegten Bedienwege und nummerierten Artikel beschreiben **1.54.0 RC**.
+Die Elementreferenz behandelt alle **20 angebotenen Typen**: 17 Grundelemente
+sowie Trend, Sequence und Sequence Viewer. Die Kontexthilfe des PC-QML-Editors
+1.54.0 verknüpft die lokalen Eigenschaftserklärungen mit diesen Artikelzielen.
 
-## Aktueller Stand in main
+## Pflege und Veröffentlichung
 
-Die gepflegte Schulung liegt in **main**. Neue Softwarestände werden hier
+Die Schulung wird in **main** gepflegt. Neue Softwarestände werden hier
 eingearbeitet, ohne dafür dauerhaft eigene Versionsbranches anzulegen.
 Die Kapitel nennen den jeweils behandelten Softwarestand; ältere Kursbilder
 bleiben ausdrücklich als solche gekennzeichnet.
 
-Die Website bietet Lernfolgen und öffentliche Nachschlageseiten. Eine
-integrierte Hilfe im INFO-Portal der Konsole und im QML Editor bleibt ein eigener
-Integrationsschritt; diese Veröffentlichung behauptet diese Anbindung nicht.
+Die Website bietet Lernfolgen und öffentliche Nachschlageseiten. Im PC-Editor
+bleiben die kurzen Eigenschaftserklärungen und das mitgelieferte Handbuch auch
+ohne Internet verfügbar; Artikelverweise öffnen die Website. Der öffentliche
+Stand wird nach dem Pages-Deployment separat geprüft.
 
 ## Lernweg
 
@@ -56,9 +57,11 @@ erklären die Präsentation und den Unterschied zwischen Bildtour und echter VM.
   Karte/Zielpunkt/Variablenvergleich sowie ein bewusst
   vereinfachter Unit-Aufruf mit HAND, NC Start, Rückmeldung und Timeout.
 
-Die Unterlagen sind eine **Arbeitsfassung mit aktuellem Arbeitsweg für Software 1.50.0**, keine
-Maschinenfreigabe. Die vorhandenen Grundkursbilder stammen aus der LOCAL-Übungskopie 1.44; die neuen Kapitel kennzeichnen den aktuellen Bedienweg. Browsermodelle sind keine vollständige Nachbildung der
-Editoren. Geplante Funktionen werden nicht als fertig dargestellt.
+Die Unterlagen sind eine **Arbeitsfassung für Software 1.54.0 RC**, keine
+HEROS-, PLC- oder Maschinenfreigabe. Ältere Aufnahmen bleiben mit ihrem jeweiligen
+Softwarestand beziehungsweise Datum erhalten; die aktuellen Artikel erklären
+den gepflegten Bedienweg. Browsermodelle sind keine vollständige Nachbildung
+der Editoren. Geplante Funktionen werden nicht als fertig dargestellt.
 
 ## Ergänzungen 1.50.0
 
@@ -105,8 +108,8 @@ Der Export enthält ausschließlich öffentliche Artikelziele mit Nummer und Tit
 Die Editorhilfe liest diese Datei lokal und öffnet erst beim Klick die Website.
 Ohne Internet bleiben die kurze Eigenschaftserklärung und das mitgelieferte
 Handbuch verfügbar. Ein Browserstart bestätigt keine erreichbare Website.
-Die nummerierten neuen Artikel sind bis zur getrennten Veröffentlichung nur
-im RC-Checkout erreichbar; ein Export veröffentlicht nichts.
+Ein Hilfeexport veröffentlicht die Website nicht; die Bereitstellung erfolgt
+getrennt über GitHub Pages.
 
 `npm test` prüft Katalog, Nummern, alte und neue Linkziele, den Hilfeexport sowie
 die Nummernsuche. Eine native Editorprüfung und eine Browser-Sichtprüfung kommen

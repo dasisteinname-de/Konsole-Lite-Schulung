@@ -3,7 +3,7 @@
   "language": "de",
   "software_version": "1.54.0",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
-  "source_sha256": "8ec7e1ee02d46aa6d5d7ef6d9d4339bf6eeba4f025fce86af44bbc341bc66e78",
+  "source_sha256": "ee19a79a29b82afe6b7c5b23cd9e76ea17ea79a412ef27bfb3a931760bba2d1e",
   "elements": {
     "text": "element.text",
     "button": "chapter.button",
@@ -1514,6 +1514,12 @@
       "anchor": "transfer-1500.kurze-videodemonstration",
       "number": "25.4",
       "title": "Kurze Videodemonstration"
+    },
+    "transfer.recovery": {
+      "chapter": "transfer-1500",
+      "anchor": "transfer.recovery",
+      "number": "25.5",
+      "title": "Automatischer Wiederanlauf nach Python-Abbruch · 1.54.0"
     },
     "chapter.pool-1500": {
       "chapter": "pool-1500",

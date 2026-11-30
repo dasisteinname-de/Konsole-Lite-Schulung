@@ -1098,7 +1098,7 @@
     {
       "id": "access-1500",
       "title": "1.50.0 · Konsolen & Zugriffsrechte",
-      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "group": "Zugriff und Austausch · ab 1.50",
       "file": "Zugriff-1500.de.md",
       "sections": [
         {
@@ -1127,7 +1127,7 @@
     {
       "id": "transfer-1500",
       "title": "Vom Editor auf die TNC",
-      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "group": "Zugriff und Austausch · ab 1.50",
       "file": "Transfer-1500.de.md",
       "sections": [
         {
@@ -1145,6 +1145,10 @@
         {
           "source": "kurze-videodemonstration",
           "id": "transfer-1500.kurze-videodemonstration"
+        },
+        {
+          "source": "automatischer-wiederanlauf-nach-python-abbruch-1-54-0",
+          "id": "transfer.recovery"
         }
       ],
       "number": "25"
@@ -1152,7 +1156,7 @@
     {
       "id": "pool-1500",
       "title": "AppPool · veröffentlichen & importieren",
-      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "group": "Zugriff und Austausch · ab 1.50",
       "file": "Bausteinpool-1500.de.md",
       "imageVersion": "1.50.0",
       "imageOrigin": "LOCAL-Editoraufnahme",
@@ -1199,7 +1203,7 @@
     {
       "id": "cfg-1500",
       "title": "CFG · Vollkatalog & Rezepturvorlagen",
-      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "group": "Zugriff und Austausch · ab 1.50",
       "file": "CFG-1500.de.md",
       "sections": [
         {
@@ -1224,7 +1228,7 @@
     {
       "id": "trend-1500",
       "title": "Trend-/XY-Diagramm · Aufnahme & Ansicht",
-      "group": "1.50.0 · AKTUELLER ARBEITSWEG",
+      "group": "Zugriff und Austausch · ab 1.50",
       "file": "Trend-1500.de.md",
       "imageVersion": "1.50.0",
       "imageOrigin": "Anwenderaufnahme",

@@ -5,7 +5,7 @@ Die Schnittstelle macht sichtbar, welche PLC-Variable von Python gelesen oder
 verändert werden kann. Eine Anzeige, ein Slider und Python-Logik verwenden
 anschließend dieselbe projektierte Verbindung.
 
-<div class="notice blue"><strong>Diskussionsentwurf · 26.11.2026.</strong> Der bestehende Interface Editor erzeugt Python-Bindings. Die hier beschriebene zusätzliche PLC-Dateierzeugung und der neue Datenaustausch sind ein Konzept. Alle gebundenen PLC-Variablen werden gelesen und zurückgeschrieben. Die technische Synchronisierung, Zyklusanbindung und Schreibzuständigkeit werden gemeinsam festgelegt.</div>
+<div class="notice blue"><strong>Diskussionsentwurf · 26.11.2026.</strong> Der bestehende Interface Editor erzeugt Python-Bindings. Die hier beschriebene zusätzliche PLC-Dateierzeugung und der neue Datenaustausch sind noch nicht umgesetzt. Im Zielbild werden alle gebundenen PLC-Variablen gelesen und zurückgeschrieben. Die technische Synchronisierung, Zyklusanbindung und Schreibzuständigkeit werden gemeinsam festgelegt.</div>
 
 [Beide Infografiken als PDF · zwei Blätter A3 quer](assets/documents/PLC_PY_COM-Konzept-20261126.pdf?v=physical-tree)
 
@@ -113,14 +113,17 @@ aus der Zeichnung allein folgt keine belastbare Zykluszeit.
 
 ![Projektstruktur im Diskussionsentwurf: PLC_PY_COM, zentrale Dateien, AppPool und Entfernen ungenutzter Verbindungen](images/plc-python-dateien-entwurf-20261126.svg)
 
-Das Python-Interface bleibt an seinem tatsächlichen Ort im br_sh-Projekt:
-`KonsoleLite/MODULES/Hintergrundmagazin/interfaces/interface.py`.
-**MODULES**, **Hintergrundmagazin** und **interfaces** sind drei getrennte
-Ordnerebenen; **interface.py** ist die Datei innerhalb von **interfaces**.
-Die Grafik zeigt jede Ebene einzeln. HGM ist die Abkürzung für Hintergrundmagazin.
+Das Python-Interface liegt in **1.54.0** unter der gewählten Projektwurzel:
+`Module/Hintergrundmagazin/INTERFACES/interface.py`.
+**Module**, **Hintergrundmagazin** und **INTERFACES** sind drei getrennte
+Ordnerebenen; **interface.py** ist die Datei innerhalb von **INTERFACES**.
+Die Grafik vom 26.11.2026 zeigt noch die früheren Projektpfade; sie ist ein
+datierter Konzeptstand. HGM ist die Abkürzung für Hintergrundmagazin.
 Weitere Interface-Gruppen können als eigene Python-Dateien im selben
-`interfaces`-Ordner liegen.
-Der zusätzliche achte Projektordner heißt **`KonsoleLite/PLC_PY_COM/`**.
+`INTERFACES`-Ordner liegen.
+Der in der Grafik vorgeschlagene zusätzliche Ordner **`KonsoleLite/PLC_PY_COM/`**
+gehört zum früheren Strukturentwurf. Sein künftiger Ablageort in einem nativen
+Projekt ist noch festzulegen; der heutige Interface Editor legt ihn nicht an.
 
 Je Modul gehören künftig zum Python-Interface drei PLC-Dateien:
 

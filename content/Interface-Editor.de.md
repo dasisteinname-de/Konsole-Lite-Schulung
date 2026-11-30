@@ -12,6 +12,10 @@ du anschließend diese Variablen für Texte, LEDs, Eingabefelder oder Slider.
 
 Die Aufnahmen zeigen den echten **Interface Editor 1.52.4** in einer getrennten
 LOCAL-Kurskopie mit erfundenen Signalen. Es besteht keine PLC-Verbindung.
+Die folgenden Projektpfade gelten für **1.54.0**: Die Projektwurzel enthält
+`Base/CONFIG` und `Module`; Interface-Dateien liegen im Modul unter
+`INTERFACES`. Die kleingeschriebenen Ordnernamen in den älteren Bildern gehören
+zum damaligen Stand.
 Das geplante zusätzliche PLC-Mapping erklären wir danach in
 [PLC–Python-Schnittstelle](#/plc-interface).
 
@@ -19,7 +23,7 @@ Das geplante zusätzliche PLC-Mapping erklären wir danach in
 
 ![Aktueller Interface Editor mit Modulbaum, Variablentabelle, Formular und sichtbarer Python-Quelle](images/interface-editor-1524-local.png)
 
-- **Links: Physische Projektstruktur.** Modul, Ordner `interfaces` und Datei
+- **Links: Physische Projektstruktur.** Modul, Ordner `INTERFACES` und Datei
   auswählen. Eine Gruppe gehört zu einem bestimmten Modul.
 - **Oben rechts: Klasse und Filter.** Die Schnittstellenklasse der Datei wählen;
   über den Filter nach Namen, Typ, Quelle oder Kommentar suchen.
@@ -39,12 +43,12 @@ Seite ersetzt keinen technischen Variablennamen.
 
 1. In der Editorenauswahl **Interface** öffnen und den richtigen Projektordner prüfen.
 2. Im linken Baum ein freigegebenes Modul aufklappen.
-3. Unter **interfaces** eine bestehende `.py`-Datei öffnen.
+3. Unter **INTERFACES** eine bestehende `.py`-Datei öffnen.
 4. Für eine zusätzliche Gruppe **Zusatz-Interface anlegen …** wählen, das Modul
    und einen eindeutigen Python-Gruppennamen angeben.
 
 Die Datei liegt beispielsweise unter
-`KonsoleLite/MODULES/Kursmodul/interfaces/KursSignale.py`.
+`Module/Kursmodul/INTERFACES/KursSignale.py`.
 Eine neue Gruppe legt kein neues Modul an. Dafür gibt es separat
 **+ Modul anlegen …**. Originale Maschinenmodule und freigegebene Kursmodule
 bewusst auseinanderhalten.
@@ -85,7 +89,8 @@ Sie stellt keine DNC-Verbindung her und aktiviert kein PLC-Programm.
 
 **PLC-Projekt / DEF importieren …** öffnen. Zielmodul und eine neue oder
 vorhandene Python-Datei wählen. Bei einer bestehenden Datei die angebotene
-Schnittstellenklasse prüfen. Neue Dateien entstehen unter `interfaces`.
+Schnittstellenklasse prüfen. Neue Dateien entstehen unter
+`Module/<Modul>/INTERFACES`.
 
 ![Erster Importschritt mit Zielmodul, Python-Datei und Schnittstellenklasse](images/interface-import-ziel-1524-local.png)
 
