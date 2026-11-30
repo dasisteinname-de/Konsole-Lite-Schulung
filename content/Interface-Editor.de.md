@@ -1,15 +1,18 @@
 # Interface Editor · Schritt für Schritt
 
-Im Manager das [Kursprojekt wählen](#/manager-project) und **Interface Editor**
-öffnen. Hier legst du Variablen an, die du später im QML Editor mit Texten,
-LEDs, Eingabefeldern oder Slidern verbindest.
+Im Manager den [Kursprojektordner](#/manager-project) mit `Base/CONFIG` und
+`Module` wählen und **Interface Editor** öffnen. Hier legst du Variablen an,
+die du später im QML Editor mit Texten, LEDs, Eingabefeldern oder Slidern
+verbindest.
 
-Für die erste Übung genügt eine LOCAL-Variable. Öffne im Modulbaum den Ordner
-`INTERFACES` und wähle die gewünschte Gruppe.
+Für die erste Übung genügt eine LOCAL-Variable. Öffne im Modulbaum
+`Module/<Modul>/INTERFACES` und wähle die gewünschte Gruppe.
+Die [Projektstruktur als Baum](#/concept) zeigt, wo Masken und Controller
+im selben Modul liegen.
 
 ## Das Fenster lesen
 
-![Interface Editor mit Modulbaum, Variablentabelle, Formular und Python-Quelle](images/interface-editor-1524-local.png)
+![Interface Editor mit Modulbaum, INTERFACES-Ordner, Variablentabelle und Python-Quelle](images/interface-editor-1540-local.png)
 
 - **Links: Physische Projektstruktur.** Modul, Ordner `INTERFACES` und Datei
   auswählen. Eine Gruppe gehört zu einem bestimmten Modul.
@@ -80,7 +83,10 @@ vorhandene Python-Datei wählen. Bei einer bestehenden Datei die angebotene
 Schnittstellenklasse prüfen. Neue Dateien entstehen unter
 `Module/<Modul>/INTERFACES`.
 
-![Erster Importschritt mit Zielmodul, Python-Datei und Schnittstellenklasse](images/interface-import-ziel-1524-local.png)
+![Erster Importschritt mit Ziel unter Module/Kursmodul/INTERFACES und Schnittstellenklasse](images/interface-import-ziel-1540-local.png)
+
+Einzelne Windows-Dialoge zeigen den Ordnernamen als `interfaces` an. Im
+Kursprojekt heißt der Ordner `INTERFACES`.
 
 Eine bereits vorhandene Datei ausdrücklich auswählen. Einen neuen Dateinamen
 zu verwenden ist keine Aufforderung, eine bestehende Datei zu überschreiben.
@@ -105,7 +111,7 @@ Nach Namen, Typ, Identifier, Quelle oder Kommentar filtern. Die gewünschten
 Zeilen markieren und die Auswahl unten rechts bestätigen. Die Signale werden
 als Python-Entwurf übernommen.
 
-![Dritter Importschritt mit Typ, unverändertem PLC-Identifier, DEF-Herkunft und Hinweis zu einem Array](images/interface-import-signale-1524-local.png)
+![Dritter Importschritt mit Typ, unverändertem PLC-Identifier, DEF-Herkunft und Hinweis zu einem Array](images/interface-import-signale-1540-local.png)
 
 Vor der Übernahme prüfen:
 

@@ -29,7 +29,7 @@ window.createWorkshopOverview = function ({ main, escape }) {
       heading: 'Die Verbindung zur Maschine',
       text: 'Variablen für Anzeigen und Eingaben vorbereiten. Für den Einstieg genügt eine LOCAL-Variable.',
       route: 'interface-editor', link: 'Interface Editor Schritt für Schritt',
-      images: [picture('interface-editor-1524-local.png', 'Modulbaum, Variablen und Python-Quelle.'), picture('interface-import-signale-1524-local.png', 'DEF-Import: Typ und Herkunft je Signal prüfen.')] },
+      images: [picture('interface-editor-1540-local.png', 'Modulbaum, Variablen und Python-Quelle.'), picture('interface-import-signale-1540-local.png', 'DEF-Import: Typ und Herkunft je Signal prüfen.')] },
     { id: 'config', title: 'ConsoleConfigurator', tag: 'Konsolen einrichten', number: '05',
       heading: 'Die passende Konsole für jede Aufgabe',
       text: 'Module und Seiten laden, ihre Sichtbarkeit und Bedienbarkeit festlegen und BOOL-Bedingungen zuordnen. Start, Manual und Run bestimmen, in welchem Arbeitsbereich die Inhalte erscheinen.',

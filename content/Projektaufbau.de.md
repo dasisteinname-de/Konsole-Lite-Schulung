@@ -6,13 +6,17 @@ des Projekts. Beginne mit einer eigenen Seite im passenden Modulbereich und
 lerne danach die festen Funktionstasten kennen. Für die Gestaltung einzelner
 Anzeigen und Eingaben führt die [Elementreferenz](#/elements) durch die Übungen.
 
-**Projektstruktur:** Im Manager die äußere Projektwurzel mit
-`Base/CONFIG` und `Module` wählen. Die tatsächlichen Modulpfade lauten
-`Module/<Name>/PAGES`, `Module/<Name>/CTRL` und `Module/<Name>/INTERFACES`;
-gemeinsame Konfiguration und Daten liegen unter `Base`. Ein Projekt mit
-`KonsoleLite/MODULES` benötigt seine passende Programmversion oder eine
-ausdrückliche Migration in eine neue Kopie. Das Öffnen
-allein stellt ihre Ordner nicht automatisch um.
+Im Manager den Projektordner mit `Base/CONFIG` und `Module` wählen.
+Gemeinsame Einstellungen liegen in `Base/CONFIG`, gemeinsame Daten in
+`Base/DATA`. Im [Projektbaum](#/concept) kannst du die Modulordner aufklappen.
+Zum Beispiel gehören diese beiden Dateien zur selben Seite in Bereich06.
+
+- `Module/Bereich06/PAGES/Page1.qml` enthält die Maske.
+- `Module/Bereich06/CTRL/page1.py` enthält den Python-Controller.
+
+Die Schnittstellen des Moduls liegen in `Module/<Modul>/INTERFACES`.
+Ein Altprojekt mit `KonsoleLite/MODULES` für die neue Struktur ausdrücklich
+in eine neue Kopie migrieren.
 
 Für Start / Manual / Run und Rechte siehe [Konsolen & Zugriffsrechte](#/access-1500).
 
@@ -28,9 +32,9 @@ wie Bereich 06 eingerichtet; Modulnummer und Verzeichnis bleiben stabil.
 
 ## Module und Seiten zentral konfigurieren
 
-![Module und Seiten im gemeinsamen KonsoleConfigurator mit Start, Manual und Run](images/navigation-09-konfigurator.png)
+![Module und Seiten mit Pfaden unter Module und Verteilung auf Start, Manual und Run](images/navigation-09-konfigurator-1540-local.png)
 
-1. **Menü → Projekt → KonsoleConfigurator · Module / Seiten …** öffnen.
+1. **Menü → Projekt → ConsoleConfigurator · Module und Seiten …** öffnen.
 2. Im Reiter **Module / Seiten · Start / Manual / Run** den vorhandenen
    Modulbereich oder seine Seite markieren.
 3. Die Zelle **Anzeigename** doppelt anklicken und beispielsweise **Serviceanzeigen** eintragen.
@@ -58,8 +62,10 @@ Das Benennen eines Reservebereichs erzeugt kein weiteres Modul.
    und wieder öffnen. Den gewählten Namen kontrollieren.
 
 **Ergebnis:** Eine eigene gespeicherte Kursseite ist vorhanden. Sie ersetzt
-keine Originalseite. Der Editor registriert die neue Seite; die Live-Konsole
-führt sie nach den bisherigen Seiten desselben Moduls. In der Seitenliste
+keine Originalseite. Für das Beispiel legt der Editor die Maske
+`Module/Bereich06/PAGES/User_KursNavigation.qml` und ihren Controller
+`Module/Bereich06/CTRL/user_kursnavigation.py` an. Die Registrierung liegt
+in `Base/CONFIG/editor-pages.json`. In der Seitenliste
 **Kurs · Navigation** wählen, zur vorigen Seite wechseln und zurückkehren.
 Beim Übertragen auf einen anderen PC gehören Seite, zugehörige Dateien und
 Projektkonfiguration zusammen.
@@ -89,15 +95,15 @@ eindeutig zu öffnen und eine Änderung wiederzufinden.
 
 ## F1 bis F8 auswählen und beschriften
 
-![F1-bis-F8-Auswahl mit den Eigenschaften der ausgewählten festen Taste](images/navigation-07-fkeys.png)
+![F1-bis-F8-Auswahl auf Module/Kursmodul/PAGES/Page1.qml](images/navigation-07-fkeys-1540-local.png)
 
 1. Links den Reiter **F1–F8** öffnen.
 2. Die gewünschte Taste doppelklicken.
-3. Rechts die tatsächlich angebotenen Eigenschaften ansehen.
-4. Für die Übung den sichtbaren **text** auf **Übungsinformation** ändern.
+3. Rechts unter **Beschriftung** das Feld **Anzeigetext** wählen.
+4. Für die Übung **Übungsinformation** eingeben.
 5. **Speichern** und die Beschriftung nach dem Wiederöffnen kontrollieren.
 
-![F1-Beschriftung als Übungsinformation in der Eigenschaftentabelle](images/navigation-08-fkey-text.png)
+![F1-Beschriftung als Übungsinformation im Feld Anzeigetext](images/navigation-08-fkey-text-1540-local.png)
 
 **Text und Funktion sind verschieden:** F1–F8 verwenden dieselben
 Aktions- und Bindungseigenschaften wie normale Buttons. Für eine Funktion
@@ -112,7 +118,7 @@ Kurs nur nach Anweisung des Dozenten verwenden, keine Maschinenaktion testen.
 
 ## Module und Seiten ausblenden oder sperren
 
-![Getrennte Hidden- und Enabled-Variablen im gemeinsamen KonsoleConfigurator](images/navigation-10-bindings.png)
+![Getrennte Hidden- und Enabled-Variablen für ein Modul mit nativer Seitenstruktur](images/navigation-10-bindings-1540-local.png)
 
 1. Im **KonsoleConfigurator → Module / Seiten** die Modulzeile oder einzelne Seite markieren.
 2. In der **6. Spalte BOOL Hidden** über **…** einen globalen BOOL-Pfad
