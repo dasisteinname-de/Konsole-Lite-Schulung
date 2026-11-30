@@ -69,8 +69,10 @@ vorhandenen Elemente zur leeren Übungsseite machen.
 
 Richtzeit 30 Minuten. Ein Text-Element einfügen, anklicken, verschieben und über
 seinen Griff vergrößern. Sichtbaren Text und technische ID unterscheiden.
-Raster und Einrasten ausprobieren. Der Zoom verändert den Blick, nicht die
-gespeicherte Lage des Elements.
+Mit **Raster** die Hilfslinien im Abstand von 10 Pixeln einblenden. Das Element
+mit **Einrasten** an eine Rasterlinie ziehen. Dann **Einrasten** ausschalten
+und das Element frei verschieben. Beim Zoomen bleiben die gespeicherten
+[Koordinaten](#/elements/common.geometry) gleich.
 
 **Kontrolle:** Nach Speichern und Wiederöffnen stehen Text und Element weiterhin
 an derselben Stelle. Noch nicht zugeordnete Anzeigen als solche kennzeichnen.

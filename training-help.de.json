@@ -3,7 +3,7 @@
   "language": "de",
   "software_version": "1.54.0",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
-  "source_sha256": "ef16f3f4b15d9aa32abbed1a1169ed04dfc7afd4bf4d4a817b92609cf22ef556",
+  "source_sha256": "6699d6af2956938d9f63a03add7470f6db88084b1175be877cbcfa2b0d40361d",
   "elements": {
     "text": "element.text",
     "button": "chapter.button",

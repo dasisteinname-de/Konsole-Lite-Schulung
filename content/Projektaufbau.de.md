@@ -162,7 +162,13 @@ Die Änderung am PC beendet kein bereits laufendes Maschinenmodell.
 ## Von der Projektstruktur zur Seitengestaltung
 
 Bevor du die 17 Grundelemente einsetzt, kannst du Modul, Seite, Anzeigenamen und
-feste Funktionstasten finden. Jetzt folgen [Grundelemente](#/elements) und die
+feste Funktionstasten finden. Im Layout hat das Seitenraster einen festen
+Abstand von 10 Pixeln. **Raster** blendet die Hilfslinien ein, mit **Einrasten**
+richten sich Elemente beim Ziehen daran aus. Die beiden Optionen lassen sich
+getrennt schalten.
+
+Für das Platzieren eines Elements siehe [Koordinaten und Raster](#/elements/common.geometry).
+Jetzt folgen [Grundelemente](#/elements) und die
 [BMK-LED-Bildfolge](#/bmk). **Sequence** und **Sequence Viewer** bleiben dem
 Fortgeschrittenenteil vorbehalten: Erst den Ablauf bauen und verstehen, danach
 seine Visualisierung in eine Maske einbinden.

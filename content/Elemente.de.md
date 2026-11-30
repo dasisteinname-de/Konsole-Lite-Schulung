@@ -1088,11 +1088,20 @@ Zurück zur [Basic-Unterlage](#/basic).
 
 Ein Element aus der Bibliothek auf die Layoutfläche ziehen. Unter der Maus
 erscheint seine Vorschau; die linke obere Ecke folgt dem Zeiger. Loslassen
-platziert es am Raster. Abbrechen oder außerhalb loslassen fügt nichts ein.
+platziert es auf der Seite. Abbrechen oder außerhalb loslassen fügt nichts ein.
 Doppelklick bleibt möglich. Größe anschließend an den Griffen ändern.
 
+**Das Seitenraster hat einen festen Abstand von 10 Pixeln.** **Raster** zeigt
+die Hilfslinien, **Einrasten** richtet Elemente beim Ziehen daran aus. Die
+Eigenschaften **X** und **Y** geben die Position in Pixeln der Arbeitsfläche
+an. In einem verschachtelten Bereich zählt der Abstand ab dessen Rand.
+Wenn die Seite in QML die ID `root` hat, bedeutet `x: 20 * root.gridSize`
+20 Rasterabstände, also 200 Pixel nach rechts. Im Eigenschaftenfeld entspricht
+das **X = 200**. Für **Y** zählt der Abstand nach unten. Beim Zoomen bleiben
+die gespeicherten Koordinaten gleich.
+
 Markierte Elemente mit den **Pfeiltasten** zur nächsten Rasterlinie in der
-gewählten Richtung bewegen, danach in Rastersprüngen (normal 10 Pixel).
+gewählten Richtung bewegen, danach in Schritten von 10 Pixeln.
 **Alt + Pfeil** bewegt um einen Pixel ohne Einrasten. Ist beispielsweise x=23,
 führt Rechts zu 30, Links zu 20. Eine Gruppe behält ihre relativen Abstände.
 Ohne Auswahl scrollen die Pfeile weiterhin die Seite; im Textfeld bewegen sie

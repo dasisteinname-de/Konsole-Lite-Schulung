@@ -21,7 +21,7 @@ window.createWorkshopOverview = function ({ main, escape }) {
       text: 'Elemente platzieren, mit Variablen verbinden und in der Live-Vorschau prüfen.',
       route: 'project', link: 'Mit dem QML Editor beginnen',
       images: [
-        picture('overview/qml-layout-anwender-1510.png', 'Hintergrundmagazin im Layout mit Eigenschaften rechts.'),
+        picture('overview/qml-layout-1540-local.png', 'Hintergrundmagazin im Layout mit Raster und Einrasten in der Werkzeugleiste.'),
         picture('overview/qml-live-hgm-anwender-1510.png', 'Hintergrundmagazin in der lokalen Live-Vorschau.'),
         picture('overview/qml-sequence-viewer-anwender-1510.png', 'Sequence Viewer in der lokalen Konsolenansicht.')
       ] },
