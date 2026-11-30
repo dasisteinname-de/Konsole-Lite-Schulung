@@ -7,7 +7,7 @@ anschließend dieselbe projektierte Verbindung.
 
 <div class="notice blue"><strong>Diskussionsentwurf.</strong> Der bestehende Interface Editor erzeugt Python-Bindings. Die hier beschriebene zusätzliche PLC-Dateierzeugung und der neue Datenaustausch sind noch nicht umgesetzt. Im Zielbild werden alle gebundenen PLC-Variablen gelesen und zurückgeschrieben. Die technische Synchronisierung, Zyklusanbindung und Schreibzuständigkeit werden gemeinsam festgelegt.</div>
 
-[Beide Infografiken als PDF · zwei Blätter A3 quer](assets/documents/PLC_PY_COM-Konzept-20261126.pdf?v=physical-tree)
+[Beide Infografiken zum Diskussionsentwurf als PDF](assets/documents/PLC_PY_COM-Konzept-20261126.pdf?v=consolelite)
 
 Den vollständigen Bedienweg findest du unter
 [Interface Editor · Schritt für Schritt](#/interface-editor). Beide Kapitel gehören zu Basic.
@@ -120,9 +120,8 @@ Ordnerebenen; **interface.py** ist die Datei innerhalb von **INTERFACES**.
 HGM ist die Abkürzung für Hintergrundmagazin.
 Weitere Interface-Gruppen können als eigene Python-Dateien im selben
 `INTERFACES`-Ordner liegen.
-Der in der Grafik vorgeschlagene zusätzliche Ordner **`KonsoleLite/PLC_PY_COM/`**
-gehört zum Konzept. Sein künftiger Ablageort in einem nativen
-Projekt ist noch festzulegen; der heutige Interface Editor legt ihn nicht an.
+Die Grafik zeigt den Vorschlag **`KonsoleLite/PLC_PY_COM/`** in der früheren
+Projektstruktur. Der Ablageort im nativen Projekt ist noch offen.
 
 Je Modul gehören künftig zum Python-Interface drei PLC-Dateien:
 

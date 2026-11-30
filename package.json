@@ -1,5 +1,5 @@
 {
-  "name": "konsole-lite-schulung",
+  "name": "console-lite-schulung",
   "version": "0.1.0",
   "private": true,
   "description": "Public training website; this flag prevents accidental npm publication.",

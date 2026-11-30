@@ -14,7 +14,7 @@ die Arbeit am PC; sie startet keine Maschinenverbindung.
 3. **Ordner auswählen** bestätigen. Der gewählte vollständige Pfad erscheint
    oben im Manager.
 
-![Projektordner br_sh auswählen, in dem KonsoleLite und weitere Projektordner liegen](images/manager/project-folder-choice-1525.png)
+![Projektordner im ConsoleLite Manager auswählen](images/manager/manager-overview-local-1540.png)
 
 ```text
 MeinProjekt/                    ← diesen Ordner auswählen
@@ -27,13 +27,12 @@ MeinProjekt/                    ← diesen Ordner auswählen
       └─ INTERFACES/
 ```
 
-**Ordner im Bild:** Die äußere Projektwurzel heißt **br_sh** und enthält noch
-die frühere Struktur **KonsoleLite/MODULES**. Für die Arbeit gilt der native
-Baum oben. Ein solches Altprojekt mit seinem passenden Editor öffnen oder
-ausdrücklich in eine neue Kopie migrieren; die Auswahl stellt es nicht um.
+Ein Altprojekt mit **KonsoleLite/MODULES** mit dem passenden Editor öffnen
+oder ausdrücklich in eine neue Kopie migrieren. Die Auswahl allein wandelt
+den Ordner nicht um.
 
 Nicht den tieferen Ordner **Module**, ein einzelnes Modul oder den Programmordner
-**ConsoleLiteEditors** auswählen. Ein vorhandener Nachbar **KonsoleLiteSystem**
+**ConsoleLiteEditors** auswählen. Ein vorhandener Nachbar **ConsoleLiteSystem**
 ist für sich kein auswählbares Standortprojekt.
 
 ## Wann die Ordnerfrage erscheint
@@ -52,7 +51,7 @@ gewählt haben; vor Änderungen den Fenstertitel des Editors prüfen.
 Im aktivierten Manager **Interface Editor** doppelt anklicken. Der Editor öffnet
 ein eigenes Fenster und liest die Module aus dem gewählten Projekt.
 
-![Interface Editor nach dem Öffnen des bestehenden Projekts mit vorhandenen Modulen und Interface-Dateien](images/manager/interface-project-loaded-1525.png)
+![Interface Editor mit Modulbaum und den Dateien im Ordner INTERFACES](images/interface-editor-1540-local.png)
 
 Links ist die **physische Projektstruktur** sichtbar. Der Fenstertitel nennt den
 Projektpfad. Vor einer Änderung diesen Pfad prüfen, dann Modul und Interface-Gruppe
@@ -87,7 +86,7 @@ erläutert er gespeicherte Herstellerprofile und die getrennte Aktion **Verbinde
 
 ![DNC-Erklärung im QML Editor mit direktem Knopf zum bebilderten PDF-Leitfaden](images/manager/qml-dnc-help-1526.png)
 
-[Bebilderten DNC-Serviceleitfaden als PDF öffnen](assets/docs/KonsoleLite_DNC_Kommunikation_Serviceleitfaden_DE.pdf).
-Profilnamen und Adressen im Leitfaden sind Beispiele. Am Arbeitsplatz das
+[Verbindung und Transfer prüfen](#/advanced-station) beschreibt den aktuellen
+Bedienweg. Der [frühere DNC-Serviceleitfaden (PDF, Version 1.33)](assets/docs/KonsoleLite_DNC_Kommunikation_Serviceleitfaden_DE.pdf)
+zeigt die damalige Ordnerstruktur und Beispielprofile. Am Arbeitsplatz das
 bewusst ausgewählte und freigegebene DNC-Profil verwenden.
-Siehe auch [Verbindung und Transfer prüfen](#/advanced-station).
