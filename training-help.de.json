@@ -3,7 +3,7 @@
   "language": "de",
   "software_version": "1.54.0",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
-  "source_sha256": "6a775324960b8bf59c28e13c02c83e7b21e3070ffa5126d8439330a3927a5f7b",
+  "source_sha256": "aa9fe411dc275e80b2a70c65c8c380159b6e9ae9a104adf0d23dc9d8f3652761",
   "elements": {
     "text": "element.text",
     "button": "chapter.button",
@@ -241,13 +241,13 @@
       "chapter": "project",
       "anchor": "project.lehrseiten-und-cfg-test-in-1-52-1",
       "number": "4.12",
-      "title": "Lehrseiten und CFG-Test in 1.52.1"
+      "title": "Lehrseiten und CFG-Test"
     },
     "project.dnc-profil-als-einziger-verbindungsname-1-52-4": {
       "chapter": "project",
       "anchor": "project.dnc-profil-als-einziger-verbindungsname-1-52-4",
       "number": "4.13",
-      "title": "DNC-Profil als einziger Verbindungsname · 1.52.4"
+      "title": "DNC-Profil als einziger Verbindungsname"
     },
     "chapter.plc-interface": {
       "chapter": "plc-interface",
@@ -757,7 +757,7 @@
       "chapter": "elements",
       "anchor": "element.structure",
       "number": "11.14",
-      "title": "Struktur als Baum (1.52.1)"
+      "title": "Struktur als Baum"
     },
     "element.imagelist": {
       "chapter": "elements",
@@ -823,7 +823,7 @@
       "chapter": "elements",
       "anchor": "common.geometry",
       "number": "11.19",
-      "title": "Elemente bequem platzieren und gemeinsam gestalten (1.52.0)"
+      "title": "Elemente bequem platzieren und gemeinsam gestalten"
     },
     "elements.vertiefung-fur-komplexe-elemente": {
       "chapter": "elements",
@@ -853,13 +853,13 @@
       "chapter": "elements",
       "anchor": "elements.anzeigeverbesserungen-in-1-52-3",
       "number": "11.24",
-      "title": "Anzeigeverbesserungen in 1.52.3"
+      "title": "Balken, Zahlen und CFG-Werte anzeigen"
     },
     "elements.radio-led-und-bereiche-1-52-4": {
       "chapter": "elements",
       "anchor": "elements.radio-led-und-bereiche-1-52-4",
       "number": "11.25",
-      "title": "Radio-LED und Bereiche · 1.52.4"
+      "title": "Radio-LED und Bereiche"
     },
     "elements.common": {
       "chapter": "elements",
@@ -1495,7 +1495,7 @@
       "chapter": "access-1500",
       "anchor": "chapter.access-1500",
       "number": "25",
-      "title": "1.50.0 · Konsolen & Zugriffsrechte"
+      "title": "Konsolen & Zugriffsrechte"
     },
     "access-1500.drei-konsolen-eine-quelle": {
       "chapter": "access-1500",
@@ -1561,7 +1561,7 @@
       "chapter": "transfer-1500",
       "anchor": "transfer.recovery",
       "number": "26.5",
-      "title": "Automatischer Wiederanlauf nach Python-Abbruch · 1.54.0"
+      "title": "Automatischer Wiederanlauf nach Python-Abbruch"
     },
     "chapter.pool-1500": {
       "chapter": "pool-1500",
@@ -1621,7 +1621,7 @@
       "chapter": "pool-1500",
       "anchor": "pool-1500.gemeinsamer-apppool-heutiger-stand-und-nachster-schritt",
       "number": "27.9",
-      "title": "Gemeinsamer AppPool: heutiger Stand und nächster Schritt"
+      "title": "Gemeinsamen AppPool verwenden"
     },
     "chapter.cfg-1500": {
       "chapter": "cfg-1500",
@@ -1741,13 +1741,13 @@
       "chapter": "trend-1500",
       "anchor": "trend-1500.lesbare-qml-konfiguration-1-52-0",
       "number": "29.11",
-      "title": "Lesbare QML-Konfiguration (1.52.0)"
+      "title": "Lesbare QML-Konfiguration"
     },
     "trend.smoothing": {
       "chapter": "trend-1500",
       "anchor": "trend.smoothing",
       "number": "29.12",
-      "title": "Kurze Sensoraussetzer bewusst überbrücken · 1.52.4"
+      "title": "Kurze Sensoraussetzer bewusst überbrücken"
     },
     "trend-1500.glattung-bewusst-prufen": {
       "chapter": "trend-1500",
@@ -1765,7 +1765,7 @@
       "chapter": "overview",
       "anchor": "overview.erganzungen-1-50-0",
       "number": "30.1",
-      "title": "Ergänzungen 1.50.0"
+      "title": "Weitere Werkzeuge im Kurs"
     },
     "overview.ablage-und-trennung-von-der-konsole": {
       "chapter": "overview",
@@ -1801,7 +1801,7 @@
       "chapter": "overview",
       "anchor": "overview.was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird",
       "number": "30.7",
-      "title": "Was in dieser Kursfassung noch nicht als fertig gelehrt wird"
+      "title": "Grenzen der Übungen"
     },
     "chapter.manager-installation": {
       "chapter": "manager-installation",
@@ -1843,7 +1843,7 @@
       "chapter": "manager-installation",
       "anchor": "manager-installation.erster-wechsel-von-einem-alteren-piloten",
       "number": "32.5.1",
-      "title": "Erster Wechsel von einem älteren Piloten"
+      "title": "Separaten Updatehelfer verwenden"
     },
     "manager-installation.wenn-windows-den-updatehelfer-blockiert": {
       "chapter": "manager-installation",

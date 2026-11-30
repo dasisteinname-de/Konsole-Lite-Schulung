@@ -6,17 +6,15 @@ des Projekts. Beginne mit einer eigenen Seite im passenden Modulbereich und
 lerne danach die festen Funktionstasten kennen. Für die Gestaltung einzelner
 Anzeigen und Eingaben führt die [Elementreferenz](#/elements) durch die Übungen.
 
-**Projektstruktur 1.54.0:** Im Manager die äußere Projektwurzel mit
+**Projektstruktur:** Im Manager die äußere Projektwurzel mit
 `Base/CONFIG` und `Module` wählen. Die tatsächlichen Modulpfade lauten
 `Module/<Name>/PAGES`, `Module/<Name>/CTRL` und `Module/<Name>/INTERFACES`;
-gemeinsame Konfiguration und Daten liegen unter `Base`. Die datierten
-1.52-Aufnahmen zeigen frühere Pfadnamen. Ältere Projekte mit ihrer passenden
-Version öffnen oder ausdrücklich in eine neue Kopie migrieren. Das Öffnen
+gemeinsame Konfiguration und Daten liegen unter `Base`. Ein Projekt mit
+`KonsoleLite/MODULES` benötigt seine passende Programmversion oder eine
+ausdrückliche Migration in eine neue Kopie. Das Öffnen
 allein stellt ihre Ordner nicht automatisch um.
 
 Für Start / Manual / Run und Rechte siehe [Konsolen & Zugriffsrechte](#/access-1500).
-Die allgemeinen Navigationsaufnahmen stammen aus der Kurskopie, die
-Konfigurationsaufnahmen zeigen den gemeinsamen Dialog von 1.52.0.
 
 ## Modul und Seite unterscheiden
 
@@ -41,8 +39,8 @@ wie Bereich 06 eingerichtet; Modulnummer und Verzeichnis bleiben stabil.
    **Beim Start laden** wählt den Seitencontroller für den nächsten Modellstart.
 5. **Konfiguration speichern · neu laden** wählen und den Namen im PC Live prüfen.
 
-Der frühere separate Verwaltungsdialog entfällt. Namen, Verteilung, Rechte
-und dynamische Bedingungen liegen jetzt im selben Konfigurator. Ein zusätzliches
+Namen, Verteilung, Rechte und dynamische Bedingungen liegen im selben
+Konfigurator. Ein zusätzliches
 Projektmodul wird im **Interface Editor → + Modul anlegen …** angelegt.
 Das Benennen eines Reservebereichs erzeugt kein weiteres Modul.
 
@@ -91,7 +89,7 @@ eindeutig zu öffnen und eine Änderung wiederzufinden.
 
 ## F1 bis F8 auswählen und beschriften
 
-![F1-bis-F8-Auswahl im echten QML Editor mit den Eigenschaften der ausgewählten festen Taste](images/navigation-07-fkeys.png)
+![F1-bis-F8-Auswahl mit den Eigenschaften der ausgewählten festen Taste](images/navigation-07-fkeys.png)
 
 1. Links den Reiter **F1–F8** öffnen.
 2. Die gewünschte Taste doppelklicken.
@@ -99,7 +97,7 @@ eindeutig zu öffnen und eine Änderung wiederzufinden.
 4. Für die Übung den sichtbaren **text** auf **Übungsinformation** ändern.
 5. **Speichern** und die Beschriftung nach dem Wiederöffnen kontrollieren.
 
-![Geänderte F1-Beschriftung als Übungsinformation in der echten Eigenschaftentabelle](images/navigation-08-fkey-text.png)
+![F1-Beschriftung als Übungsinformation in der Eigenschaftentabelle](images/navigation-08-fkey-text.png)
 
 **Text und Funktion sind verschieden:** F1–F8 verwenden dieselben
 Aktions- und Bindungseigenschaften wie normale Buttons. Für eine Funktion
@@ -128,9 +126,9 @@ Kurs nur nach Anweisung des Dozenten verwenden, keine Maschinenaktion testen.
 6. Wird die aktuelle Seite verborgen, erscheint MAIN. Wird sie nur gesperrt,
    bleibt ihre Anzeige geladen; neue Eingaben und F-Tastenaktionen sind gesperrt.
 
-Frühere positive Sichtbarkeitsbindungen behalten ihre Bedeutung. Bei vorhandenem
-Altbestand zeigt der Dialog zusätzlich **Bestand: BOOL sichtbar** an.
-Eine frühere feste Ausblendung kann im selben Dialog aufgehoben werden.
+**Bestand: BOOL sichtbar** zeigt eine zusätzlich vorhandene positive
+Sichtbarkeitsbindung an. Ihre Bedeutung bleibt erhalten. Eine feste Ausblendung
+kann im selben Dialog aufgehoben werden.
 Ausblenden und HMI-Sperren ersetzen keine Maschinenfreigabe.
 
 ## Mehrere Elemente entfernen
@@ -199,25 +197,24 @@ nicht behoben. Erst den Python-Zugriff korrigieren, PC Live testen und nach
 ist eine Anforderung; die tatsächliche Reaktion bestätigt der zuständige Owner.
 
 
-## Lehrseiten und CFG-Test in 1.52.1
+## Lehrseiten und CFG-Test
 
-Im Modul 05 stehen die drei bisherigen Seiten sowie Page4 Buttons,
+Im Modul 05 stehen die drei Sandkastenseiten sowie Page4 Buttons,
 Page5 RadioButton, Page6 Checkbox, Page7 Slider, Page8 ProgressBar und
-Page9 Strukturbaum zur Verfügung. Der Navigationskatalog der Console berücksichtigt
-nun auch die neuen nummerierten Seiten; der selbst vergebene Modulname bleibt.
+Page9 Strukturbaum zur Verfügung. Die Seiten sind im Navigationskatalog
+auswählbar; der selbst vergebene Modulname bleibt.
 
-Im gelieferten **br_sh-Testprofil** sind ausschließlich CFG-Sichtbarkeit und
-CFG-Lesen auf Stufe 0 gesetzt. So kann der angeforderte Test ohne Serviceanmeldung
-stattfinden. Listenbearbeitung, Dateiwurzeln und sonstige Schreibrechte behalten
-ihre Einstellungen. Nach Aktualisierung beider Repositories in
-`codex/stabilization-1520` Restart Apps ausführen und auf MAIN **1.52.1** prüfen.
+Vor dem CFG-Test im Kursprofil die Freigaben für **CFG-Sichtbarkeit** und
+**CFG-Lesen** prüfen. Ein ausdrücklich dafür vorbereitetes Testprofil kann
+diese beiden Lesefreigaben auf Stufe 0 setzen. Listenbearbeitung, Dateiwurzeln
+und sonstige Schreibrechte bleiben davon getrennt. Nach Änderungen an Python
+oder Systemdateien Restart Apps ausführen und den geladenen Stand prüfen.
 
-## DNC-Profil als einziger Verbindungsname · 1.52.4
+## DNC-Profil als einziger Verbindungsname
 
 In **Projekt / Maschine** die ComboBox **DNC-Profil** öffnen.
 Die lokale Profilliste wird dabei aktualisiert. Profil wählen und speichern: Die
-Auswahl bleibt im Projekt auch nach Neustart erhalten. Das zusätzliche Feld
-Maschinen-ID und die separate Taste zum Lesen der Liste entfallen. Verbinden
-ist weiterhin eine eigene bewusste Aktion.
+Auswahl bleibt im Projekt auch nach Neustart erhalten. **Verbinden** ist eine
+eigene bewusste Aktion.
 
 Im QML-Editor liegt die Dokumentation unter **Menü → Hilfe**: lokales PDF-Handbuch und **DNC / RPC erklärt …**. RPC = Remote Procedure Call.

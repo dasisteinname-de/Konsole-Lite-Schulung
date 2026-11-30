@@ -33,11 +33,12 @@ test('every generated heading has a unique number, stable target and old alias',
 
 test('a renamed and renumbered article keeps its semantic link', () => {
   const entry = { id: 'test', file: 'test.md', number: '9',
-    sections: [{ source: 'neuer-titel', id: 'element.text' }] };
+    sections: [{ source: 'neuer-titel', id: 'element.text', aliases: ['alter-titel'] }] };
   const result = numberHeadings('<h1>Test</h1><h2>Neuer Titel</h2>', entry);
   assert.equal(result.headings[0].anchor, 'element.text');
   assert.equal(result.headings[0].number, '9.1');
   assert.match(result.html, /id="neuer-titel"/);
+  assert.match(result.html, /id="alter-titel"/);
   assert.throws(() => numberHeadings('<h1>Test</h1><h2>Unregistriert</h2>', entry), /Artikel-ID fehlt/);
 });
 
@@ -126,6 +127,9 @@ test('every exported editor topic resolves to an actual public heading', () => {
 
 test('generated navigation and existing internal chapter links share one catalog', () => {
   const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.equal((index.match(/class="documentation-meta"/g) || []).length, 1);
+  assert.ok(index.includes(`<time datetime="${catalog.documentation_date}">`));
+  assert.ok(index.includes(`ConsoleLite ${catalog.software_version}</span>`));
   for (const entry of navigation) {
     assert.ok(index.includes(`data-page="${entry.id}"><span class="nav-number">${entry.number}</span>`));
   }

@@ -16,19 +16,18 @@ Maschinensteuerungsquellen.
 | PLC–Python-Konzept | [Interface Editor, Datenwege und PLC_PY_COM · Diskussionsentwurf](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/plc-interface) |
 | Nachschlagen | [Grundelemente](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/elements), [Trend / XY](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/trend-1500), [Begriffe](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/reference) |
 
-## Schulungsstand 1.54.0 RC
+## Schulungsstand
 
-Die gepflegten Bedienwege und nummerierten Artikel beschreiben **1.54.0 RC**.
-Die Elementreferenz behandelt alle **20 angebotenen Typen**: 17 Grundelemente
-sowie Trend, Sequence und Sequence Viewer. Die Kontexthilfe des PC-QML-Editors
-1.54.0 verknüpft die lokalen Eigenschaftserklärungen mit diesen Artikelzielen.
+Stand und Softwareversion stehen im Kopf der Lernwerkstatt. Die Elementreferenz
+erklärt 20 Typen, darunter Trend, Sequence und Sequence Viewer. Die Kurzhilfe
+im QML Editor führt zum passenden Artikel.
 
 ## Pflege und Veröffentlichung
 
 Die Schulung wird in **main** gepflegt. Neue Softwarestände werden hier
 eingearbeitet, ohne dafür dauerhaft eigene Versionsbranches anzulegen.
-Die Kapitel nennen den jeweils behandelten Softwarestand; ältere Kursbilder
-bleiben ausdrücklich als solche gekennzeichnet.
+Die Kapitel folgen dem Arbeitsablauf. Bildunterschriften nennen den gezeigten
+Schritt oder das erwartete Ergebnis.
 
 Die Website bietet Lernfolgen und öffentliche Nachschlageseiten. Im PC-Editor
 bleiben die kurzen Eigenschaftserklärungen und das mitgelieferte Handbuch auch
@@ -57,13 +56,10 @@ erklären die Präsentation und den Unterschied zwischen Bildtour und echter VM.
   Karte/Zielpunkt/Variablenvergleich sowie ein bewusst
   vereinfachter Unit-Aufruf mit HAND, NC Start, Rückmeldung und Timeout.
 
-Die Unterlagen sind eine **Arbeitsfassung für Software 1.54.0 RC**, keine
-HEROS-, PLC- oder Maschinenfreigabe. Ältere Aufnahmen bleiben mit ihrem jeweiligen
-Softwarestand beziehungsweise Datum erhalten; die aktuellen Artikel erklären
-den gepflegten Bedienweg. Browsermodelle sind keine vollständige Nachbildung
-der Editoren. Geplante Funktionen werden nicht als fertig dargestellt.
+Die Übungen beginnen im Browser oder in einer LOCAL-Kurskopie. Die Freigabe
+für den Einsatz an der Anlage erfolgt am vorgesehenen Ziel.
 
-## Ergänzungen 1.50.0
+## Weitere Werkzeuge
 
 Das zusätzliche Kapitel **Trend-/XY-Diagramm** erklärt Kanäle, Zonen, Aufnahme,
 Ansicht und den optionalen Minutenring anhand einer LOCAL-Übung.
@@ -85,17 +81,20 @@ Der Status steht unter Settings → Pages beziehungsweise Actions.
 
 ## Aufbau und Pflege
 
-### Nummerierte Artikel und Editor-Kontexthilfe · 1.54.0
+### Nummerierte Artikel und Editor-Kontexthilfe
 
 `content/catalog.de.json` bestimmt die Reihenfolge. Die Kapitelnummer ergibt
 sich aus der Menüposition, beginnend mit 0 für die Übersicht. Beim Einfügen
 oder Verschieben eines Kapitels berechnet der Build alle Nummern neu.
 Die Markdown-Kursartikel erhalten zusätzlich Abschnittsnummern.
 Die Artikel-IDs bleiben davon unabhängig. Bei einer umbenannten Überschrift
-deren `source` im Katalog anpassen und die bestehende `id` erhalten. Neue
+deren `source` im Katalog anpassen, den bisherigen Wert in `aliases` aufnehmen
+und die bestehende `id` erhalten. Neue
 Überschriften benötigen einen eigenen Eintrag. Der Build prüft fehlende und
 doppelte IDs; die bisherigen Überschriftenanker bleiben als direkte Ziele erhalten.
 Menü, Inhaltsverzeichnis, Überschriften und Nummernsuche verwenden denselben Stand.
+`documentation_date` und `software_version` im Katalog erzeugen den gemeinsamen
+Stand im Webseitenkopf.
 
 `npm run build:content` erzeugt zusätzlich `training-help.de.json`. Für die
 bewusste Übergabe an einen Editor-Checkout verwenden:

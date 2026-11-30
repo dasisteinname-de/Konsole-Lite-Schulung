@@ -33,7 +33,7 @@ Ein Modulwechsel wählt einen anderen Aufgabenbereich, ein Seitenwechsel eine
 andere Ansicht. F1–F8 behalten ihre Position; Beschriftung und Aktion werden für
 die jeweilige Seite projektiert.
 
-Die schematische Darstellung zeigt den Aufbau, keine echte Steuerungsverbindung. Dateiinhalte werden nicht geöffnet.
+Das Lernmodell zeigt den Aufbau. Es öffnet keine Dateiinhalte und verbindet sich nicht mit einer Steuerung.
 
 [ConsoleLite Manager starten und den Arbeitsplatz aktivieren →](#/manager)
 

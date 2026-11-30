@@ -1,12 +1,8 @@
 # Trend-/XY-Diagramm: Werte aufzeichnen und untersuchen
 
-Ein einzelner Zahlenwert zeigt den Zustand jetzt. Ein **Trend-/XY-Diagramm**
-macht zusätzlich den Verlauf sichtbar: Wie verändert sich ein Wert? Wann
-durchläuft er einen farbigen Bereich? Welche Probe liegt am Cursor?
-Dieses Kapitel zeigt das Element an einer selbst projektierten
-Vakuum-Spannstelle. Die Feldnamen und Grenzen sind am Arbeitsstand für 1.54.0
-abgeglichen; die datierten Bilder aus 1.50.0 bleiben unverändert. Zum Nachbauen
-eine eigene LOCAL-Kurskopie verwenden.
+Ein **Trend-/XY-Diagramm** zeigt, wie sich ein Wert verändert. Farbige Bereiche
+geben Orientierung; der Cursor untersucht einzelne Proben. Die Übung baut
+eine Vakuum-Spannstelle in einer eigenen LOCAL-Kurskopie nach.
 
 **Lesen und Schreiben:** Der Trend liest Zahlen, optionale Gültigkeitssignale
 und Aufnahmebefehle. Er schreibt keinen Sollwert in die PLC und wendet keine
@@ -26,8 +22,7 @@ und Bedienrechten](#/elements) gelten auch für dieses Element.
 
 ![Vakuum-Spannstelle mit türkisfarbigem Istwert, farbigen Zonen, Sollwertlinie und aktivem Cursor](images/trend-vakuum-anwender-1500.png)
 
-Diese unveränderte Aufnahme hat ein Anwender aus seinem aktuellen Projekt
-bereitgestellt. Sie zeigt einen **Zeittrend**: waagerecht Sekunden, senkrecht
+Die Anwenderaufnahme zeigt einen **Zeittrend**: waagerecht Sekunden, senkrecht
 den dargestellten Vakuumwert von **−1000 bis 0 mBar**. In dieser Beispielskala
 bedeutet ein stärker negativer Wert einen größeren Unterdruck.
 
@@ -51,11 +46,9 @@ einer realen Spannstelle ableiten.
 
 ## Einen Trend im QML Editor vorbereiten
 
-Die Eigenschaften besitzen jetzt **sechs statt neun Abschnitte**. Legende,
-Messcursor, Datenpuffer und Dateiprotokoll stehen gemeinsam unter
+Legende, Messcursor, Datenpuffer und Dateiprotokoll stehen unter
 **Anzeige, Puffer und Protokoll**. Kanäle, Aufnahmebefehle, Achsen, Zonen und
-Grenzlinien bleiben eigene Aufgaben. Das geöffnete Formular erhält die Höhe
-seiner Felder; lange Eigenschaften werden in der äußeren Tabelle gescrollt.
+Grenzlinien haben eigene Abschnitte. Lange Eigenschaften außen scrollen.
 Ein Abschnittswechsel übernimmt oder speichert keine Eingaben.
 
 1. Den richtigen Projektordner und eine editierbare Übungsseite öffnen.
@@ -89,11 +82,10 @@ Ein Abschnittswechsel übernimmt oder speichert keine Eingaben.
 
 ### Kanal und Messquelle auswählen
 
-![Aktuelle Kanal-Eigenschaften: Name, Messquelle, optionale Qualität und X-Variable sowie Farbe und Linienbild](images/trend-vakuum-parameter-detail-kanaele-local-1500.png)
+![Kanal-Eigenschaften: Name, Messquelle, optionale Qualität und X-Variable sowie Farbe und Linienbild](images/trend-vakuum-parameter-detail-kanaele-local-1500.png)
 
-Diese und die folgenden Eigenschaftenausschnitte stammen aus dem aktuellen
-Editor in einer isolierten LOCAL-Übungskopie. Die vorbereitete Quelle kann in
-deinem Projekt anders heißen; wähle deine eigene numerische Übungsvariable.
+Die Eigenschaftenausschnitte stammen aus einer LOCAL-Übungskopie.
+Wähle deine eigene numerische Übungsvariable.
 Im Zeittrend bleibt **Variable X (XY)** unbenutzt. Alle Felder des Kanals sind
 ohne zusätzliche innere Vertikalrolle sichtbar.
 
@@ -373,14 +365,14 @@ Die Übungen zeigen die erwarteten Prüfschritte; ein protokollierter LOCAL-Lauf
 und die Prüfung des tatsächlichen Zielgeräts bleiben getrennte Nachweise.
 
 
-## Lesbare QML-Konfiguration (1.52.0)
+## Lesbare QML-Konfiguration
 
 Die literale `trendConfig` wird beim Speichern als eingerücktes JSON-Objekt
 ausgegeben: eine Schlüssel-Wert-Zuordnung pro Zeile, verschachtelte Objekte
 und Arrays mit eigenen Zeilen und passenden Klammern. Erneutes Speichern
 ändert die Werte nicht. Berechnete QML-Ausdrücke werden nicht umgedeutet.
 
-## Kurze Sensoraussetzer bewusst überbrücken · 1.52.4
+## Kurze Sensoraussetzer bewusst überbrücken
 
 **Glättung aktivieren** ist eine zusätzliche Projektierungsoption, Standard aus.
 **Glättungszeit [ms]** ist von 100 bis 5000 ms einstellbar, Standard 500 ms.

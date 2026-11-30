@@ -1,8 +1,6 @@
 # 6 · Unit-Taste, Sequence und Sequence Viewer
 
-Jetzt kommen die Ablaufanzeigen in die Maske. Sie gehören ans Ende von
-Fortgeschrittene: Erst verstehst und prüfst du den Ablauf, dann projektierst
-du seine Darstellung. Basic bleibt bei Konsolenbedienung und 17 Grundelementen.
+Nach der Ablaufprüfung ergänzt du Unit-Taste und Ablaufanzeigen in der Maske.
 
 **Die zwei eigenen Bibliothekselemente heißen Sequence und Sequence Viewer.**
 Beide lesen gespeicherte Definitionen und verfügbare Laufzeitbeobachtungen.
@@ -25,9 +23,8 @@ Sichtbarkeit und Bedienrechte.
 
 ![17a. Live-Offline: Eine Unit-Taste in der vollständigen Konsole mit Navigation und acht festen F-Tasten](images/advanced-17-unit-button-live.png)
 
-Diese Taste ist ein normales Button-Element mit einer gespeicherten
-Unit-Aktionsauswahl. Die festen F1–F8 am rechten Rand sind andere Elemente;
-deren vollständige Aktionsprojektierung wird hier nicht als fertig dargestellt.
+Die Unit-Taste ist ein Button mit gespeicherter Aktionsauswahl.
+Die festen Konsolentasten F1–F8 am rechten Rand werden getrennt projektiert.
 
 ### Danach im Editor zuordnen
 
@@ -35,8 +32,7 @@ deren vollständige Aktionsprojektierung wird hier nicht als fertig dargestellt.
 
 1. In deiner freien Kursseite einen **Button** aus der Bibliothek einsetzen.
 2. Auswählen, verständlich beschriften und unter den Aktionseigenschaften
-   **Aktionsart = unit** wählen. Das ältere Bild nennt denselben Modus
-   **ActionType Unit**.
+   **Aktionsart = unit** wählen (**ActionType Unit** im Bild).
 3. In der eingeblendeten Auswahl Unit, Aktion und Überwachung festlegen.
    Zusätzliche deklarierte Parameter erscheinen nur bei Bedarf.
 4. **Zuordnung übernehmen (kein Start)** wählen, speichern und wieder öffnen.
@@ -290,9 +286,7 @@ zu öffnen ist kein Wiederanlauf.
 - [ ] Bei einer typgebundenen Kette die richtige gespeicherte CALL-Instanz
   wählen und einen fehlenden oder veralteten LOCAL-Lauf ehrlich erkennen.
 
-Diese Liste beschreibt die auszuführenden Abnahmeschritte. Sie behauptet
-keinen abgeschlossenen Maschinentest. Die ursprünglichen, datierten Bilder
-bleiben Anschauungsmaterial ihres jeweiligen Stands; die nativen Ordner- und
-Frischeregeln oben beschreiben die aktuelle Projektierung.
+Diese Abnahmeschritte prüfen die Kursprojektierung, keinen abgeschlossenen
+Maschinentest.
 
 [Zum Abschlussauftrag und Prüfblatt →](#/advanced/abschlussaufgabe)

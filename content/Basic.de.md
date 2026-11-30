@@ -22,18 +22,14 @@ unverändert. Vorbereitung: [Kursübersicht](#/overview).
 ## So arbeitest du mit den Bildkapiteln
 
 Die Elementkapitel folgen derselben Reihenfolge:
-zuerst der Elementname und das fertige Ergebnis in der **Live-Ansicht**,
-danach die **Entwurfsansicht** und ihre Bedienfolge. Die Live-Aufnahme zeigt nur
-die vollständige Konsole mit Navigation und F1–F8, ohne die Seitenleisten des
-Editors. Sie stammt aus der lokalen Offline-Vorschau, nicht aus einer
-PLC-Verbindung. Alle 17 Grundelemente zeigen das Ergebnis und die zugehörige
-Entwurfsansicht. Für die 3D-Szene muss Qt3D auf dem Schulungs-PC verfügbar sein.
+zuerst das Ergebnis in der **Live-Ansicht**, danach die **Entwurfsansicht** und
+die Schritte zum Nachbauen. Die Übungen verwenden lokale Kurswerte ohne
+PLC-Verbindung. Für die 3D-Szene muss Qt3D auf dem Schulungs-PC verfügbar sein.
 
 Nicht erst alles lesen. Einen Abschnitt öffnen, den gezeigten Schritt selbst
 ausführen und das eigene Ergebnis mit dem Bild vergleichen. Ein Bild lässt sich
-zum Lesen kleiner Eigenschaften vergrößert öffnen. Die Entwurfsaufnahmen
-zeigen den Layoutmodus; Auswahlrahmen und Zielkreise sind
-keine aktiven PLC-Rückmeldungen. Auch die Live-Bilder verwenden nur lokale Kurswerte.
+zum Lesen kleiner Eigenschaften vergrößert öffnen. Auswahlrahmen und Zielkreise
+helfen beim Bearbeiten im Layoutmodus; sie sind keine PLC-Rückmeldungen.
 
 | Arbeitsunterlage | Was du damit baust |
 | --- | --- |
@@ -43,10 +39,8 @@ keine aktiven PLC-Rückmeldungen. Auch die Live-Bilder verwenden nur lokale Kurs
 | [BMK LED Schritt für Schritt](#/bmk) | Vollständige Bildfolge von Einfügen bis Speichern und Wiederöffnen |
 | [Grundelemente mit Bildern](#/elements) | Einzelübungen für alle siebzehn Grundelemente der Maskengestaltung |
 
-Das BMK-Kapitel ist die erste ausführliche Bildanleitung. Die anderen Elemente
-haben bereits Bildkarten, konkrete Arbeitsschritte und Kontrollen; weitere
-Detailaufnahmen können diese Karten schrittweise vertiefen. Die Unterlagen sind
-weiterhin eine Arbeitsfassung, kein fertig abgenommener vollständiger Bildband.
+Beginne mit der ausführlichen BMK-Bildanleitung. Nutze danach die Bildkarten,
+Arbeitsschritte und Kontrollen des jeweils benötigten Elements.
 
 ## Tag 1 Konsole verstehen und die erste Sensorübersicht gestalten
 

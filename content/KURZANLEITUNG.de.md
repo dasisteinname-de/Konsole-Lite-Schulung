@@ -1,4 +1,4 @@
-# ConsoleLite 1.44 CALL SK im lokalen Simulator
+# CALL SK im lokalen Simulator
 
 Für vorhandene Units wie Ax51 und Ax52. **Nur PC/LOCAL: keine PLC-Verbindung,
 keine Maschinenbewegung.**
@@ -65,4 +65,4 @@ werden nicht übergangen. Andere Fehler benötigen weiterhin ihre passende
 Wiederherstellung. **Ablauf zurücksetzen** ist getrennt und beendet den Ablauf;
 ein anschließender Start beginnt am Initialschritt.
 
-Ausführliche Definitionen: [Units und Grundtypen](README.de.md).
+Ausführliche Definitionen: [Units und Grundtypen](#/advanced-units).

@@ -1,20 +1,15 @@
 # Änderungen mit Speichern + Transfer auf die TNC übertragen
 
-Ziel dieser Übung ist eine nachvollziehbare sichtbare Änderung an einer
-freigegebenen Teststation. Die Schulungswebsite selbst verbindet sich mit
-keiner Maschine. Die Übertragung und erneutes Verbinden wurden auf einem
-Teststand für 1.49.10 bestätigt; die jeweiligen Rechte getrennt prüfen.
-Die Ergänzung zum automatischen Wiederanlauf beschreibt den geprüften
-Dateiempfänger von **1.54.0**. Dafür eine native Projektkopie mit `Base` und
-`Module` sowie den dazu passenden Systemstand verwenden. Die ältere Bestätigung
-ersetzt keine Abnahme dieses neuen Stands auf der eigenen Station.
+**Eine sichtbare Änderung an einer freigegebenen Teststation übertragen und
+kontrollieren.** Projekt mit `Base` und `Module`, Stations-System und Rechte
+müssen zusammenpassen. Die Schulungswebsite selbst stellt keine Verbindung her.
 
 ## Vorbereiten und vergleichen
 
 1. Den richtigen **Projektordner**, DNC-Profil und Maschinenpfad wählen.
    Ein Klick auf die DNC-Auswahl liest die Profilliste neu. Währenddessen zeigen
    Meldung und Fortschrittsbalken die laufende Abfrage; anschließend öffnet sich
-   die Liste. Seit 1.52.4 entfällt die separate Lesetaste.
+   die Liste.
 2. Änderungen in den geöffneten Seiten vorbereiten. **Speichern / Strg+S**
    speichert weiterhin nur die aktive Seite; **Speichern + Transfer** prüft und
    speichert alle geänderten offenen Seiten vor der Übertragung.
@@ -37,8 +32,7 @@ Smart Compare ist weder Installation noch PLC-Befehl.
    Der aktive Empfänger prüft
    Eingangszuordnung, Hashes, Originaldateien, Zielpfade, QML und Stationsrechte.
 3. Den Ergebnisdialog lesen. Vorige Dateien bleiben unter
-   `Base/DATA/editor-transfer/versions/<id>/previous` erhalten (native Struktur
-   ab 1.54.0; ältere datierte Projektstände verwendeten `DATA/editor-transfer`).
+   `Base/DATA/editor-transfer/versions/<id>/previous` erhalten.
 4. Eine reine QML-Änderung der aktiven Seite wird nach bestätigter Installation
    automatisch neu geladen.
 5. Bei Python-/System-/Startänderungen den angezeigten **Restart Apps** ausführen:
@@ -58,11 +52,9 @@ Qt-Dienst. Der DNC-Dateizugriff vom PC ist ein zusätzlicher Prüfpunkt.
 Mit **Diagnose-ZIP erstellen** Startzustand, Build und Transferbelege sichern.
 Das CFG-Protokoll ist ein anderes Archiv und ersetzt diese Diagnose nicht.
 
-Die Stationsregel schützt Transferannahme und Änderungen der Zugriffsdatei.
-Ein neues Paket kann seine eigene noch nicht aktive Regel nicht zur Freigabe
-seines Commits benutzen. Kontakte und notwendige Mindeststufen zuerst an der
-Station projektieren; frei veränderter Python-/QML-Code bleibt eine
-vertrauensgebundene Engineering-Aufgabe.
+Transferrechte und Rechte für Zugriffsänderungen vorher auf der Station
+projektieren. Ein Paket kann sich diese Rechte nicht selbst erteilen.
+Python-/QML-Änderungen brauchen eine verantwortliche Engineering-Prüfung.
 
 ## Kurze Videodemonstration
 
@@ -75,7 +67,7 @@ vertrauensgebundene Engineering-Aufgabe.
 
 Die Aufnahme zeigt eine HMI-Änderung. Sie behauptet keine neue PLC-/Safety-Freigabe.
 
-## Automatischer Wiederanlauf nach Python-Abbruch · 1.54.0
+## Automatischer Wiederanlauf nach Python-Abbruch
 
 **Ziel:** Nach einem abgebrochenen Python-Start soll der Dateiempfänger wieder
 `READY` werden, ohne den Transferordner von Hand umzubenennen. Vorhandene
@@ -83,24 +75,24 @@ Pakete, Antworten und Versionssicherungen bleiben erhalten. Diese Funktion
 läuft im **Python/System der Station**; ein Update der PC-EXE allein ersetzt
 keinen älteren Stationsempfänger.
 
-Die Datei `.session.lock` bleibt auch nach einem gesunden Ende liegen. Ihre
-Existenz bedeutet nicht, dass noch ein Prozess läuft. Beim Neustart erwirbt
-der Empfänger zuerst die exklusive Betriebssystemsperre. Ein zweiter aktiver
-Empfänger wird weiterhin zurückgewiesen.
+`.session.lock` bleibt auch nach einem gesunden Ende liegen. Entscheidend ist
+die exklusive Betriebssystemsperre, nicht die vorhandene Datei. Ein zweiter
+aktiver Empfänger wird zurückgewiesen.
 
-Fehlt `owner.json` nach einer unterbrochenen Erstinitialisierung, wird nur der
-eindeutig auftragslose Anfangszustand automatisch fortgesetzt: die reguläre
-Sperrdatei und höchstens 32 eigene atomare Schreibreste mit je maximal 64 KiB.
-Die Reste bleiben unverändert und werden nicht als Aufträge eingelesen. Ein
-gültiger vorhandener Eingang behält seine Stationskennung und gespeicherten
-Daten. Bei eindeutigem Besitz wird eine beschädigte `hello.json` bis 64 KiB
-vor der Erneuerung bytegenau unter
-`Base/DATA/editor-transfer/recovery/hello-invalid-<ID>.json` gesichert;
-höchstens 32 solche Statussicherungen werden automatisch angelegt.
+| Zustand | Verhalten |
+| --- | --- |
+| `owner.json` fehlt; nur reguläre Sperrdatei und bekannte Initialisierungsreste vorhanden | Höchstens 32 eigene atomare Schreibreste mit je maximal 64 KiB zulassen und unverändert erhalten; keine Aufträge daraus lesen. |
+| Gültiger vorhandener Eingang | Stationskennung, Pakete, Antworten und Versionssicherungen erhalten. |
+| Beschädigte `hello.json` bei eindeutigem Besitz | Bis 64 KiB vor Erneuerung bytegenau unter `Base/DATA/editor-transfer/recovery/hello-invalid-<ID>.json` sichern; höchstens 32 Statussicherungen anlegen. |
+| Fremde/beschädigte Besitzmarke, Verknüpfung, beliebige unmarkierte Nutzdaten oder aktiver Besitzer | Automatische Übernahme verweigern; vorhandene Daten erhalten und Diagnose prüfen. |
+
+Überschrittene Größen- oder Sicherungsgrenzen werden gemeldet; vorhandene
+Dateien bleiben erhalten. Besitzmarken nicht von Hand erzeugen oder löschen,
+um eine Prüfung zu umgehen.
 
 **Auf einer isolierten Testkopie prüfen:**
 
-1. Den zur Softwarelieferung passenden Systemstand 1.54.0 und die native
+1. Den zur Softwarelieferung passenden Systemstand und die native
    Projektzuordnung kontrollieren. Den vorhandenen Prüfstand vollständig sichern.
 2. Den mitgelieferten Wiederanlauftest mit dem Stations-Python ausführen. Er
    verwendet eine neue private Projektkopie, beendet ausschließlich seinen
@@ -123,8 +115,3 @@ höchstens 32 solche Statussicherungen werden automatisch angelegt.
 Alte Aufträge werden **nicht automatisch wiederholt**. Unterbrochene Zustände
 `PREPARED`, `APPLYING` und `INSTALLED` werden als `UNKNOWN` kenntlich gemacht.
 Erst den Ausgang klären und einen neuen Auftrag ausdrücklich bestätigen.
-
-Fremde oder beschädigte Besitzmarken, Verknüpfungen, beliebige unmarkierte
-Nutzdaten und ein noch aktiver Besitzer werden nicht automatisch übernommen.
-Die Daten bleiben unverändert; den Diagnosehinweis prüfen. Eine echte
-Besitzmarke weder von Hand erzeugen noch löschen, um die Prüfung zu umgehen.

@@ -1,11 +1,13 @@
 # 5 · Verbindung und Transfer prüfen
 
-**Stand 1.52.4 · Vom gespeicherten Projekt zur bestätigten Station.**
-Die Variablenprojektierung steht jetzt im Basic-Kapitel
-[Interface Editor · Schritt für Schritt](#/interface-editor).
-Das geplante PLC-Mapping erklären wir unter
-[PLC–Python-Schnittstelle](#/plc-interface).
-Hier geht es um Profilwahl, Verbindung, Dateitransfer und den anschließenden Nachweis.
+Profil wählen, Verbindung prüfen, Dateien übertragen und das Ergebnis auf der
+Station nachweisen. Variablen werden im [Interface Editor](#/interface-editor)
+projektiert; das PLC-Mapping erklärt die [PLC–Python-Schnittstelle](#/plc-interface).
+
+Im **Projekt Editor** zuerst den lokalen Projektordner und die beiden Ziele
+für Projekt und System auf der Station prüfen.
+
+![Projekt Editor im Kursprojekt mit lokalem Ordner und getrennten Zielen für Projekt und System](images/overview/projekt-editor-kurs.png)
 
 ## Das richtige DNC-Profil wählen
 
@@ -16,7 +18,6 @@ Hier geht es um Profilwahl, Verbindung, Dateitransfer und den anschließenden Na
 4. Den gespeicherten Profilnamen und Projekt-/Maschinenpfad prüfen.
 5. **Verbinden** als eigenen Schritt ausführen und die Rückmeldung lesen.
 
-Das zusätzliche Feld Maschinen-ID und die separate Lesetaste sind entfallen.
 Ein Profilname ist keine automatische Netzwerkerkennung. Die Liste enthält
 die auf dem Entwicklungsrechner eingerichteten DNC-Profile.
 **RPC** bedeutet **Remote Procedure Call**. Im QML Editor hilft

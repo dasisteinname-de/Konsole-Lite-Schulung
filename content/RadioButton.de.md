@@ -1,13 +1,9 @@
 # RadioButton Schritt für Schritt
 
 **Ein Klick schreibt einmal. Das LED zeigt, was tatsächlich gelesen wird.**
-Damit ist ein RadioButton gleichzeitig ein Auswahlfeld und eine kompakte Zustandsanzeige.
 Die vorbereitete Übung steht auf **Schulungszentrum / Page5**.
 
-![Die aktuelle RadioButton-Lehrseite: schaltbare Bereiche, zwei Grenzfelder, drei LED und ein gemeinsamer Slider](images/radio-range-1524.png)
-
-Die Aufnahme stammt aus 1.52.4. Für den Quellstand 1.54 gilt der unten
-beschriebene Vergleich mit **beiden Grenzen einschließlich**.
+![RadioButton-Lehrseite: schaltbare Bereiche, zwei Grenzfelder, drei LED und ein gemeinsamer Slider](images/radio-range-1524.png)
 
 ## 1. Zuerst ohne Bereiche beginnen
 
@@ -69,9 +65,8 @@ bei **70 ≤ x ≤ 90**.
 
 - **Aktiv ab** ist einschließlich: 70 gehört dazu.
 - **Aktiv bis** ist ebenfalls einschließlich: 90 gehört dazu.
-- Ein früher gespeichertes `radioRangeIncludeUpper` ändert diesen Vergleich
-  nicht; es ist im aktuellen Laufzeitvergleich kein Umschalter für eine
-  ausgeschlossene Obergrenze.
+- `radioRangeIncludeUpper` schaltet keine ausgeschlossene Obergrenze ein:
+  Beide Grenzen gehören zum Bereich.
 - **Bereich anzeigen** blendet die linke Beschriftung aus, ohne den Vergleich auszuschalten.
 
 Die Anordnung lautet **Bereich · LED · Bedeutung**. Ohne Bereichstext nimmt der

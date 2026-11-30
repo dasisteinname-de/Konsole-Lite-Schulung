@@ -20,15 +20,10 @@ Rechts bleibt die vollständige Information zur ausgewählten App sichtbar.
 | Updates verfügbar | Im gewählten lokalen Katalog liegt eine numerisch neuere Version. Projekt- und Katalogversion stehen nebeneinander. |
 | Weitere Apps | Der Modulordner ist im Projekt noch nicht registriert. |
 
-**Installiert** ist derzeit kein vollständiger Herkunftsnachweis. **Update
+**Installiert** ist kein vollständiger Herkunftsnachweis. **Update
 ausführen** bleibt bis zur sicheren Übernahme mit Prüfung eigener Änderungen
 deaktiviert. Das Öffnen oder Aktualisieren des Katalogs ersetzt keinen
 installierten Code. **Aktualisieren** liest den lokalen Ordner erneut, kein Git Pull.
-
-Das Fenster startet ungefähr in Full-HD-Größe und merkt sich anschließend
-die gewählte Größe. Auf einem UHD-Monitor muss es nicht den ganzen Bildschirm
-belegen. Nach einem Update des Python-Editors offene Entwürfe speichern und
-den PC-Editor vollständig neu starten; VS Code und Browser können offen bleiben.
 
 ## Bilder, Funktionen und Dokumentation ansehen
 
@@ -39,11 +34,9 @@ rechten Bereich; bei PDF startet der lokale PDF-Reader.
 
 ![Game-Portal-Galerie mit vergrößertem Bild und Blättertasten](images/app-pool-galerie-local-1500.png)
 
-Mit den Pfeilen durch die Bilder blättern. Ein Klick auf das Vorschaubild
-öffnet die große Ansicht; dort funktionieren ebenfalls die Pfeiltasten.
-**An Fenster anpassen** passt das Bild ein; ausgeschaltet wird es in voller
-Auflösung mit Bildlaufleisten gezeigt. Game Portal enthält echte LOCAL-Bilder
-von Snake, Mines und Tic-Tac-Toe. Diese PC-Aufnahmen sind keine Maschinenprüfung.
+Mit den Pfeilen durch die Bilder blättern. Ein Klick vergrößert das Bild;
+**An Fenster anpassen** passt es ein. Ausgeschaltet bleibt die volle Auflösung
+mit Bildlaufleisten sichtbar. Die Game-Portal-Bilder zeigen LOCAL-Übungen.
 
 ## Gemeinsame Bewertungen und Kommentare
 
@@ -58,36 +51,27 @@ von Snake, Mines und Tic-Tac-Toe. Diese PC-Aufnahmen sind keine Maschinenprüfun
 4. **Auf GitHub veröffentlichen** sendet den Beitrag. Erst die Bestätigung
    bedeutet, dass er im gemeinsamen Thema gespeichert wurde.
 
-Alle berechtigten AppPool-Nutzer sehen dieselben Beiträge. Als Autor gilt die
-von GitHub bestätigte Nutzer-ID. Die letzte Sternebewertung je Konto zählt
-einmal im Durchschnitt; Kommentare ohne Sterne verändern sie nicht.
-Frühere Beiträge bleiben im Thema lesbar. Freie Kommentare direkt auf GitHub
-werden ebenfalls angezeigt. Die Abbildung zeigt den tatsächlichen geladenen
-Stand, ohne vorgegebene Sterne oder erfundene Nutzerbewertungen.
+Berechtigte Nutzer sehen dieselben Beiträge. Die letzte Sternebewertung je
+GitHub-Konto zählt einmal im Durchschnitt; reine Kommentare ändern ihn nicht.
+Frühere Beiträge bleiben lesbar.
 
-Git muss auf dem PC verfügbar und das eigene Konto über Git / VS Code
-angemeldet sein. Der Editor liest die vorhandene Git-Anmeldung; Zugangsdaten
-gehören nicht in Apps oder Katalogdateien. Fehlender privater Repository-Zugriff
-wird als Fehler erklärt. Ein Git Pull ist zum Lesen der Beiträge nicht nötig.
-Die Vitrine fragt beim Öffnen dieser Ansicht und auf ausdrückliche Aktualisierung
-ab; eine dauernde Hintergrundabfrage gibt es nicht.
+Git und eine eigene GitHub-Anmeldung mit Zugriff auf den gemeinsamen AppPool
+müssen verfügbar sein. Zugangsdaten gehören nicht in Apps oder Katalogdateien.
+**Bewertungen aktualisieren** liest Beiträge; dafür ist kein Git Pull nötig.
 
-Bei unbekanntem Sendestatus zunächst **Bewertungen aktualisieren** wählen.
-Der Entwurf bleibt erhalten. Beim Wechsel zwischen Apps bleiben ungesendete
-Texte im geöffneten Fenster bestehen; Schließen fragt nach dem Verwerfen.
-**Beiträge exportieren …** sichert die geladenen Beiträge ohne Zugangsdaten
-als neue JSON-Datei. GitHub-Issues gehören nicht zu einem normalen Git-Klon:
-Beim späteren Firmenumzug müssen sie beziehungsweise ihr Export mitwandern.
+Bei unbekanntem Sendestatus zuerst **Bewertungen aktualisieren** wählen.
+Ungesendete Texte bleiben beim App-Wechsel erhalten; Schließen fragt nach dem
+Verwerfen. **Beiträge exportieren …** sichert geladene Beiträge ohne Zugangsdaten.
+Bei einem Umzug diese Exporte mitnehmen: GitHub-Issues gehören nicht zum Git-Klon.
 
 ## Eigentümer verwalten gemeinsame App-Veröffentlichungen
 
 ![Eigentümeransicht mit neuer Version, Rücknahme und Wiederherstellung](images/app-pool-eigentuemer-local-1500.png)
 
-Unter **Gemeinsame Veröffentlichung** die gemeinsame App wählen und den
-**Veröffentlichungsstatus laden**. Die Auswahl enthält auch zurückgenommene
-Apps und funktioniert ohne lokale Paketkopie. Die linke Liste bleibt der
-gewählte lokale Pool. Der Server verwendet die bestätigte GitHub-Nutzer-ID
-des Eigentümers; der frei eingegebene Herausgebername erteilt keine Rechte.
+Unter **Gemeinsame Veröffentlichung** die App wählen und
+**Veröffentlichungsstatus laden**. Auch zurückgenommene Apps sind auswählbar.
+Die linke Liste bleibt der lokale Pool. Rechte folgen der bestätigten
+GitHub-Identität; ein frei eingegebener Herausgebername erteilt keine Rechte.
 
 | Aktion des Eigentümers | Ergebnis |
 | --- | --- |
@@ -95,25 +79,19 @@ des Eigentümers; der frei eingegebene Herausgebername erteilt keine Rechte.
 | Aus gemeinsamem AppPool nehmen … | Benannte App/Version mit Abbrechen als Standard bestätigen. Der Eintrag verschwindet aus dem gemeinsamen Katalog. Installierte Projekte, Bewertungen und Git-Historie bleiben erhalten. |
 | Veröffentlichung wiederherstellen … | Die zurückgenommene Veröffentlichung wird wieder sichtbar; vorhandene Projektkopien werden nicht ersetzt. |
 
-**Auftrag übergeben** bedeutet noch nicht **veröffentlicht**. GitHub Actions
-prüft den tatsächlichen Absender, Eigentümer, Paket und aktuellen Stand auf
-dem Server. Den Status erneut laden oder den letzten Auftrag auf GitHub
-öffnen. Ein alter Auftrag ersetzt keine inzwischen neuere Version. Paketcode
-wird bei dieser Prüfung nicht ausgeführt.
+**Auftrag übergeben** ist noch keine Veröffentlichung. Den Status erneut laden
+oder den letzten Auftrag auf GitHub öffnen. Der Dienst prüft Absender,
+Eigentümer, Paket und aktuellen Stand; ein alter Auftrag ersetzt keine neuere
+Version. Paketcode wird bei dieser Prüfung nicht ausgeführt.
 
-Rezepturen ist dem Konto des Herausgebers zugeordnet. Game Portal bleibt
-eine geschützte Referenz ohne erfundenen KI-Eigentümer; ihre normalen
-Änderungsaktionen sind gesperrt, bis ein verantwortlicher Mensch benannt ist.
+Rezepturen ist dem Konto des Herausgebers zugeordnet. Game Portal ist eine
+geschützte Referenz; Änderungen bleiben gesperrt, solange kein verantwortlicher
+Eigentümer zugeordnet ist.
 Die lokale Taste **Aus lokalem AppPool entfernen …** ist eine andere Aktion
 und zieht keine gemeinsame Veröffentlichung zurück.
 
-Der private Pilot lässt nur vertrauenswürdige Administratoren als direkte
-Repository-Schreiber zu. Weitere direkte Schreiber sperren den Dienst.
-Diese Prüfung ersetzt keinen Schutz gegen Personen, die bereits den
-Servicecode ändern dürfen. Niederlassungsnutzer brauchen deshalb passende
-Read-Rollen beziehungsweise eine gesondert abgesicherte Bereitstellung;
-neue Rechte werden nicht automatisch vergeben. Für den aktuellen privaten
-Tarif steht Branchschutz nicht zur Verfügung.
+Fehlenden Repository-Zugriff mit dem Verantwortlichen klären. Der Dienst
+vergibt keine zusätzlichen Repository-Rechte.
 
 ## Vom eigenen Projekt in einen Pool
 
@@ -131,11 +109,6 @@ AppPool**. Mindestens **Kurzbeschreibung \*** ausfüllen und anschließend
 **App veröffentlichen** wählen. **Abbrechen** übernimmt keine Veröffentlichung.
 
 ![Autorenformular nach der Modulauswahl mit ausgefüllter Kurzbeschreibung als Beispiel](images/app-pool-publish-form-local-1527.png)
-
-**Hinweis zu 1.52.6:** Wenn nach der Modulauswahl und **OK** kein Autorenformular
-erscheint, den korrigierten Programmstand **1.52.7** verwenden. Dieser Stand
-behebt den internen Abbruch vor dem Formular; Projektquellen und vorhandene
-AppPool-Einträge bleiben erhalten.
 
 Veröffentlicht werden Modulquellen, Controller und vorbereitete Vorgaben.
 Aktive Kundendatenbanken, Logs, Arbeitswerte und Maschinenbindings bleiben
@@ -158,7 +131,7 @@ Empfänger prüft sie und übernimmt sie bewusst in sein Zielprojekt.
 3. Die App links wählen und **Gewählte App als ZIP …** speichern.
 4. Diese ZIP-Datei per E-Mail, USB-Stick oder Dateisystem weitergeben.
 
-**Beim Empfänger ab Manager-Paket 1.52.6:**
+**Beim Empfänger:**
 
 1. Das gewünschte Zielprojekt öffnen und im Interface Editor **AppPool öffnen …**.
 2. **App aus ZIP öffnen …** anklicken und die erhaltene ZIP-Datei wählen.
@@ -169,7 +142,7 @@ Empfänger prüft sie und übernimmt sie bewusst in sein Zielprojekt.
    die zugehörigen Projektordner. Anschließend im KonsoleConfigurator Modul,
    Seiten, Arbeitsbereiche und Rechte bewusst einstellen.
 
-![Offline empfangene App im AppPool mit ZIP-Dateiauswahl und geprüfter Importvorschau · LOCAL-Dokumentationsaufnahme 1.52.6](images/manager/app-pool-offline-1526.png)
+![Offline empfangene App im AppPool mit ZIP-Dateiauswahl und geprüfter Importvorschau](images/manager/app-pool-offline-1526.png)
 
 Die ZIP-Datei enthält den Katalog und die dazugehörigen App-Dateien mit
 Prüfsummen. Das Öffnen und Importieren startet keinen Paketcode. Ein bereits
@@ -179,7 +152,7 @@ Anschlüsse sind im Zielprojekt einzurichten.
 
 Die zusätzliche Erzeugung von `PLC_PY_COM` mit PY-DEF und IN-/OUT-MOD-Dateien
 gehört zum [Diskussionsentwurf der PLC–Python-Schnittstelle](#/plc-interface).
-Der ZIP-Austausch dieses Programmstands überträgt bestehende Moduldateien;
+Der ZIP-Austausch überträgt bestehende Moduldateien;
 eine automatische Prüfung aller benötigten Symbole im Ziel-PLC-Projekt ist
 noch nicht enthalten.
 
@@ -191,8 +164,8 @@ Ein geöffnetes ZIP ist eine schreibgeschützte Paketquelle. Es wird weder
 verändert noch als dauerhafter AppPool gespeichert. Die bisherige lokale
 Poolauswahl bleibt erhalten. **AppPool öffnen …** öffnet weiterhin einen
 normalen Katalogordner auf dem PC, USB-Laufwerk oder einem erreichbaren
-Dateisystem. Für ältere Pakete lässt sich ein offizieller App-Export vollständig
-entpacken und dessen Ordner mit `catalog.json` auf diesem Weg öffnen.
+Dateisystem. Ein vollständig entpackter App-Export kann über seinen Ordner
+mit `catalog.json` geöffnet werden.
 
 ## Aus dem Pool ins eigene Projekt
 
@@ -210,10 +183,7 @@ entpacken und dessen Ordner mit `catalog.json` auf diesem Weg öffnen.
 6. Erst PC Live testen, dann den geprüften Stand übertragen. Neue Python-
    Controller auf der Station benötigen **Restart Apps**.
 
-**Game Portal** braucht keine PLC-Signale und kein Mapping. Snake bietet
-Tempo − / +, neun Stufen und Pause. Stufe 3 startet mit 0,51 Sekunden pro
-Schritt; die Länge der Schlange erhöht das Tempo nicht automatisch.
-Mines und Tic-Tac-Toe bleiben unabhängige Spiele mit lokalem Zustand.
+**Game Portal** bietet lokale Spiele und braucht keine PLC-Signale oder Mapping.
 
 ## Aus dem Projekt oder aus der Bibliothek entfernen
 
@@ -227,33 +197,22 @@ Nach Projektarchivierung darf die App erneut aus dem Pool importiert werden.
 Das Wiederherstellen der alten Projektfassung und der neue Import sind zwei
 Alternativen; ein gleichnamiges bereits vorhandenes Modul wird nicht überschrieben.
 
-## Gemeinsamer AppPool: heutiger Stand und nächster Schritt
+## Gemeinsamen AppPool verwenden
 
 Die gemeinsame Bibliothek liegt in einem **separaten privaten GitHub-
 Repository AppPool** mit Game Portal und veröffentlichten Rezepturen.
-Zugriff erhalten berechtigte GitHub-Nutzer. Bis zur Dienstanbindung wird
-diese Bibliothek ausdrücklich per Git geklont beziehungsweise aktualisiert;
-im Editor wird deren lokaler Katalogordner geöffnet. Im br_sh-Repository liegt
-weiterhin ein kleiner Game-Portal-Beispielpool für unabhängige Übungen.
+Zugriff erhalten berechtigte GitHub-Nutzer. Den Katalog per Git klonen bzw.
+aktualisieren und anschließend seinen lokalen Ordner im Editor öffnen.
+Für unabhängige Übungen gibt es auch einen kleinen Game-Portal-Beispielpool.
 
-Gemeinsame Bewertungen und Kommentare sind über GitHub Issues verbunden.
-Zugang erhalten Nutzer mit Berechtigung für das private AppPool-Repository;
-diese Funktion vergibt keine zusätzlichen Repository-Rechte.
-
-Eigentümeraktionen sind über den GitHub-Actions-Dienst verbunden.
-Die eigene gemeinsame App-Auswahl enthält auch zurückgenommene Einträge.
-Lokales Entfernen und gemeinsame Rücknahme sind getrennt. Die Übernahme
-installierter Updates sowie Abonnements bleiben weitere Schritte.
-
-Später sollen Abonnenten mit einer älteren installierten App einen Hinweis
-erhalten und das Update selbst prüfen und starten. Quellen, Medien und
-gemeinsame Themen beziehungsweise Community-Exporte werden beim Firmenumzug
-zusammen übernommen; App-IDs und Beziehungen bleiben erhalten.
+Bewertungen und Kommentare liegen in GitHub Issues, Eigentümeraktionen laufen
+über GitHub Actions. Lokales Entfernen und gemeinsame Rücknahme bleiben
+getrennte Aktionen.
 
 **Übung:** Eine App in eine eigene Übungskopie importieren, nur für Manual
 aktivieren und im Live-Modus testen. Danach das Modul archivieren und erneut
 importieren. Das Entfernen und Wiederherstellen einer lokalen Veröffentlichung
 nur in einer eigenen Poolkopie ausprobieren.
 
-**Prüffrage:** Warum sind Projektarchiv, lokale Poolentfernung und spätere
+**Prüffrage:** Warum sind Projektarchiv, lokale Poolentfernung und gemeinsame
 gemeinsame Veröffentlichung drei unterschiedliche Vorgänge?

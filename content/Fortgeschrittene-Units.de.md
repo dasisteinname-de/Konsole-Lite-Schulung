@@ -1,15 +1,13 @@
 # 1 · Grundtyp, Aktion und konkrete Unit
 
-Lernziel: Du kannst erklären, was wiederverwendbar ist und welche Angaben erst
-zum konkreten Gerät gehören. Für die Laufübungen bleibt die gelieferte
-Definition unverändert; Änderungen übst du in einem eigenen Entwurf.
+Lernziel: Grundtyp und konkretes Gerät unterscheiden. Gelieferte Definitionen
+für die Laufübungen erhalten; Änderungen in einem eigenen Entwurf üben.
 
 ## Zuerst die Rollen lesen
 
-Im Units Editor den Grundtyp **CylinderCoded** öffnen. Links wählst du die
-Definition, in der Rollentabelle die gewünschte Zeile. Die zugehörigen Werte
-erscheinen darunter. Ein Klick wählt eine Zeile; zum Bearbeiten eines Feldes
-in einem eigenen Entwurf das betreffende Tabellenfeld öffnen.
+Im Units Editor links **CylinderCoded** öffnen und eine Rolle wählen.
+Die zugehörigen Werte erscheinen darunter. Zum Bearbeiten in einem eigenen
+Entwurf das betreffende Tabellenfeld öffnen.
 
 ![1. Rollentabelle: position ist IN und Integer, command ist OUT; darunter stehen die Werte der gewählten Rolle](images/advanced-01-rollen.png)
 

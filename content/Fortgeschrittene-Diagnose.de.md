@@ -1,9 +1,8 @@
 # 4 · Warten, Timeout und bewusster neuer Versuch
 
-Lernziel: Einen erwarteten Wartezustand von einem Fehler unterscheiden und
-nach einem Timeout am gehaltenen Schritt weiterprüfen. Alle Versuche bleiben
-in der lokalen Kurskopie. Ein Fehler an einer realen Anlage wird nicht durch
-dieses Übungsschema pauschal freigegeben.
+Lernziel: Warten und Fehler unterscheiden und nach einem Timeout am gehaltenen
+Schritt weiterprüfen. Nur in der LOCAL-Kurskopie üben; das Verfahren ist keine
+pauschale Fehlerfreigabe für eine reale Anlage.
 
 ## Erst die Ursache lesen
 

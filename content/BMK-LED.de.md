@@ -6,9 +6,8 @@ verschiebbaren Zielkreis auf der Zeichnung. Danach wählen wir die gelesene
 Variable, den aktiven Zustand und die Farbe aus. Alles geschieht im QML Editor,
 ohne QML-, Python- oder Schrittkettencode einzugeben.
 
-**Nur in einer eigenen Kurskopie arbeiten.** Die folgenden Aufnahmen stammen
-aus dem echten Editor im Layoutmodus. Gelbe Auswahlrahmen und farbige Zielkreise
-sind dort Bearbeitungshilfen, keine gemessenen PLC-Zustände.
+**Nur in einer eigenen Kurskopie arbeiten.** Auswahlrahmen und Zielkreise
+helfen beim Bearbeiten im Layoutmodus; sie zeigen keine gemessenen PLC-Zustände.
 
 ## 1 Die Aufgabe auf der fertigen Seite erkennen
 
@@ -109,7 +108,7 @@ Die Auswahl ordnet nur eine gelesene Quelle zu; sie schreibt keinen PLC-Wert.
 2. Links in der Farbpalette **HDH_WARNING** auswählen.
 3. Für `lineColor` **HDH_TEXT**, für `frameColor` **HDH_BORDER** verwenden.
 
-![Nahansicht der echten Eigenschaftentabelle mit Variable, Vergleichswert und Farben](images/08-bmk-parameter-detail.png)
+![Eigenschaftentabelle mit Variable, Vergleichswert und Farben](images/08-bmk-parameter-detail.png)
 
 **Prüfung:** Variable, Vergleichswert und aktive Farbe sind gemeinsam lesbar.
 Die Farbe erklärt einen Zustand, sie ersetzt nicht dessen Text oder Rückmeldung.

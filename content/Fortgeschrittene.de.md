@@ -1,9 +1,8 @@
 # Fortgeschrittene: Geräte und Abläufe verbinden
 
-Nach Basic entsteht aus der gestalteten Maske eine nachvollziehbare Anwendung.
-Du beschreibst Geräte, baust einen Ablauf, prüfst Rückmeldungen und erklärst,
-warum ein Auftrag wartet. Erst danach kommen die beiden Ablaufanzeigen in die
-Maske. Zwei Tage, jeweils etwa fünf Stunden Arbeitszeit zuzüglich Pausen.
+Du beschreibst Geräte, baust einen Ablauf und prüfst seine Rückmeldungen.
+Danach ergänzt du die Ablaufanzeigen in der Maske. Zwei Tage mit jeweils
+etwa fünf Stunden Arbeitszeit zuzüglich Pausen.
 
 ## Dein Ergebnis
 
@@ -14,11 +13,9 @@ gespeicherten Konfiguration und des Prüfblatts nachvollziehen.
 
 ![Zielbild: Zwei bestätigte Unit-Aufrufe und der erreichte Endschritt im echten LOCAL-Editor](images/advanced-13-ergebnis.png)
 
-Die Bilder stammen aus einer getrennten Projektkopie mit echten Editoren.
-Sie zeigen lokale Testwerte, keine verbundenen Geräte. Die Kurskette ergänzt
-das gelieferte Beispiel UnitActions um einen Vorschritt; Namen und Nummern
-darfst du in deiner Kopie entsprechend anpassen. Es werden keine produktiven
-Softwarequellen auf dieser Website verteilt.
+Die Bilder zeigen echte Editoren mit lokalen Testwerten. Die Kurskette ergänzt
+das Beispiel UnitActions um einen Vorschritt; Namen und Nummern in deiner
+Kopie entsprechend anpassen. Es sind keine Geräte verbunden.
 
 ## Tag 1: Verstehen und aufbauen
 
@@ -46,8 +43,8 @@ ist eine gesondert vorbereitete Vorführung durch den Verantwortlichen.
 ## Arbeitsplatz vorbereiten
 
 1. Den [Basic-Abschluss](#/basic) in einer eigenen Projektkopie bereithalten.
-2. Softwarestand 1.44 prüfen. Im Sequence Editor LOCAL/OFFLINE verwenden.
-3. Das gelieferte Beispiel `LOCAL_EXAMPLES/UnitActions.sequence.json` öffnen
+2. Im Sequence Editor LOCAL/OFFLINE verwenden.
+3. Das bereitgestellte Beispiel **UnitActions** im Projektbaum öffnen
    und **Speichern unter…** mit eigenem Kursnamen benutzen. Installierte
    Originale bleiben erhalten.
 4. Die gelieferten Grundtypen CylinderCoded und ServoAxis sowie die Units Ax51

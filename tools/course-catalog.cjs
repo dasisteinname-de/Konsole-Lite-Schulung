@@ -1,5 +1,5 @@
 // Stabile Artikel-IDs bleiben von der sichtbaren Kapitelnummer getrennt.
-// Bei einer Überschriftenänderung nur `source` im Katalog anpassen; die ID bleibt.
+// Bei einer neuen Überschrift den bisherigen Slug als Alias behalten.
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -36,8 +36,9 @@ function numberHeadings(html, entry) {
   const headings = [];
   const used = new Map();
   const seen = new Set();
+  const linkedIds = new Set([`chapter.${entry.id}`]);
   const counts = [0, 0, 0];
-  const sections = new Map(entry.sections.map(section => [section.source, section.id]));
+  const sections = new Map(entry.sections.map(section => [section.source, section]));
   if (sections.size !== entry.sections.length) throw new Error(`Doppelter Überschriftenanker: ${entry.file}`);
   html = html.replace(/<h1>(.*?)<\/h1>/g, (_, text) =>
     `<h1 id="chapter.${entry.id}"><span class="article-number">${entry.number}</span> ${displayTitle(text)}</h1>`);
@@ -48,9 +49,14 @@ function numberHeadings(html, entry) {
     const occurrence = (used.get(base) || 0) + 1;
     used.set(base, occurrence);
     const alias = base + (occurrence === 1 ? '' : '-' + occurrence);
-    const anchor = sections.get(alias);
-    if (!anchor) throw new Error(`Artikel-ID fehlt: ${entry.file} / ${alias}`);
-    if (seen.has(anchor)) throw new Error(`Doppelte Artikel-ID: ${anchor}`);
+    const section = sections.get(alias);
+    if (!section) throw new Error(`Artikel-ID fehlt: ${entry.file} / ${alias}`);
+    const anchor = section.id;
+    const aliases = [...new Set([alias, ...(section.aliases || [])])].filter(value => value !== anchor);
+    for (const target of [anchor, ...aliases]) {
+      if (linkedIds.has(target)) throw new Error(`Doppeltes Linkziel: ${entry.file} / ${target}`);
+      linkedIds.add(target);
+    }
     seen.add(anchor);
     const depth = level - 2;
     counts[depth]++;
@@ -62,8 +68,8 @@ function numberHeadings(html, entry) {
     const body = html.slice(offset + all.length).split(/<h[234]>/, 1)[0];
     const heading = { text: displayTitle(title), search: plain(text + ' ' + body), anchor, alias, number, level };
     headings.push(heading);
-    const oldAnchor = alias === anchor ? '' : `<span id="${alias}" class="article-alias" aria-hidden="true"></span>`;
-    return `${oldAnchor}<h${level} id="${anchor}"><span class="article-number">${number}</span> ${displayTitle(text)}</h${level}>`;
+    const oldAnchors = aliases.map(value => `<span id="${value}" class="article-alias" aria-hidden="true"></span>`).join('');
+    return `${oldAnchors}<h${level} id="${anchor}"><span class="article-number">${number}</span> ${displayTitle(text)}</h${level}>`;
   });
   if (seen.size !== sections.size) throw new Error(`Nicht mehr vorhandene Überschrift in ${entry.file}`);
   return { html, headings };
@@ -93,7 +99,7 @@ function helpMap(catalog, data, sourceHash) {
   for (const topic of Object.values(elements)) {
     if (!topics[topic]) throw new Error(`Element-Hilfeziel fehlt: ${topic}`);
   }
-  return { schema_version: 1, language: 'de', software_version: '1.54.0',
+  return { schema_version: 1, language: 'de', software_version: catalog.software_version,
     base_url: catalog.base_url, source_sha256: sourceHash, elements, topics };
 }
 

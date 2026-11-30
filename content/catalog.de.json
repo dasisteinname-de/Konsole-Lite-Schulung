@@ -1,5 +1,7 @@
 {
   "schema_version": 1,
+  "documentation_date": "2026-11-30",
+  "software_version": "1.54.0",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
   "entries": [
     {
@@ -169,12 +171,18 @@
           "id": "common.binding"
         },
         {
-          "source": "lehrseiten-und-cfg-test-in-1-52-1",
-          "id": "project.lehrseiten-und-cfg-test-in-1-52-1"
+          "source": "lehrseiten-und-cfg-test",
+          "id": "project.lehrseiten-und-cfg-test-in-1-52-1",
+          "aliases": [
+            "lehrseiten-und-cfg-test-in-1-52-1"
+          ]
         },
         {
-          "source": "dnc-profil-als-einziger-verbindungsname-1-52-4",
-          "id": "project.dnc-profil-als-einziger-verbindungsname-1-52-4"
+          "source": "dnc-profil-als-einziger-verbindungsname",
+          "id": "project.dnc-profil-als-einziger-verbindungsname-1-52-4",
+          "aliases": [
+            "dnc-profil-als-einziger-verbindungsname-1-52-4"
+          ]
         }
       ]
     },
@@ -548,8 +556,11 @@
           "id": "element.table.design"
         },
         {
-          "source": "struktur-als-baum-1-52-1",
-          "id": "element.structure"
+          "source": "struktur-als-baum",
+          "id": "element.structure",
+          "aliases": [
+            "struktur-als-baum-1-52-1"
+          ]
         },
         {
           "source": "imagelist",
@@ -592,8 +603,11 @@
           "id": "elements.aus-den-elementen-eine-maske-zusammenstellen"
         },
         {
-          "source": "elemente-bequem-platzieren-und-gemeinsam-gestalten-1-52-0",
-          "id": "common.geometry"
+          "source": "elemente-bequem-platzieren-und-gemeinsam-gestalten",
+          "id": "common.geometry",
+          "aliases": [
+            "elemente-bequem-platzieren-und-gemeinsam-gestalten-1-52-0"
+          ]
         },
         {
           "source": "vertiefung-fur-komplexe-elemente",
@@ -612,12 +626,18 @@
           "id": "common.access"
         },
         {
-          "source": "anzeigeverbesserungen-in-1-52-3",
-          "id": "elements.anzeigeverbesserungen-in-1-52-3"
+          "source": "balken-zahlen-und-cfg-werte-anzeigen",
+          "id": "elements.anzeigeverbesserungen-in-1-52-3",
+          "aliases": [
+            "anzeigeverbesserungen-in-1-52-3"
+          ]
         },
         {
-          "source": "radio-led-und-bereiche-1-52-4",
-          "id": "elements.radio-led-und-bereiche-1-52-4"
+          "source": "radio-led-und-bereiche",
+          "id": "elements.radio-led-und-bereiche-1-52-4",
+          "aliases": [
+            "radio-led-und-bereiche-1-52-4"
+          ]
         },
         {
           "source": "gemeinsame-eigenschaften-und-prufungen",
@@ -1107,8 +1127,8 @@
     },
     {
       "id": "access-1500",
-      "title": "1.50.0 · Konsolen & Zugriffsrechte",
-      "group": "Zugriff und Austausch · ab 1.50",
+      "title": "Konsolen & Zugriffsrechte",
+      "group": "Zugriff und Austausch",
       "file": "Zugriff-1500.de.md",
       "sections": [
         {
@@ -1136,7 +1156,7 @@
     {
       "id": "transfer-1500",
       "title": "Vom Editor auf die TNC",
-      "group": "Zugriff und Austausch · ab 1.50",
+      "group": "Zugriff und Austausch",
       "file": "Transfer-1500.de.md",
       "sections": [
         {
@@ -1156,15 +1176,18 @@
           "id": "transfer-1500.kurze-videodemonstration"
         },
         {
-          "source": "automatischer-wiederanlauf-nach-python-abbruch-1-54-0",
-          "id": "transfer.recovery"
+          "source": "automatischer-wiederanlauf-nach-python-abbruch",
+          "id": "transfer.recovery",
+          "aliases": [
+            "automatischer-wiederanlauf-nach-python-abbruch-1-54-0"
+          ]
         }
       ]
     },
     {
       "id": "pool-1500",
       "title": "AppPool · veröffentlichen & importieren",
-      "group": "Zugriff und Austausch · ab 1.50",
+      "group": "Zugriff und Austausch",
       "file": "Bausteinpool-1500.de.md",
       "imageVersion": "1.50.0",
       "imageOrigin": "LOCAL-Editoraufnahme",
@@ -1202,15 +1225,18 @@
           "id": "pool-1500.aus-dem-projekt-oder-aus-der-bibliothek-entfernen"
         },
         {
-          "source": "gemeinsamer-apppool-heutiger-stand-und-nachster-schritt",
-          "id": "pool-1500.gemeinsamer-apppool-heutiger-stand-und-nachster-schritt"
+          "source": "gemeinsamen-apppool-verwenden",
+          "id": "pool-1500.gemeinsamer-apppool-heutiger-stand-und-nachster-schritt",
+          "aliases": [
+            "gemeinsamer-apppool-heutiger-stand-und-nachster-schritt"
+          ]
         }
       ]
     },
     {
       "id": "cfg-1500",
       "title": "CFG · Vollkatalog & Rezepturvorlagen",
-      "group": "Zugriff und Austausch · ab 1.50",
+      "group": "Zugriff und Austausch",
       "file": "CFG-1500.de.md",
       "sections": [
         {
@@ -1234,7 +1260,7 @@
     {
       "id": "trend-1500",
       "title": "Trend-/XY-Diagramm · Aufnahme & Ansicht",
-      "group": "Zugriff und Austausch · ab 1.50",
+      "group": "Zugriff und Austausch",
       "file": "Trend-1500.de.md",
       "imageVersion": "1.50.0",
       "imageOrigin": "Anwenderaufnahme",
@@ -1292,12 +1318,18 @@
           "id": "trend.quality"
         },
         {
-          "source": "lesbare-qml-konfiguration-1-52-0",
-          "id": "trend-1500.lesbare-qml-konfiguration-1-52-0"
+          "source": "lesbare-qml-konfiguration",
+          "id": "trend-1500.lesbare-qml-konfiguration-1-52-0",
+          "aliases": [
+            "lesbare-qml-konfiguration-1-52-0"
+          ]
         },
         {
-          "source": "kurze-sensoraussetzer-bewusst-uberbrucken-1-52-4",
-          "id": "trend.smoothing"
+          "source": "kurze-sensoraussetzer-bewusst-uberbrucken",
+          "id": "trend.smoothing",
+          "aliases": [
+            "kurze-sensoraussetzer-bewusst-uberbrucken-1-52-4"
+          ]
         },
         {
           "source": "glattung-bewusst-prufen",
@@ -1312,8 +1344,11 @@
       "file": "README.de.md",
       "sections": [
         {
-          "source": "erganzungen-1-50-0",
-          "id": "overview.erganzungen-1-50-0"
+          "source": "weitere-werkzeuge-im-kurs",
+          "id": "overview.erganzungen-1-50-0",
+          "aliases": [
+            "erganzungen-1-50-0"
+          ]
         },
         {
           "source": "ablage-und-trennung-von-der-konsole",
@@ -1336,8 +1371,11 @@
           "id": "overview.kurs-vorbereiten"
         },
         {
-          "source": "was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird",
-          "id": "overview.was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird"
+          "source": "grenzen-der-ubungen",
+          "id": "overview.was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird",
+          "aliases": [
+            "was-in-dieser-kursfassung-noch-nicht-als-fertig-gelehrt-wird"
+          ]
         }
       ]
     },
@@ -1375,8 +1413,11 @@
           "id": "manager-installation.programmupdate-auf-diesem-arbeitsplatz"
         },
         {
-          "source": "erster-wechsel-von-einem-alteren-piloten",
-          "id": "manager-installation.erster-wechsel-von-einem-alteren-piloten"
+          "source": "separaten-updatehelfer-verwenden",
+          "id": "manager-installation.erster-wechsel-von-einem-alteren-piloten",
+          "aliases": [
+            "erster-wechsel-von-einem-alteren-piloten"
+          ]
         },
         {
           "source": "wenn-windows-den-updatehelfer-blockiert",

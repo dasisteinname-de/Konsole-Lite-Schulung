@@ -1,8 +1,7 @@
 # Anhang B · Einen Arbeitsplatz aktivieren
 
-**Der Empfänger speichert einen Antrag und importiert die darauf ausgestellte
-Lizenz.** Die Dateien werden bewusst zwischen Empfänger und Herausgeber
-übergeben; der Manager versendet nichts automatisch.
+**Antrag speichern → Lizenz vom Herausgeber erhalten → Lizenz importieren.**
+Der Manager versendet die Dateien nicht automatisch.
 
 [Manager installieren](#/manager-installation) · [Projekt auswählen](#/manager-project)
 
@@ -18,8 +17,7 @@ Im ConsoleLite Manager unten links **Aktivierung …** wählen. Im Fenster
 | **Anforderung speichern …** | Speichert den Antrag für genau diesen Arbeitsplatz als JSON-Datei. |
 | **Lizenz importieren …** | Übernimmt die vom Herausgeber zurückgegebene, signierte JSON-Lizenz. |
 
-Die lange Kennung gehört zum lokalen Arbeitsplatz. Es genügt, den gespeicherten
-Antrag zu übergeben; die Kennung muss nicht von Hand abgeschrieben werden.
+Den gespeicherten Antrag übergeben; die Arbeitsplatzkennung nicht abschreiben.
 
 ## Antrag speichern und übergeben
 
@@ -31,9 +29,8 @@ Antrag zu übergeben; die Kennung muss nicht von Hand abgeschrieben werden.
 4. Die signierte Arbeitsplatzlizenz vom Herausgeber erhalten und auf diesem PC
    speichern. Sie ist ebenfalls eine JSON-Datei.
 
-Der Antrag alleine aktiviert die Werkzeuge noch nicht. Das Ausstellen übernimmt
-der Herausgeber mit seinem eigenen Werkzeug. Der Empfänger benötigt dafür weder
-einen privaten Ausstellerschlüssel noch eine Administratorfreigabe.
+Der Antrag allein aktiviert die Werkzeuge noch nicht. Der Herausgeber stellt
+die Lizenz aus; der Empfänger braucht dafür keinen privaten Ausstellerschlüssel.
 
 ## Die erhaltene Lizenz importieren
 
@@ -62,13 +59,13 @@ Dieser Arbeitsplatz
   → Aktiviert für …
 ```
 
-Eine Kopie des eigenen Antrags, ein Prüfbericht oder eine Administratorfreigabe
-ist keine importierbare Arbeitsplatzlizenz. Die erhaltene JSON-Lizenz nicht
-bearbeiten: Ihre Signatur schützt auch den Lizenznehmer und die Rechnerzuordnung.
+Eine Kopie des Antrags oder ein Prüfbericht ist keine Arbeitsplatzlizenz.
+Die erhaltene JSON-Lizenz nicht bearbeiten; ihre Signatur schützt Lizenznehmer
+und Rechnerzuordnung.
 
 ## Wenn die Werkzeuge gesperrt bleiben
 
-- **Noch nicht aktiviert:** prüfen, ob nach dem Ausstellen auch der Import im
+- **Werkzeuge gesperrt:** prüfen, ob nach dem Ausstellen auch der Import im
   normalen Manager durchgeführt wurde.
 - **Falscher Computer:** die Lizenz gehört zum PC oder zur VM, von dem der Antrag
   stammt. Für einen anderen Arbeitsplatz einen neuen Antrag speichern.

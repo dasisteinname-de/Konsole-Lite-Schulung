@@ -1,8 +1,7 @@
 # 3 · Zwei CALL SK mit AUTO und HAND
 
-Lernziel: Zwei Geräte über vorbereitete Aktionen anfordern, ihre Bestätigungen
-getrennt beobachten und beide Betriebsarten lokal prüfen. Verwende deine
-gespeicherte UnitActions-Kopie; die Bilder zeigen Ax52 zuerst, danach Ax51.
+Lernziel: Zwei Unit-Aktionen mit AUTO und HAND lokal prüfen. Verwende deine
+UnitActions-Kopie; die Bilder zeigen Ax52 zuerst, danach Ax51.
 
 ## Unit, Aktion und Überwachung wählen
 

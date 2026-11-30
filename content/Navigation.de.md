@@ -6,13 +6,12 @@ Ansicht und unterscheidest Meldungen, Dokumente und seitenabhängige Funktionsta
 In diesem Kapitel wird nichts programmiert und keine Maschinenaktion gestartet.
 
 Beginne mit dem [klickbaren Navigationsmodell](#/navigation-lab). Die folgenden
-Bilder zeigen die echte QML-Konsolenoberfläche in einer isolierten Qt-Ansicht
-ohne Maschinenmodell und ohne PLC. Nicht geladene Versions- oder Dokumentwerte
-sind deshalb leer. Diese Lernaufnahmen sind keine Prüfung auf der Maschine.
+Bilder zeigen die Konsolenbedienung ohne Maschinenverbindung. Ohne
+angeschlossenes Modell können einzelne Anzeigen leer bleiben.
 
 ## 1 Die feste Bedienleiste erkennen
 
-![Echte Konsole mit MAIN, Modulwahl, Meldungsbereich, Zoom und Seitenwahl in der oberen Leiste](images/navigation-01-main.png)
+![Konsole mit MAIN, Modulwahl, Meldungsbereich, Zoom und Seitenwahl](images/navigation-01-main.png)
 
 Lies die obere Leiste von links nach rechts:
 
@@ -40,7 +39,7 @@ Seiten zusammen, zum Beispiel die Übersichts- und Diagnoseseiten eines Magazins
 3. Oben den Modulnamen kontrollieren. Er benennt den gewählten Bereich.
 4. Wieder **MAIN** drücken. Du bist auf der Übersicht, nicht in einem neuen Modul.
 
-![Geöffnete Modulliste unter dem Modulnamen in der echten Konsole](images/navigation-02-module.png)
+![Geöffnete Modulliste unter dem Modulnamen](images/navigation-02-module.png)
 
 Alternativ direkt auf den **Modulnamen** klicken. Die Liste klappt auf; einen
 Eintrag wählen. Die Modulpfeile blättern durch verfügbare Module, ohne die Liste
@@ -70,7 +69,7 @@ dem Seitenpfeil eine Seite weiterblättern. Erkläre, warum INFO dabei aktiv ble
 
 ## 4 Die Arbeitsfläche vergrößern
 
-![Zoomauswahl der echten Konsole mit 100, 150 und 200 Prozent](images/navigation-03-zoom.png)
+![Zoomauswahl mit 100, 150 und 200 Prozent](images/navigation-03-zoom.png)
 
 1. Auf die **Lupe mit Prozentzahl** klicken.
 2. **150 %** wählen und die größere Darstellung betrachten.
@@ -86,7 +85,7 @@ welcher Teil der Ansicht größer wird und welche Navigation erreichbar bleibt.
 
 ## 5 Meldungen lesen und schließen
 
-![Meldungsfenster der echten Konsole mit einer ausdrücklich erzeugten Lerninformation und Schließen-Taste](images/navigation-04-meldungen.png)
+![Meldungsfenster mit Lerninformation und Schließen-Taste](images/navigation-04-meldungen.png)
 
 Der obere Meldungsbereich zeigt die letzten Hinweise. Ein Klick darauf öffnet
 die ausführlichere Liste. Dort lassen sich Meldungstext und Meldungsklasse lesen.
@@ -101,7 +100,7 @@ ausdrücklich Beispiele; sie haben keinen Bezug zum Zustand einer Anlage.
 
 ## 6 Informationen und Dokumente finden
 
-![INFO-Dokumentseite der echten Konsole ohne angeschlossenen Dokumentcontroller, mit festen F1-bis-F8-Plätzen rechts](images/navigation-05-info.png)
+![INFO-Dokumentseite mit festen F1-bis-F8-Plätzen rechts](images/navigation-05-info.png)
 
 Das Modul **INFO** ist nicht dieselbe Ansicht wie die Meldungsliste. Es bündelt
 Dokumente, Protokolle, Log-Dateien und Tabellen. Welche Dateien und Funktionen

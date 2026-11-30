@@ -38,7 +38,7 @@ const elements = [
   ['shape3d', '3D Szene', 'source rotation'],
   ['list', 'Index Liste', 'entries selectionMode indexBase searchEnabled showIndex'],
   ['table', 'Tabelle', 'model columns modelBinding tableFile explorerEnabled historyEnabled favoritesEnabled sortEnabled multiSort filterEnabled columnResize columnReorder columnHide freezeColumns maxVisibleRows inlineEdit showHeader showFooter horizontalScroll verticalScroll firstColumnWeight headerHeight rowHeight'],
-  ['structure', 'Struktur als Baum (1.52.1)', 'model modelBinding tableFile structureIndent structureInitialDepth structureLines fontSize fontFamily'],
+  ['structure', 'Struktur als Baum', 'model modelBinding tableFile structureIndent structureInitialDepth structureLines fontSize fontFamily'],
   ['imagelist', 'ImageList', 'entries borderColor radius'],
   ['textlist', 'TextList', 'entries borderColor fontColor fontSize radius textHorizontal textVertical'],
   ['recipe', 'Rezeptur Ansicht', 'recipeDefinition recipeOptions'],

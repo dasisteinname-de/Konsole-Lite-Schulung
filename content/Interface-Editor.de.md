@@ -1,27 +1,15 @@
 # Interface Editor · Schritt für Schritt
 
-**Erster Start:** Im ConsoleLite Manager den Projektordner wählen oder beim
-ersten Werkzeugstart zuordnen. Ein bereits eingetragener gültiger Projektpfad
-wird übernommen. Die Anleitung für vorhandene und neue Projekte steht in
-[Anhang C · Projekt wählen und beginnen](#/manager-project).
+Im Manager das [Kursprojekt wählen](#/manager-project) und **Interface Editor**
+öffnen. Hier legst du Variablen an, die du später im QML Editor mit Texten,
+LEDs, Eingabefeldern oder Slidern verbindest.
 
-**Variablen vorbereiten, ihre Herkunft verstehen und mit der Maske verbinden.**
-Der Interface Editor ist der Ort für die Daten einer Bedienseite. Er ordnet
-Variablen einem Modul und einer Interface-Gruppe zu. Im QML Editor verwendest
-du anschließend diese Variablen für Texte, LEDs, Eingabefelder oder Slider.
-
-Die Aufnahmen zeigen den echten **Interface Editor 1.52.4** in einer getrennten
-LOCAL-Kurskopie mit erfundenen Signalen. Es besteht keine PLC-Verbindung.
-Die folgenden Projektpfade gelten für **1.54.0**: Die Projektwurzel enthält
-`Base/CONFIG` und `Module`; Interface-Dateien liegen im Modul unter
-`INTERFACES`. Die kleingeschriebenen Ordnernamen in den älteren Bildern gehören
-zum damaligen Stand.
-Das geplante zusätzliche PLC-Mapping erklären wir danach in
-[PLC–Python-Schnittstelle](#/plc-interface).
+Für die erste Übung genügt eine LOCAL-Variable. Öffne im Modulbaum den Ordner
+`INTERFACES` und wähle die gewünschte Gruppe.
 
 ## Das Fenster lesen
 
-![Aktueller Interface Editor mit Modulbaum, Variablentabelle, Formular und sichtbarer Python-Quelle](images/interface-editor-1524-local.png)
+![Interface Editor mit Modulbaum, Variablentabelle, Formular und Python-Quelle](images/interface-editor-1524-local.png)
 
 - **Links: Physische Projektstruktur.** Modul, Ordner `INTERFACES` und Datei
   auswählen. Eine Gruppe gehört zu einem bestimmten Modul.

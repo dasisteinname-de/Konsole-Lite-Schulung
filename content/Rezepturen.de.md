@@ -1,8 +1,7 @@
 # Rezepturen Schritt für Schritt
 
 **Eine Definition beschreibt die Felder. Ein Datensatz enthält ihre Werte.**
-Eine Arbeitskopie ist der gerade bearbeitete Stand. Diese drei Begriffe zuerst
-trennen; dann werden die Bedienelemente der Rezepturansicht verständlich.
+Die Arbeitskopie ist der gerade bearbeitete, noch nicht gespeicherte Stand.
 
 | Ebene | Beispiel | Aufgabe |
 | --- | --- | --- |
@@ -86,9 +85,8 @@ Definitionsrevision wird als veraltet erkannt und muss neu geladen werden.
 5. **Speichern unter …** erstellt bei Bedarf einen eigenen zweiten Datensatz.
 6. Zwischen den beiden Sätzen wechseln und die Werte vergleichen.
 
-**Speichern ist keine Maschinenübernahme.** Das ist eine der wichtigsten
-Unterscheidungen dieses Elements. Die Auswahl in der Liste und eine noch
-ungespeicherte Arbeitskopie sind ebenfalls getrennte Zustände.
+**Speichern ist keine Maschinenübernahme.** Listenauswahl und ungespeicherte
+Arbeitskopie sind ebenfalls getrennte Zustände.
 
 ## 4. Was die Schaltflächen bedeuten
 
@@ -111,8 +109,8 @@ Wenn ein Wechsel ungespeicherte Arbeit verlieren würde, erscheint eine
 Bestätigung. Beim ersten Lernen reichen Anlegen, Bearbeiten, Speichern,
 Speichern unter und erneutes Laden vollständig aus.
 
-**Vor `+ Neu` vorhandene Änderungen ausdrücklich speichern.** Im aktuellen
-Datensatzformular ruft diese Taste die neue Arbeitssitzung unmittelbar auf;
+**Vor `+ Neu` vorhandene Änderungen ausdrücklich speichern.** Diese Taste
+öffnet die neue Arbeitssitzung unmittelbar;
 die sonst vorhandene Verwerfen-Bestätigung ist dort nicht durchgängig
 vorgeschaltet. Bei Definitions-/Datensatzwechsel, Neu laden, Aus Maschine
 und Historiewahl schützt der entsprechende Wechselweg die schmutzige Kopie.
@@ -207,10 +205,9 @@ Funktionen begrenzt werden. Beispiel für eine lesende Ansicht:
 {"delete": false, "readOnly": true}
 ```
 
-Diese Optionen beschreiben die Bedienoberfläche. Die tatsächlichen Rechte
-und die Zielprüfung bleiben zusätzlich wirksam. Die frühere feste
-Clamping-Spannstellenmaske und die allgemeine Komponentenrezeptur sind
-unterschiedliche Ansichten; eine neue Rezeptur-ID ist kein neuer Clamping-Typ.
+Rechte und Zielprüfung gelten zusätzlich zu den Ansichtsoptionen.
+Clamping-Spannstellenmaske und Komponentenrezeptur sind getrennte Ansichten;
+eine Rezeptur-ID erzeugt keinen Clamping-Typ.
 
 ### Alle verfügbaren Ansichtsoptionen
 
@@ -248,8 +245,8 @@ Rezeptursatz nachvollziehbar.
 Ein **Button mit Aktionsart recipe** und ein **Rezeptur-Ansichtselement** sind
 verschiedene Dinge. `recipeDefinition` wählt die Definition einer Ansicht.
 Eine freie Taste erhält ihre eindeutige Auswahl hier im **Aktionswert** und
-ruft eine vorhandene **Python-Funktion** auf. Der aktuelle Vertrag hat keine
-automatische Funktion „Rezept laden“ nur aufgrund des Aktionsnamens.
+ruft eine vorhandene **Python-Funktion** auf. Der Aktionsname allein lädt
+keinen Datensatz.
 
 ### Eine gespeicherte Kursrezeptur kopieren
 
@@ -375,7 +372,4 @@ Stationsprojektierung und wird nicht durch einen sichtbaren Button ersetzt.
     Datensätze erscheinen im Katalog. Fehlender Dienst und Namenskollision
     liefern sichtbare Fehler. Löschen und Verwerfen abbrechen erhält die Daten.
 
-Quellvertrag: Rezepturbaustein `backend/controller.py`, `component_session.py`,
-`components.py`, `model.py` und `QML/ComponentRecipeView.qml`;
-Ansichtsoptionen zusätzlich `System/EDITOR/editor_extensions.py`.
 Speicher-, Bedien- und Transportprüfung sind unterschiedliche Abnahmen.

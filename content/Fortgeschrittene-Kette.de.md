@@ -1,8 +1,7 @@
 # 2 · Eine Schrittkette verständlich aufbauen
 
-Lernziel: Du unterscheidest einen Schritt von seiner Übergangsbedingung und
-baust zuerst einen einfachen, prüfbaren Ablauf. Die Geräteaufträge folgen in
-der nächsten Lektion.
+Lernziel: Schritte und Übergangsbedingungen unterscheiden und einen einfachen
+Ablauf aufbauen. Geräteaufträge folgen in der nächsten Lektion.
 
 ## Das Zielbild lesen
 

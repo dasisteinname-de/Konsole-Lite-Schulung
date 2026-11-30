@@ -1,14 +1,12 @@
-# 1.50.0: Konsolen und Zugriffsrechte projektieren
+# Konsolen und Zugriffsrechte projektieren
 
-Diese Ergänzung beschreibt den Bedienweg von 1.50.0. Die älteren bebilderten
-Grundübungen bleiben als Übungskopie erkennbar; ihre Aufnahmen sind kein
-Nachweis einer getesteten Kundenmaschine.
+**Laden, Anzeigen, Bedienen und Schreiben getrennt festlegen.** Zuerst das
+richtige Projekt wählen, dann Module, Seiten und Rechte im Konfigurator prüfen.
 
 ![ConsoleConfigurator mit Laden, Anzeigenamen, TextDB, Sichtbarkeit, Bedienbarkeit, BOOL-Bedingung und Arbeitsbereichen](images/overview/config-anwender-1510.png)
 
-Die aktuelle Aufnahme zeigt den vereinten Konfigurator von 1.51.0. Namen,
-TextDB-Schlüssel, Sichtbarkeit und Bedienbarkeit werden direkt in der Tabelle
-verwaltet; **Laden** bleibt von **Anzeigen im Arbeitsbereich** getrennt.
+Namen, TextDB-Schlüssel, Sichtbarkeit und Bedienbarkeit stehen in der Tabelle.
+**Laden** bleibt von **Anzeigen im Arbeitsbereich** getrennt.
 
 ## Drei Konsolen, eine Quelle
 
@@ -31,12 +29,12 @@ schaltet keine PLC-Betriebsart und erteilt keine Maschinenfreigabe.
 
 ## Hidden und Enabled je Modul oder Seite
 
-Die ausgewählte Zeile besitzt **BOOL Hidden** in Spalte **6** und
-**BOOL Enabled** in Spalte **9**, jeweils mit **…** zur Auswahl eines vorhandenen
+Die ausgewählte Zeile besitzt **BOOL Hidden** und **BOOL Enabled**, jeweils
+mit **…** zur Auswahl eines vorhandenen
 BOOL-Eingangs. Leere Bindungen schränken nicht ein. Hidden=true verbirgt den
 Bereich; Enabled=false zeigt ihn gesperrt. Unbekannte gebundene Eingänge
 verbergen beziehungsweise sperren. Modul, Seite und Zugriffsrechte gelten
-zusammen. Alte positive Sichtbarkeitsbindungen werden unverändert übernommen.
+zusammen.
 
 ## Benannte Stufen von 0 bis 5
 
@@ -63,26 +61,17 @@ Eingang bleibt unbekannt, auch unter NICHT. Unbekannt erteilt keine Rechte.
 Die Beispielkontakte sind anfangs `false`; der Ingenieur verbindet sie mit
 den tatsächlichen Signalen seiner Anlage. Die HMI erzeugt keine PLC-Freigabe.
 
-Die untere Tabelle **Verwendete Interface-Eingänge** ist eine Liste von
-Verweisen, kein zweiter Satz PLC-Variablen. Sie füllt sich beim Bestätigen des
-KOP automatisch. **+ Variable aus Interface** kann einen Eingang vorab
-auswählen; derselbe Pfad wird wiederverwendet. Eigene Aliasnamen wie Expert
-oder Service stehen danach in Kontaktbaum, Auswahl und Vorschau.
-Technische Signal-IDs sind standardmäßig verborgen. Vorhandene IDs behalten
-ihre Bedeutung. Abbrechen verwirft auch neue Eingangsverweise im KOP-Dialog.
-Auf der Station muss das gewählte Interface tatsächlich registriert und nach
-dem erforderlichen Modellneustart angeschlossen sein; die Auswahl allein
-bestätigt keine aktuelle PLC-Verbindung.
+Die Tabelle **Verwendete Interface-Eingänge** zeigt Verweise auf vorhandene
+Variablen. Sie füllt sich beim Bestätigen des KOP; **+ Variable aus Interface**
+wählt einen Eingang vorab. Abbrechen verwirft neue Eingangsverweise.
+Auf der Station muss das Interface registriert und nach dem nötigen
+Modellneustart angeschlossen sein. Die Auswahl allein bestätigt keine Verbindung.
 
-Bei `KeyError: 'vakuum'` kann eine andere Zusatzgruppe den Start blockieren:
-Ein überholter Registerhash nach dem Wechsel einer leeren/LOCAL-Gruppe zu
-PLC-Code wird vor dem Import abgewiesen. Build 5 zeigt die ursprüngliche
-Startursache im Journal und in `interfaces.json` des Transferdiagnose-ZIP.
-Beim bestätigten Speichern bleibt eine solche PLC-Quelle Integrationsentwurf;
-ihr überholter Startverweis wird zurückgenommen, andere Gruppen bleiben
-erhalten. Quelle und Register zusammen übernehmen und das Modell neu starten.
-Die PLC-Integration bleibt ein eigener Prüfschritt; unbekannte Eingänge
-erteilen keine Zugriffsrechte.
+Wird eine Interface-Quelle beim Start abgewiesen, die Ursache im Journal oder
+in `interfaces.json` des Transferdiagnose-ZIP lesen. Quelle und Register gemeinsam
+prüfen und übernehmen, dann das Modell neu starten. Eine PLC-Quelle ohne
+bestätigte Anbindung bleibt Integrationsentwurf; unbekannte Eingänge erteilen
+keine Rechte.
 
 Eine fehlende zugewiesene Profil-ID sperrt den Zugriff. Sie wird nicht als
 öffentlich interpretiert. Vor dem Löschen verwendete Profile neu zuordnen;
@@ -115,8 +104,8 @@ umgehen sie nicht. Der öffentliche Einstieg **Dateien** bleibt verfügbar.
 
 CFG-Viewer, CFG-Lesen/Leseprobe und Parameterlisten haben getrennte Rechte.
 Listen anzeigen, bearbeiten und als Rezepturvorlage übernehmen sind eigene
-Ressourcen. Das frühere INFO-Passwort `expert` erteilt keine Rechte mehr.
-CFG bleibt lesend. Dateiformat-, Betriebssystem-, PLC- und Safety-Prüfungen
+Ressourcen. Maßgeblich sind die projektierten Zugriffsprofile; CFG bleibt lesend.
+Dateiformat-, Betriebssystem-, PLC- und Safety-Prüfungen
 bleiben zusätzlich wirksam; Projektcode ist keine Betriebssystem-Sandbox.
 
 **Prüffrage:** Warum darf eine im PC sichtbare Expertenmaske keine tatsächliche

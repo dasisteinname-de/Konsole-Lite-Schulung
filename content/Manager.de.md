@@ -4,10 +4,6 @@
 Editor die Daten vorbereiten und im QML Editor die Maske gestalten.** Der
 Manager ist der gemeinsame Einstieg; die Werkzeuge öffnen eigene Fenster.
 
-Der Bedienweg gilt für **1.54.0 RC**. Die erste Aufnahme zeigt den Manager
-aus Quellenstand **1.54.0** vor der Aktivierung. Das Bild des Aktivierungsdialogs
-stammt aus **1.52.6**.
-
 ![ConsoleLite Manager vor der Aktivierung mit gemeinsamer Projektwahl und Werkzeuggruppen](images/manager/manager-overview-local-1540.png)
 
 ## Den Manager starten
@@ -21,7 +17,7 @@ stammt aus **1.52.6**.
 
 Der gesonderte License Manager ist das Werkzeug des Herausgebers. Zum Arbeiten
 mit den Editoren genügt der normale ConsoleLite Manager. Den vollständigen
-Installations- und Updateweg steht unter [Installation & Start](#/manager-installation).
+Installations- und Updateweg findest du unter [Installation & Start](#/manager-installation).
 
 ## Den Arbeitsplatz aktivieren
 
@@ -31,7 +27,7 @@ Installations- und Updateweg steht unter [Installation & Start](#/manager-instal
 3. Im Manager **Aktivierung … → Lizenz importieren …** öffnen und diese
    Lizenzdatei wählen. Danach muss **Aktiviert für …** erscheinen.
 
-![Offline-Aktivierung im Manager 1.52.6 mit Antrag speichern und Lizenz importieren](images/manager/manager-activation-1526.png)
+![Aktivierung mit Antrag speichern und Lizenz importieren](images/manager/manager-activation-1526.png)
 
 **Antrag und Lizenz sind verschiedene Dateien.** Der eigene Antrag aktiviert
 die Werkzeuge noch nicht. Bleiben sie gesperrt, zuerst den Import und die
@@ -40,7 +36,7 @@ Der bebilderte Ablauf steht unter [Lizenz aktivieren](#/manager-activation).
 
 ## Das richtige Projekt wählen
 
-Im Manager **Projektordner wählen …** öffnen. In 1.54.0 den äußeren Ordner
+Im Manager **Projektordner wählen …** öffnen. Den äußeren Ordner
 wählen, der **Base/CONFIG** und **Module** enthält:
 
 ```text

@@ -10,11 +10,6 @@ kontrollieren. Dieses Kapitel erklärt die **17 Grundelemente**. Zusammen mit
 sind damit alle **20 Typen der Elementbibliothek** beschrieben. Eine Unit-Taste
 ist ein konfigurierter Button; die festen F1–F8 sind eigene Host-Positionen.
 
-**Arbeitsstand der Texte: 1.54.0.** Die Bildunterschriften behalten den tatsächlich
-aufgenommenen älteren Softwarestand. Ein Bild belegt die damalige Ansicht;
-die Schritte und Grenzen unten beschreiben den aktuellen Quellvertrag. Eine
-bestandene praktische Übung wird erst im gesonderten Prüfprotokoll bestätigt.
-
 **Gemeinsamer Bedienweg:** Element links doppelklicken, auf der Fläche
 positionieren, am Griff vergrößern und rechts seine Eigenschaften einstellen.
 Zusätzliche Eigenschaftengruppen bei Bedarf aufklappen. Eine vorhandene Variable
@@ -51,7 +46,7 @@ Die jeweilige Typbeschreibung ergänzt sämtliche dort nicht behandelten Fachfel
 
 ### Live Ansicht
 
-![Text und Wert in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-text.png)
+![Text und Wert · Live-Ansicht](images/live-element-text.png)
 
 ### Entwurfsansicht
 
@@ -100,7 +95,7 @@ LOCAL-Geber erneut auslösen.
 
 ### Live Ansicht
 
-![Bild in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-image.png)
+![Bild · Live-Ansicht](images/live-element-image.png)
 
 ### Entwurfsansicht
 
@@ -136,7 +131,7 @@ Ein Wechsel von Bildern nach einem Index gehört zu **ImageList**.
 **Fehler und Grenze:** Bei leerer Fläche Pfad, Dateiexistenz und Groß-/Kleinschreibung
 prüfen. PNG/JPG/SVG unter Base, Module oder System verwenden; ein nur auf dem
 Desktop vorhandenes Bild fehlt auf einem anderen Arbeitsplatz. Das HGM-Bild
-aus älteren Aufnahmen muss aus der jeweiligen Projektlieferung gewählt werden,
+muss aus der jeweiligen Projektlieferung gewählt werden,
 nicht über einen geratenen alten Installationspfad. Ein Bild ist keine Liveposition.
 
 **Speichern und Wiederöffnen:** `source`, Geometrie, Ebene und Sichtfreigabe
@@ -146,7 +141,7 @@ vergleichen. Die [BMK-Bildfolge](#/bmk) ergänzt anschließend Sensorpunkte.
 
 ### Live Ansicht
 
-![BMK LED in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-bmkled.png)
+![BMK LED · Live-Ansicht](images/live-element-bmkled.png)
 
 ### Entwurfsansicht
 
@@ -204,7 +199,7 @@ diesen Bedienweg mit Einzelaufnahmen vor.
 
 ### Live Ansicht
 
-![Button in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-button.png)
+![Button · Live-Ansicht](images/live-element-button.png)
 
 ### Entwurfsansicht
 
@@ -263,7 +258,7 @@ Operation, Wert und Zeiten kontrollieren und Navigation sowie Set wiederholen.
 
 ### Live Ansicht
 
-![Edit Feld in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-edit.png)
+![Edit Feld · Live-Ansicht](images/live-element-edit.png)
 
 ### Entwurfsansicht
 
@@ -335,7 +330,7 @@ sind keine zugesagte Datensatzablage über einen Anwendungsneustart.
 
 ### Live Ansicht
 
-![Progress Bar in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-progress.png)
+![Progress Bar · Live-Ansicht](images/live-element-progress.png)
 
 ### Entwurfsansicht
 
@@ -384,7 +379,7 @@ Die fertige LOCAL-Lehrseite ist **Schulungszentrum / Page8 ProgressBar**.
 
 ### Live Ansicht
 
-![Slider in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-slider.png)
+![Slider · Live-Ansicht](images/live-element-slider.png)
 
 ### Entwurfsansicht
 
@@ -444,7 +439,7 @@ Integer-/REAL-Beispiele mit unabhängigen Gebern.
 
 ### Live Ansicht
 
-![Checkbox in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-checkbox.png)
+![Checkbox · Live-Ansicht](images/live-element-checkbox.png)
 
 ### Entwurfsansicht
 
@@ -495,7 +490,7 @@ Nur-Anwahl-Fall wiederholen. **Page6 Checkbox** enthält diese drei Varianten.
 
 ### Live Ansicht
 
-![RadioButton in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-radiobutton.png)
+![RadioButton · Live-Ansicht](images/live-element-radiobutton.png)
 
 ### Entwurfsansicht
 
@@ -556,7 +551,7 @@ enthält eine schaltbare LOCAL-Bereichsübung.
 
 ### Live Ansicht
 
-![2D Fläche in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-shape2d.png)
+![2D Fläche · Live-Ansicht](images/live-element-shape2d.png)
 
 ### Entwurfsansicht
 
@@ -597,7 +592,7 @@ Schaltlisten vergleichen; die benachbarte Taste nochmals bedienen.
 
 ### Live Ansicht
 
-![3D Szene in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-shape3d.png)
+![3D Szene · Live-Ansicht](images/live-element-shape3d.png)
 
 ### Entwurfsansicht
 
@@ -646,7 +641,7 @@ vorgesehenen Zielgerät durchführen. LOCAL beweist keine gemessene Maschinenlag
 
 ### Live Ansicht
 
-![Index Liste in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-list.png)
+![Index Liste · Live-Ansicht](images/live-element-list.png)
 
 ### Entwurfsansicht
 
@@ -713,7 +708,7 @@ Die im Live-Viewer angeklickte Auswahl ist kein gespeicherter Rezepturdatensatz.
 
 ### Live Ansicht
 
-![Tabelle in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-table.png)
+![Tabelle · Live-Ansicht](images/live-element-table.png)
 
 ### Entwurfsansicht
 
@@ -835,14 +830,14 @@ und sämtliche projektierten Ansichtsoptionen prüfen. Die drei Zeilen sowie
 Sortieren/Filtern wieder testen. Temporäre Sortierung, Filter und per Maus
 veränderte Breiten sind kein Ersatz für ausdrücklich gespeicherte Eigenschaften.
 
-## Struktur als Baum (1.52.1)
+## Struktur als Baum
 
 ![Lehrseite Strukturbaum mit Hauptknoten, Ebenen und Listen](images/structure-tree-1523.png)
 
 **Voraussetzung:** Eine eigene Kursseite und das unten angegebene JSON-Objekt. Ein gebundener Objektpfad ist nur dann sinnvoll, wenn dieses Objekt tatsächlich im Controller existiert.
 
 **Zweck und Datenrichtung:** Struktur zeigt ein vollständiges Objekt mit Eltern und Kindern,
-Verbindungslinien und Einzügen. Listen erhalten Indexknoten, rechts steht der Wert. Containerzähler sind entfallen. **Name: Wert** schaltet zwischen kompakter Schlüssel/Wert-Schreibweise und Spalten um. Zweige lassen sich durch Klick
+Verbindungslinien und Einzügen. Listen erhalten Indexknoten, rechts steht der Wert. **Name: Wert** schaltet zwischen kompakter Schlüssel/Wert-Schreibweise und Spalten um. Zweige lassen sich durch Klick
 auf die Zeile oder **+ / −** öffnen und schließen. Tiefe Bäume können auch
 horizontal verschoben werden. Die Ansicht liest; sie schreibt nichts zurück.
 
@@ -914,7 +909,7 @@ Einrückung, Anfangstiefe und Linien vergleichen. Danach dieselben Eltern-/Kindp
 
 ### Live Ansicht
 
-![ImageList in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-imagelist.png)
+![ImageList · Live-Ansicht](images/live-element-imagelist.png)
 
 ### Entwurfsansicht
 
@@ -962,7 +957,7 @@ auch aus der gespeicherten Projektkopie öffnen. Es wird kein Index zurückgesch
 
 ### Live Ansicht
 
-![TextList in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-textlist.png)
+![TextList · Live-Ansicht](images/live-element-textlist.png)
 
 ### Entwurfsansicht
 
@@ -1013,7 +1008,7 @@ Indexquelle und Darstellung vergleichen; 0/1/2/73 nochmals testen.
 
 ### Live Ansicht
 
-![Rezeptur Ansicht in der echten lokalen Live-Ansicht mit Konsolennavigation und F1 bis F8](images/live-element-recipe.png)
+![Rezeptur Ansicht · Live-Ansicht](images/live-element-recipe.png)
 
 ### Entwurfsansicht
 
@@ -1089,7 +1084,7 @@ bleiben ausdrücklich nicht angebunden; kein PLC-Test wird vorgetäuscht.
 Zurück zur [Basic-Unterlage](#/basic).
 
 
-## Elemente bequem platzieren und gemeinsam gestalten (1.52.0)
+## Elemente bequem platzieren und gemeinsam gestalten
 
 Ein Element aus der Bibliothek auf die Layoutfläche ziehen. Unter der Maus
 erscheint seine Vorschau; die linke obere Ecke folgt dem Zeiger. Loslassen
@@ -1132,12 +1127,12 @@ Aktionswert und endet beim Loslassen.
 
 ## Neue Lehrseiten direkt in der Console
 
-Unter **05 Schulungszentrum** bleiben die drei bisherigen Sandkastenseiten
-erhalten. **Page4 Buttons**, **Page5 RadioButton**, **Page6 Checkbox**,
+Unter **05 Schulungszentrum** stehen die drei Sandkastenseiten zur Verfügung.
+**Page4 Buttons**, **Page5 RadioButton**, **Page6 Checkbox**,
 **Page7 Slider** und **Page8 ProgressBar** ergänzen bedienbare LOCAL-Beispiele.
 **Page9 Struktur: Baumansicht** ergänzt ein verschachteltes LOCAL-Objekt.
-Ab 1.52.1 verwendet auch die echte Console-Navigation diesen vollständigen
-Lehrkatalog. Die eigene Modulbezeichnung und Start-/Manual-/Run-Einstellungen
+Die Lehrseiten stehen im Navigationskatalog zur Auswahl. Die eigene
+Modulbezeichnung und Start-/Manual-/Run-Einstellungen
 bleiben erhalten; erneutes Aktivieren bereits aktiver Seiten ist nicht nötig.
 Neben jedem Element steht die erwartete Reaktion. Im QML Editor zeigt derselbe
 Baustein seine Eigenschaften; die QML-Quelle enthält unmittelbar am Element
@@ -1171,7 +1166,7 @@ und **Bedienbar ab** (bedienen, schreiben, ausführen). Es gibt keine eigenen
 zusätzlichen Lesbar-/Schreibbar-Felder. Die Modul-/Seitenrechte gelten zusätzlich.
 
 
-## Anzeigeverbesserungen in 1.52.3
+## Balken, Zahlen und CFG-Werte anzeigen
 
 **ProgressBar:** Die konfigurierte Elementhöhe ist auf PC und Maschine dieselbe
 Balkenhöhe. Unter **Balken und Hintergrund** lassen sich Balkenfarbe, Hintergrund,
@@ -1191,7 +1186,7 @@ kann eingegeben werden. Der bestehende ParameterBrowser prüft die Leserechte.
 Öffnen, Aufklappen und Umschalten führen keinen Get aus. Offline meldet die
 Ansicht fehlende native CFG-Livewerte. **LOCAL-Beispiel** führt zum RAM-Objekt zurück.
 
-## Radio-LED und Bereiche · 1.52.4
+## Radio-LED und Bereiche
 
 Auf **Schulungszentrum / Page5** bleiben 100, 200 und 300 als einmalige Set-Werte
 erhalten. **Bereiche aktivieren** schaltet von exaktem Vergleich auf die drei

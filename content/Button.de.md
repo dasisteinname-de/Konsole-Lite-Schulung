@@ -1,11 +1,9 @@
 # Button Schritt für Schritt
 
 **Zuerst festlegen, was die Taste tut. Danach festlegen, wann sie es tut.**
-Diese zwei Entscheidungen erklären die meisten Eigenschaften einer Taste.
-Die Beispiele stehen fertig auf **Schulungszentrum / Page4** und verwenden
-LOCAL-Werte im RAM.
+Die Beispiele auf **Schulungszentrum / Page4** verwenden LOCAL-Werte im RAM.
 
-![Die aktuelle Button-Lehrseite mit einmaligem Set, Rechnen und verschiedenen Tastenverhalten](images/buttons-lesson-1524.png)
+![Button-Lehrseite mit einmaligem Set, Rechnen und verschiedenen Tastenverhalten](images/buttons-lesson-1524.png)
 
 ## 1. Zwei Fragen statt einer langen Eigenschaftsliste
 
@@ -34,16 +32,14 @@ und **Aktionswert = 5** stellen diese Wirkung ein.
 | `acknowledge` | Benannte Seitenfunktion für genau eine Quittierung aufrufen | `acknowledgeLocal` unten; keine allgemeine Maschinenquittierung |
 | `reset` | Benannte Seitenfunktion für einen benannten Reset aufrufen | `resetLocal` unten; kein pauschaler Maschinenreset |
 
-Die Auswahl eines Namens richtet noch keinen fehlenden Controller ein.
-Für die ersten Übungen genügen **variable**, **navigate** und **python**.
-Die anderen Aktionsarten gehören zu einem bereits vorbereiteten Projektablauf.
-Der Editor zeigt die zur gewählten Aufgabe passenden Felder.
+Mit **variable**, **navigate** und **python** beginnen. Der Editor zeigt die
+passenden Felder. Für weitere Aktionen den benötigten Projektablauf vorbereiten.
 
 Für `recipe`, `dialog`, `message`, `acknowledge`, `sequence` und `reset` gibt
-es derzeit keinen zusätzlichen eingebauten Dispatcher: Sie benutzen den
-Seitenfunktionsweg. Die [Funktionsbeispiele](#/button/button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele)
-zeigen die konkreten Aufrufe. Die Aufnahme
-oben stammt aus 1.52.4; die Verträge hier sind am Quellstand für 1.54 geprüft.
+es keine automatische Aktion allein durch die Auswahl des Namens. Eine
+vorhandene Seitenfunktion eintragen; die
+[Funktionsbeispiele](#/button/button.10-aufrufvertrag-und-vollstandige-funktionsbeispiele)
+zeigen die Aufrufe.
 
 ## 3. Eine Zahl einmal setzen
 
@@ -59,8 +55,7 @@ oben stammt aus 1.52.4; die Verträge hier sind am Quellstand für 1.54 geprüft
 7. Speichern, Live öffnen und einmal drücken. `iTaste` zeigt 100.
 8. Loslassen. Der Wert bleibt 100; es gibt keinen automatischen Rücksetzschritt.
 
-**Die fertige Page4 macht genau diesen Ablauf sichtbar.** Sie enthält außerdem
-eine Wertanzeige, sodass die Aktion nicht nur am Tastentext beurteilt wird.
+Auf Page4 das Ergebnis an der Wertanzeige prüfen, nicht nur am Tastentext.
 
 ## 4. set, add und subtract unterscheiden
 
@@ -244,7 +239,7 @@ booleschen Erfolgswert. Ein echter Kettenstart braucht seinen ausdrücklich
 projektierten Ausführungsowner und Startvertrag; der Aktionsname `sequence`
 oder ein Dateiname als Aktionswert richtet ihn nicht ein.
 
-**PC-LOCAL in 1.54:** `LiteOfflineControl` stellt dieselben ausdrücklichen
+**PC-LOCAL:** `LiteOfflineControl` stellt dieselben ausdrücklichen
 Dialogmethoden sowie `openConsolePage`, `pageMessageRaised` und
 `recipeController` bereit. Die Vorschau lädt den gemeinsamen
 `System/QML/ConsoleDialog.qml`; die Grundseite bleibt erhalten, nimmt während
@@ -310,7 +305,7 @@ und Rückmeldung prüft der angeschlossene Executor. Siehe
 | Direkte Variable + `momentary`/`pulse` | Nur BOOL sinnvoll: true/false ersetzen den Festwert |
 | Funktion + `toggle` | Handler erhält `None`; muss selbst den tatsächlichen Zustand auswerten |
 | Funktion + `momentary`/`pulse`/`repeat` | Nur mit Wertparameter und ausdrücklichem true/false-Vertrag verwenden; Repeat ruft mit true wiederholt auf |
-| `navigate` + anderes Verhalten | Im aktuellen Ablauf bleibt es ein einzelner Klick; `command` projektieren. Kein Puls/Repeat und keine vorgeschaltete Bestätigung. |
+| `navigate` + anderes Verhalten | Bleibt ein einzelner Klick; `command` projektieren. Kein Puls/Repeat und keine vorgeschaltete Bestätigung. |
 | `unit` + anderes Verhalten | Alles außer `command` wird bei der Validierung abgewiesen |
 | Rezeptkopie/Dialog/Meldung/Quittierung/Reset/Kettennavigation | Mit `command` beginnen. Repeat würde denselben Handler erneut aufrufen. |
 | `confirmText` + `command`/`toggle`/`radio` | Bestätigung vor dem Einzelaufruf; Abbrechen führt ihn nicht aus |
@@ -329,7 +324,4 @@ Eine unbelegte freie Taste ist gesperrt. Bei Fokusverlust und beim synchronen
 Öffnen eines modalen Dialogs muss eine zuvor angenommene Halteanforderung genau
 einmal an ihren ursprünglichen Owner zurückgegeben werden.
 
-Quellvertrag: `System/QML/LiteDesignButton.qml`, `LitePageFrame.qml`,
-`System/CTRL/page_controller.py`, `editor_runtime.py`,
-`System/INTERFACE/unit_button.py`. Die Beispiele sind LOCAL-/Anzeigeübungen,
-keine Maschinenfreigabe.
+Die Beispiele sind LOCAL-/Anzeigeübungen, keine Maschinenfreigabe.

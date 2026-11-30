@@ -9,7 +9,7 @@ die Arbeit am PC; sie startet keine Maschinenverbindung.
 ## Ein vorhandenes Projekt öffnen
 
 1. Im Manager **Projektordner wählen …** anklicken.
-2. In **1.54.0** den **äußeren Projektordner** wählen, der **Base/CONFIG** und
+2. Den **äußeren Projektordner** wählen, der **Base/CONFIG** und
    **Module** enthält.
 3. **Ordner auswählen** bestätigen. Der gewählte vollständige Pfad erscheint
    oben im Manager.
@@ -27,10 +27,10 @@ MeinProjekt/                    ← diesen Ordner auswählen
       └─ INTERFACES/
 ```
 
-**Historische Aufnahme 1.52.5:** Im Bild heißt die äußere Projektwurzel **br_sh**
-und enthält noch **KonsoleLite/MODULES**. Für 1.54.0 gilt die native Struktur
-oben. Ältere Projekte mit ihrer passenden Programmversion öffnen oder
-ausdrücklich in eine neue Kopie migrieren; die Auswahl stellt sie nicht um.
+**Ordner im Bild:** Die äußere Projektwurzel heißt **br_sh** und enthält noch
+die frühere Struktur **KonsoleLite/MODULES**. Für die Arbeit gilt der native
+Baum oben. Ein solches Altprojekt mit seinem passenden Editor öffnen oder
+ausdrücklich in eine neue Kopie migrieren; die Auswahl stellt es nicht um.
 
 Nicht den tieferen Ordner **Module**, ein einzelnes Modul oder den Programmordner
 **ConsoleLiteEditors** auswählen. Ein vorhandener Nachbar **KonsoleLiteSystem**
@@ -42,12 +42,10 @@ Steht im Projektfeld **Noch kein Projekt gewählt**, fragt der erste Start eines
 Editors zunächst nach einem Projektordner. Nach der Auswahl wird der Editor
 mit diesem Projekt geöffnet.
 
-**Ist im Manager bereits ein gültiger Projektpfad eingetragen, übernimmt der
-gestartete Editor genau diesen Pfad. Eine zweite Auswahl ist dann nicht erforderlich.**
-Interface, QML und Sequence verwenden beim Wechsel dieselbe bewusste Zuordnung.
-Bei einem verschobenen oder nicht mehr verfügbaren Projektpfad die Auswahl
-korrigieren. Mehrere gleichzeitig geöffnete Managerfenster können unterschiedliche
-Projekte gewählt haben; maßgeblich ist das Fenster, aus dem das Werkzeug gestartet wird.
+Ein gestarteter Editor übernimmt den gültigen Projektpfad seines Managerfensters.
+Eine zweite Auswahl ist dann nicht erforderlich. Bei verschobenem oder fehlendem
+Projekt den Pfad korrigieren. Mehrere Managerfenster können verschiedene Projekte
+gewählt haben; vor Änderungen den Fenstertitel des Editors prüfen.
 
 ## Der Interface Editor zeigt die vorhandenen Module
 
@@ -62,8 +60,7 @@ auswählen. Weiter im Kapitel [Interface Editor Schritt für Schritt](#/interfac
 
 ## Ohne vorhandenes Projekt beginnen
 
-Im **Manager 1.54.0** kann ein vollständig leerer eigener Ordner
-als neues Projekt vorbereitet werden:
+Ein vollständig leerer eigener Ordner kann als neues Projekt vorbereitet werden:
 
 1. Außerhalb der Programmmappe einen eigenen leeren Projektordner anlegen.
 2. Im Manager **Projektordner wählen …** öffnen und diesen leeren Ordner auswählen.
@@ -74,8 +71,7 @@ als neues Projekt vorbereitet werden:
 
 ![Bestätigung vor der Anlage eines neuen Projekts im gewählten leeren Ordner](images/manager/manager-new-project-1526.png)
 
-Die Aufnahme zeigt die Bestätigung aus **1.52.6**. In 1.54.0 entstehen
-**Base/CONFIG** und **Module** mit den erforderlichen Projektkonfigurationen.
+Es entstehen **Base/CONFIG** und **Module** mit den erforderlichen Konfigurationen.
 Das erste eigene Modul erhält seine tatsächlichen Unterordner **PAGES**,
 **CTRL** und **INTERFACES**. Eigene Module werden nicht aus einem
 fremden Projekt kopiert. Ein nichtleerer Ordner ohne gültige Projektstruktur
@@ -92,7 +88,6 @@ erläutert er gespeicherte Herstellerprofile und die getrennte Aktion **Verbinde
 ![DNC-Erklärung im QML Editor mit direktem Knopf zum bebilderten PDF-Leitfaden](images/manager/qml-dnc-help-1526.png)
 
 [Bebilderten DNC-Serviceleitfaden als PDF öffnen](assets/docs/KonsoleLite_DNC_Kommunikation_Serviceleitfaden_DE.pdf).
-Das PDF hat **24 Seiten**, Dokumentstand **17.10.2026, Revision 2**, und zeigt den
-früheren Pilotaufbau. Profilnamen und Adressen darin sind Beispiele. Für den
-aktuellen Arbeitsplatz gilt das bewusst ausgewählte und freigegebene gespeicherte
-DNC-Profil. Siehe auch [Verbindung und Transfer prüfen](#/advanced-station).
+Profilnamen und Adressen im Leitfaden sind Beispiele. Am Arbeitsplatz das
+bewusst ausgewählte und freigegebene DNC-Profil verwenden.
+Siehe auch [Verbindung und Transfer prüfen](#/advanced-station).

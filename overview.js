@@ -3,38 +3,38 @@
 // Einstieg für die Präsentation: erst sehen und ausprobieren, dann nachlesen.
 // Das Browsermodell verwendet nur Kursbilder und lokale Navigationszustände.
 window.createWorkshopOverview = function ({ main, escape }) {
-  const picture = (file, caption, origin = 'Kurskopie') => ({ file: `assets/images/${file}`, caption, origin });
+  const picture = (file, caption) => ({ file: `assets/images/${file}`, caption });
   const editors = [
     { id: 'console', title: 'Console · Übersicht', tag: 'Bedienen', number: '01' },
     { id: 'manager', title: 'ConsoleLite Manager', tag: 'Projekt und Werkzeuge öffnen', number: '02',
       icon: 'assets/favicon.svg',
       heading: 'Ein Projekt. Alle Werkzeuge an einem Ort.',
-      text: 'Das eigene Projekt wählen und den passenden Editor öffnen. Der Manager verbindet den Einstieg in QML, Interface, Grundtypen, Units und Sequence.',
+      text: 'Projekt wählen und das gewünschte Werkzeug öffnen.',
       route: 'manager', link: 'Den Manager kennenlernen',
       images: [
-        picture('manager/manager-overview-local-1540.png', 'ConsoleLite Manager 1.54.0 · eigener LOCAL-Aufbau vor der Aktivierung und Projektwahl.', 'LOCAL-Dokumentationsaufnahme · Quellenstand 1.54.0'),
-        picture('manager/manager-active-1526.png', 'ConsoleLite Manager 1.52.6 · aktivierter Beispielarbeitsplatz mit Werkzeugauswahl.', 'LOCAL-Dokumentationsaufnahme 1.52.6'),
-        picture('manager/manager-activation-1526.png', 'Arbeitsplatzaktivierung 1.52.6 · Antrag speichern und erhaltene Lizenz importieren.', 'LOCAL-Dokumentationsaufnahme 1.52.6')
+        picture('manager/manager-overview-local-1540.png', 'Manager beim ersten Start vor Aktivierung und Projektwahl.'),
+        picture('manager/manager-active-1526.png', 'Aktivierter Manager mit freigegebenen Werkzeugen.'),
+        picture('manager/manager-activation-1526.png', 'Aktivierung: Antrag speichern und erhaltene Lizenz importieren.')
       ] },
     { id: 'qml', title: 'QML Editor', tag: 'Masken gestalten', number: '03',
       heading: 'Aus Elementen wird eine Bedienseite',
-      text: 'Elemente platzieren, beschriften und mit Variablen verbinden. Entwurf und Live-Vorschau helfen beim Gestalten; 20 Elementtypen stehen für die Bedienoberfläche zur Verfügung.',
+      text: 'Elemente platzieren, mit Variablen verbinden und in der Live-Vorschau prüfen.',
       route: 'project', link: 'Mit dem QML Editor beginnen',
       images: [
-        picture('overview/qml-layout-anwender-1510.png', 'QML Editor 1.51.0 · Layout und Eigenschaften am Hintergrundmagazin.', 'Anwenderaufnahme 1.51.0'),
-        picture('overview/qml-live-hgm-anwender-1510.png', 'QML Editor 1.51.0 · Hintergrundmagazin in der lokalen Live-Ansicht.', 'Anwenderaufnahme 1.51.0'),
-        picture('overview/qml-sequence-viewer-anwender-1510.png', 'QML Editor 1.51.0 · Sequence Viewer in der lokalen Konsolenansicht.', 'Anwenderaufnahme 1.51.0')
+        picture('overview/qml-layout-anwender-1510.png', 'Hintergrundmagazin im Layout mit Eigenschaften rechts.'),
+        picture('overview/qml-live-hgm-anwender-1510.png', 'Hintergrundmagazin in der lokalen Live-Vorschau.'),
+        picture('overview/qml-sequence-viewer-anwender-1510.png', 'Sequence Viewer in der lokalen Konsolenansicht.')
       ] },
     { id: 'interface', title: 'Interface Editor', tag: 'Variablen verbinden', number: '04',
       heading: 'Die Verbindung zur Maschine',
-      text: 'PLC-Symbole auswählen, Datentypen prüfen und als Interface bereitstellen. Dieselbe Variable lässt sich anschließend mit Anzeigen, Eingabefeldern und Slidern verbinden.',
+      text: 'Variablen für Anzeigen und Eingaben vorbereiten. Für den Einstieg genügt eine LOCAL-Variable.',
       route: 'interface-editor', link: 'Interface Editor Schritt für Schritt',
-      images: [picture('interface-editor-1524-local.png', 'Interface Editor 1.52.4 · Modul, Gruppe, Variable und sichtbare Quelle.', 'LOCAL-Kurskopie 1.52.4'), picture('interface-import-signale-1524-local.png', 'DEF-Import 1.52.4 · Typ, Herkunft und Hinweis je Signal.', 'LOCAL-Kurskopie 1.52.4')] },
+      images: [picture('interface-editor-1524-local.png', 'Modulbaum, Variablen und Python-Quelle.'), picture('interface-import-signale-1524-local.png', 'DEF-Import: Typ und Herkunft je Signal prüfen.')] },
     { id: 'config', title: 'ConsoleConfigurator', tag: 'Konsolen einrichten', number: '05',
       heading: 'Die passende Konsole für jede Aufgabe',
       text: 'Module und Seiten laden, ihre Sichtbarkeit und Bedienbarkeit festlegen und BOOL-Bedingungen zuordnen. Start, Manual und Run bestimmen, in welchem Arbeitsbereich die Inhalte erscheinen.',
       route: 'access-1500', link: 'Konsolen konfigurieren',
-      images: [picture('overview/config-anwender-1510.png', 'ConsoleConfigurator 1.51.0 · Namen, TextDB, Sichtbarkeit, Bedienbarkeit und Arbeitsbereiche in einer Tabelle.', 'Anwenderaufnahme 1.51.0')] },
+      images: [picture('overview/config-anwender-1510.png', 'Namen, Rechte und Arbeitsbereiche je Modul und Seite.')] },
     { id: 'access', title: 'Zugriffsprofile', tag: 'Zugriff nachvollziehbar machen', number: '06',
       heading: 'Sichtbar, lesbar, bedienbar',
       text: 'Benannte Profile legen fest, wer Inhalte sehen und bedienen darf. Die Zuordnung lässt sich an der Seite oder am einzelnen Element nachvollziehen.',
@@ -60,16 +60,16 @@ window.createWorkshopOverview = function ({ main, escape }) {
       text: 'Funktionsaufrufe mit benannten Ein- und Ausgängen in einen Ablauf einbinden. Die Schnittstelle zeigt, welche Werte hineingehen und welches Ergebnis zurückkommt.',
       route: 'advanced-call', link: 'CALL SK kennenlernen',
       images: [picture('advanced-07-call-auswahl.png', 'Einen CALL im Sequence Editor auswählen.'), picture('advanced-08-call-interface.png', 'Ein- und Ausgänge des Aufrufs zuordnen.')] },
-    { id: 'stations', title: 'Niederlassungen Editor', tag: 'Projekte und Stationen ordnen', number: '11',
-      heading: 'Am richtigen Projekt arbeiten',
-      text: 'Niederlassungen und ihre Projekte übersichtlich verwalten. Projektpfad und zugehörige Station bleiben erkennbar, bevor eine Verbindung oder ein Transfer beginnt.',
+    { id: 'stations', title: 'Projekt Editor', tag: 'Projektordner und Ziele zuordnen', number: '11',
+      heading: 'Projekt und Ziel zuordnen',
+      text: 'Den lokalen Projektordner und die Ziele auf der Station prüfen, bevor du Dateien überträgst.',
       route: 'advanced-station', link: 'Projekt und Stationsweg ansehen',
-      images: [picture('overview/stationen-liste.png', 'Niederlassungen und Projektquellen in der lokalen Kurskopie.'), picture('advanced-16-verbindungswahl.png', 'Zum ausgewählten Projekt die passende Verbindung wählen.')] },
+      images: [picture('overview/projekt-editor-kurs.png', 'Projektordner und Ziele im Kursprojekt.'), picture('advanced-16-verbindungswahl.png', 'Zum ausgewählten Projekt das Verbindungsprofil wählen.')] },
     { id: 'pool', title: 'AppPool', tag: 'Anwendungen weitergeben', number: '12',
       heading: 'Vorhandenes entdecken und wiederverwenden',
       text: 'Anwendungen mit Beschreibung und Bildern ansehen und in ein Projekt übernehmen. Eigene Bausteine lassen sich als nachvollziehbares Paket weitergeben.',
       route: 'pool-1500', link: 'Den AppPool kennenlernen',
-      images: [picture('overview/app-pool-anwender-1510.png', 'AppPool 1.51.0 · Installierte und weitere Apps mit Beschreibung, Galerie und gemeinsamer Veröffentlichung.', 'Anwenderaufnahme 1.51.0')] }
+      images: [picture('overview/app-pool-anwender-1510.png', 'AppPool mit installierten und verfügbaren Apps.')] }
   ];
   let selected = 'console';
   let slide = 0;
@@ -94,7 +94,7 @@ window.createWorkshopOverview = function ({ main, escape }) {
       compact: true,
       onModuleChange(module, isMain) {
         const isVacuum = module.id === 12 && !isMain;
-        caption.innerHTML = `<div><span class="overview-caption-kicker">BEDIENUNG KENNENLERNEN</span><h2>${isVacuum ? 'Heute: eine Vakuumkurve sichtbar machen.' : 'Eine Konsole. Viele Aufgaben.'}</h2><p>${isVacuum ? 'Variable verbinden, Trend anzeigen und einen Slider ergänzen. Diese Seite ist unser Ausgangspunkt für die praktische Übung.' : 'Module und Seiten oben selbst durchblättern. Vom Hintergrundmagazin bis zum Vakuumdiagramm: Bedienbilder, Informationen und Werkzeuge teilen sich einen vertrauten Rahmen.'}</p></div><a href="#/${isVacuum ? 'trend-1500' : 'navigation-lab'}">${isVacuum ? 'Zur Trend-Übung' : 'Konsolenbedienung ausprobieren'} <span aria-hidden="true">→</span></a>`;
+        caption.innerHTML = `<div><div class="overview-caption-title"><span class="overview-caption-kicker">BEDIENUNG KENNENLERNEN</span><h2>${isVacuum ? 'Heute: eine Vakuumkurve sichtbar machen.' : 'Eine Konsole. Viele Aufgaben.'}</h2></div><p>${isVacuum ? 'Variable verbinden, Trend anzeigen und einen Slider ergänzen. Diese Seite ist unser Ausgangspunkt für die praktische Übung.' : 'Module und Seiten oben selbst durchblättern. Vom Hintergrundmagazin bis zum Vakuumdiagramm: Bedienbilder, Informationen und Werkzeuge teilen sich einen vertrauten Rahmen.'}</p></div><a href="#/${isVacuum ? 'trend-1500' : 'navigation-lab'}">${isVacuum ? 'Zur Trend-Übung' : 'Konsolenbedienung ausprobieren'} <span aria-hidden="true">→</span></a>`;
       }
     });
   }
@@ -110,8 +110,8 @@ window.createWorkshopOverview = function ({ main, escape }) {
     stopConsole = () => {};
     const image = editor.images[slide];
     const slideDisabled = editor.images.length === 1 ? ' disabled' : '';
-    stage.innerHTML = `<div class="overview-gallery"><div class="overview-gallery-bar"><span>${escape(editor.title)}</span><span class="overview-gallery-origin">${escape(image.origin)}</span><button type="button" data-enlarge class="overview-gallery-enlarge">Großansicht ↗</button></div><button type="button" class="overview-gallery-picture" data-enlarge aria-label="${escape(editor.title)} vergrößern"><img src="${image.file}" alt="${escape(image.caption)}"></button><div class="overview-gallery-navigation"><button type="button" data-slide="-1" aria-label="Vorheriges Bild"${slideDisabled}>←</button><p>${escape(image.caption)}</p><span>${slide + 1} / ${editor.images.length}</span><button type="button" data-slide="1" aria-label="Nächstes Bild"${slideDisabled}>→</button></div></div>`;
-    caption.innerHTML = `<div><span class="overview-caption-kicker">${escape(editor.tag)}</span><h2>${escape(editor.heading)}</h2><p>${escape(editor.text)}</p></div><a href="#/${editor.route}">${escape(editor.link)} <span aria-hidden="true">→</span></a>`;
+    stage.innerHTML = `<div class="overview-gallery"><div class="overview-gallery-bar"><span>${escape(editor.title)}</span><button type="button" data-enlarge class="overview-gallery-enlarge">Großansicht ↗</button></div><button type="button" class="overview-gallery-picture" data-enlarge aria-label="${escape(editor.title)} vergrößern"><img src="${image.file}" alt="${escape(image.caption)}"></button><div class="overview-gallery-navigation"><button type="button" data-slide="-1" aria-label="Vorheriges Bild"${slideDisabled}>←</button><p>${escape(image.caption)}</p><span>${slide + 1} / ${editor.images.length}</span><button type="button" data-slide="1" aria-label="Nächstes Bild"${slideDisabled}>→</button></div></div>`;
+    caption.innerHTML = `<div><div class="overview-caption-title"><span class="overview-caption-kicker">${escape(editor.tag)}</span><h2>${escape(editor.heading)}</h2></div><p>${escape(editor.text)}</p></div><a href="#/${editor.route}">${escape(editor.link)} <span aria-hidden="true">→</span></a>`;
   }
 
   function click(event) {
@@ -129,8 +129,8 @@ window.createWorkshopOverview = function ({ main, escape }) {
     } else if (button.hasAttribute('data-enlarge')) {
       const image = editors.find(item => item.id === selected).images[slide];
       document.querySelector('#image-large').src = image.file;
-      document.querySelector('#image-large').alt = `${image.caption} · ${image.origin}`;
-      document.querySelector('#image-caption').textContent = `${image.caption} · ${image.origin}`;
+      document.querySelector('#image-large').alt = image.caption;
+      document.querySelector('#image-caption').textContent = image.caption;
       document.querySelector('#image-dialog').showModal();
     }
   }
