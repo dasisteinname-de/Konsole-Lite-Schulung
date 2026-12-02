@@ -102,6 +102,23 @@ konfiguriert werden; eine Vorgabe ist keine Erreichbarkeitsbestätigung.
 Unterordner erben die Regel. Direkte Pfade, alte Favoriten und Symlinks
 umgehen sie nicht. Der öffentliche Einstieg **Dateien** bleibt verfügbar.
 
+Seit **1.54.5** bietet jeder Datei-Explorer oben einen **Dateifilter**:
+Alle Dateien (`*.*`), Log-Dateien, Dokumente, PDF, Tabellen, Bilder und
+Benutzerdefiniert. Neue LOG-Ansichten beginnen mit Alle Dateien, Tabellen mit
+TAB/CSV/TSV/XLSX. `*.*` zeigt auch Dateien ohne Erweiterung. Für eigene Masken
+beispielsweise `*.log`, `*.0` oder `pythonprint*` eingeben; mehrere Masken mit
+Semikolon trennen und **Anwenden** wählen. Nach dem Schließen des Dialogs bleibt
+die Auswahl je Projekt und INFO-Seite erhalten. Ordner bleiben bei jedem
+Filter sichtbar; die Zugriffsrechte gelten weiterhin.
+
+Auf dem Teststand liegt LOG unter **`/var/log`**. Diese Adresse ist eine
+konfigurierbare Vorgabe. Unter `oem/python` heißen die Journale `pythonprint`
+und `pythonprint.0` bis `.8`. Sie sind keine leeren Ordner: Der frühere
+Erweiterungsfilter hat diese Dateien ausgeblendet. In **INFO → Log-Dateien →
+Explorer** mit `*.*` oder dem Log-Filter anzeigen und schreibgeschützt lesen.
+Dass eine Datei im Explorer sichtbar ist, bedeutet keine automatische
+Unterstützung ihres Formats und startet keine Anwendung.
+
 CFG-Viewer, CFG-Lesen/Leseprobe und Parameterlisten haben getrennte Rechte.
 Listen anzeigen, bearbeiten und als Rezepturvorlage übernehmen sind eigene
 Ressourcen. Maßgeblich sind die projektierten Zugriffsprofile; CFG bleibt lesend.
