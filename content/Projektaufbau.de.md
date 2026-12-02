@@ -19,6 +19,8 @@ Ein Altprojekt mit `KonsoleLite/MODULES` für die neue Struktur ausdrücklich
 in eine neue Kopie migrieren.
 
 Für Start / Manual / Run und Rechte siehe [Konsolen & Zugriffsrechte](#/access-1500).
+Den lokalen Projektordner und die getrennte TNC-Zieladresse erklärt
+[Projekt wählen und beginnen](#/manager-project/installation.paths).
 
 ## Modul und Seite unterscheiden
 
@@ -41,6 +43,8 @@ wie Bereich 06 eingerichtet; Modulnummer und Verzeichnis bleiben stabil.
    Das ändert den lesbaren Navigationstext, keine Verzeichnisse oder Signalpfade.
 4. Die Seite mit den Checkboxen **Start, Manual, Run** auf die Konsolen verteilen.
    **Beim Start laden** wählt den Seitencontroller für den nächsten Modellstart.
+   In 1.54.2 ist diese Auswahl noch kein Filter für die übertragenen Dateien;
+   siehe [Laden und Transfer](#/transfer-1500/transfer.load-selection).
 5. **Konfiguration speichern · neu laden** wählen und den Namen im PC Live prüfen.
 
 Namen, Verteilung, Rechte und dynamische Bedingungen liegen im selben

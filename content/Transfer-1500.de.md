@@ -4,6 +4,41 @@
 kontrollieren.** Projekt mit `Base` und `Module`, Stations-System und Rechte
 müssen zusammenpassen. Die Schulungswebsite selbst stellt keine Verbindung her.
 
+## Erstinstallation und Projektupdate unterscheiden
+
+**Speichern + Transfer aktualisiert Projektdateien.** Dafür muss auf der
+Station bereits ein passender ConsoleLite-Systemteil mit laufendem
+Dateiempfänger installiert sein. Die Schaltfläche installiert weder
+`ConsoleLiteSystem` noch den vollständigen Startbaum auf einer leeren Maschine.
+
+Für eine neue Teststation wird heute der vollständige, passende BR-SH-Stand
+über den vorgesehenen Installations-/Dateiübertragungsweg eingerichtet und mit
+**Restart Apps** gestartet. Das gesonderte Ein-Datei-Update von 1.54.1 auf
+1.54.2 ersetzt keine vollständige Erstinstallation. Die spätere Bereitstellung
+der gemeinsamen Systemteile durch das grundlegende AppBundle ist in
+Vorbereitung; danach bleibt dem Techniker die Übertragung seines eigenen
+Projekts. Siehe [Systemteil im AppBundle und eigenes Projekt](#/manager-project/installation.system).
+
+Vor der Übertragung den [lokalen Projektordner, das TNC-Ziel und die
+System-Projektzuordnung](#/manager-project/installation.paths) prüfen. Das obere
+Projektfeld des Managers wählt nur den PC-Arbeitsordner; es bestimmt nicht
+automatisch den entfernten Ordner auf der Maschine.
+
+## Laden-Auswahl beim Entwickeln und Übertragen
+
+**Aktueller Stand 1.54.2:** Neue Module und neue Benutzerseiten beginnen mit
+abgewähltem **Beim Start laden** im ConsoleConfigurator. Die Auswahl bestimmt
+den nächsten Start der Seiten. Der Transfer berücksichtigt sie jedoch noch
+nicht als Dateifilter: Auch gespeicherte Quellen abgewählter Module oder Seiten
+können übertragen werden. Abwählen entfernt keine bereits installierten Dateien.
+
+**Vereinbarter nächster Schritt · noch offen:** Unfertige Module und Seiten
+auf dem PC entwickeln und prüfen; erst nach bewusster Laden-Auswahl samt
+benötigten Abhängigkeiten an die Maschine übertragen. Das Ausschließen von
+Dateien aus einer neuen Lieferung und das Entfernen alter Dateien auf einer
+Station bleiben getrennte Vorgänge. Solange dieser Filter fehlt, bedeutet
+eine ausgeschaltete Laden-Checkbox nicht „wird nicht übertragen“.
+
 ## Vorbereiten und vergleichen
 
 1. Den richtigen **Projektordner**, DNC-Profil und Maschinenpfad wählen.
@@ -35,7 +70,8 @@ Smart Compare ist weder Installation noch PLC-Befehl.
    `Base/DATA/editor-transfer/versions/<id>/previous` erhalten.
 4. Eine reine QML-Änderung der aktiven Seite wird nach bestätigter Installation
    automatisch neu geladen.
-5. Bei Python-/System-/Startänderungen den angezeigten **Restart Apps** ausführen:
+5. Bei Python-/Startänderungen oder einem separat installierten Systemupdate
+   den angezeigten **Restart Apps** ausführen:
    **Start / Home → Hauptmenü → DMG MORI Service → Restart Apps** nach Anmeldung.
    Ein QML-Reload startet Python nicht neu.
 6. Änderung auf dem Stationsbildschirm prüfen. Danach **Trennen → Verbinden**

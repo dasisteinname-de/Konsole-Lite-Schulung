@@ -4,6 +4,10 @@
 im Projektordner.** Die Wahl eines Projekts verbindet diese beiden Orte für
 die Arbeit am PC; sie startet keine Maschinenverbindung.
 
+Das Projektfeld oben im CL7 Manager zeigt den **Arbeitsordner auf diesem PC**.
+Es ist nicht die Zieladresse auf der TNC. Ein Editor übernimmt diese lokale
+Auswahl; für die Übertragung wird zusätzlich der Maschinenpfad eingerichtet.
+
 [Manager starten](#/manager-installation) · [Arbeitsplatz aktivieren](#/manager-activation)
 
 ## Ein vorhandenes Projekt öffnen
@@ -33,8 +37,64 @@ Baum oben. Ein solches Altprojekt mit seinem passenden Editor öffnen oder
 ausdrücklich in eine neue Kopie migrieren; die Auswahl stellt es nicht um.
 
 Nicht den tieferen Ordner **Module**, ein einzelnes Modul oder den Programmordner
-**ConsoleLiteEditors** auswählen. Ein vorhandener Nachbar **KonsoleLiteSystem**
+**ConsoleLiteEditors** auswählen. Ein vorhandener Nachbar **ConsoleLiteSystem**
 ist für sich kein auswählbares Standortprojekt.
+
+## PC-Projekt und Maschinenziel zuordnen
+
+**Der Techniker legt den Projektort fest.** `br_sh/Project` ist das Beispiel
+des Seebacher Teststands, kein vorgeschriebener Ordnername für andere
+Niederlassungen. Entscheidend sind die vollständige Projektstruktur und die
+übereinstimmende Zuordnung von Editor, Transfer und laufender Konsole.
+
+| Einstellung | Welcher Ort ist gemeint? |
+| --- | --- |
+| **Projektordner wählen …** oben im Manager | Lokaler Arbeitsordner, z. B. `D:\ConsoleLite-Projekte\LaserProjekt`. Hier speichern die Editoren. |
+| **Projektordner auf der TNC7** in der Projektverwaltung | Geplanter Installationsort des Projekts, relativ zu `PLC:\python3\DMG_APPS\DMG_PLCbase`. Im Seebacher Beispiel: `br_sh/Project`. |
+| **Maschine · Projektverzeichnis** unter **Projekt / Maschine …** im QML Editor | Vollständige entfernte Zieladresse für Verbindung, Vergleich und Projekttransfer. Sie muss zum installierten Projekt passen. |
+| Projektzuordnung der installierten ConsoleLite-Systemteile | Bestimmt, aus welchem Projektordner die Konsole tatsächlich `Base` und `Module` lädt. Sie muss auf dasselbe Maschinenprojekt zeigen. |
+
+1. Im Manager den lokalen Projektordner wählen und den QML Editor öffnen.
+2. Unter **Menü → Projekt → ConsoleConfigurator · Module und Seiten … →
+   Projekt wählen oder erstellen …** die Projektverwaltung öffnen.
+   Die aktuelle Maske heißt in 1.54.2 **ConsoleLite · Projekte**.
+3. **Projektordner auf dem Entwicklungs-PC** und **Projektordner auf der TNC7**
+   prüfen. Der dort zusätzlich angezeigte **Motorordner auf der TNC7** gehört
+   zur Systeminstallation, nicht zum eigenen Modul. **Speichern** übernimmt
+   diese Angaben; es kopiert noch keine Dateien auf die Maschine.
+4. Im QML Editor unten **Projekt / Maschine …** öffnen, das passende gespeicherte
+   DNC-Profil wählen und **Maschine · Projektverzeichnis** prüfen. Für den
+   aktuellen Seebacher Teststand lautet der vollständige Pfad
+   `PLC:\python3\DMG_APPS\DMG_PLCbase\br_sh\Project`.
+   Mit **Speichern** die Zuordnung merken, anschließend bewusst **Verbinden**.
+5. Kontrollieren, dass die laufende Konsole auf der Station dasselbe Projekt
+   verwendet. Erst dann [vergleichen und übertragen](#/transfer-1500).
+
+**Wichtig für 1.54.2:** Das Ändern des PC-Ordners oder des geplanten
+Installationsorts aktualisiert nicht automatisch die gesonderte DNC-Zieladresse
+oder die Zuordnung des bereits installierten Systems. Eine Eingabe in ein
+Pfadfeld verschiebt kein vorhandenes Maschinenprojekt.
+
+## Systemteil im AppBundle und eigenes Projekt
+
+**Zielbild · AppBundle-Integration in Vorbereitung, Stand 02.12.2026:**
+Die gemeinsame Systemmappe **ConsoleLiteSystem** soll durch die grundlegende
+AppBundle-Installation im Wurzelverzeichnis des Basisprozesses bereitgestellt
+und aktualisiert werden. Der Servicetechniker überträgt anschließend sein
+eigenes Projekt mit `Base` und `Module`; die Systemdateien gehören nicht in
+jedes Projektpaket. Projektordner und Systemmappe bleiben getrennt.
+
+Das System benötigt die ausdrückliche Zuordnung zu diesem Projekt. Der
+Projektort kann zwischen Niederlassungen unterschiedlich sein; ein fest
+vorausgesetzter Ordner `br_sh` wäre dafür ungeeignet. Das Wurzelverzeichnis
+des Basisprozesses ist nicht mit dem Unterordner `Base` im Projekt zu verwechseln.
+
+**Heute in 1.54.2:** Der vollständige Seebacher Prüfstand enthält den Motor
+noch unter `br_sh/ConsoleLiteSystem` und das Projekt unter `br_sh/Project`.
+Eine zentrale Base-Installation ist in der aktuellen Lieferung noch nicht
+freigegeben. Die konkrete AppBundle-Version und ihr bestätigter Systempfad
+werden nach der Integration hier ergänzt. Den derzeitigen Motor deshalb nicht
+allein anhand dieses Zielbilds verschieben.
 
 ## Wann die Ordnerfrage erscheint
 

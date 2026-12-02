@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "documentation_date": "2026-11-30",
-  "software_version": "1.54.0",
+  "documentation_date": "2026-12-02",
+  "software_version": "1.54.2",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
   "entries": [
     {
@@ -1160,6 +1160,14 @@
       "file": "Transfer-1500.de.md",
       "sections": [
         {
+          "source": "erstinstallation-und-projektupdate-unterscheiden",
+          "id": "transfer.installation"
+        },
+        {
+          "source": "laden-auswahl-beim-entwickeln-und-ubertragen",
+          "id": "transfer.load-selection"
+        },
+        {
           "source": "vorbereiten-und-vergleichen",
           "id": "transfer-1500.vorbereiten-und-vergleichen"
         },
@@ -1466,6 +1474,14 @@
         {
           "source": "ein-vorhandenes-projekt-offnen",
           "id": "manager-project.ein-vorhandenes-projekt-offnen"
+        },
+        {
+          "source": "pc-projekt-und-maschinenziel-zuordnen",
+          "id": "installation.paths"
+        },
+        {
+          "source": "systemteil-im-appbundle-und-eigenes-projekt",
+          "id": "installation.system"
         },
         {
           "source": "wann-die-ordnerfrage-erscheint",

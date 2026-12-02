@@ -6,6 +6,11 @@ als eigene Fenster. Die benötigten Python-/Qt-Bibliotheken gehören zum fertige
 Windows-Paket. Auf dem Arbeitsplatz ist dafür keine Python- oder VS-Code-Installation
 erforderlich. Dieser Bedienweg gilt für Windows 10/11 x64.
 
+Dies installiert die Werkzeuge auf dem **PC**. Die ConsoleLite-Systemteile auf
+der **TNC** sind eine getrennte Installation. Ihre geplante Bereitstellung
+durch das grundlegende AppBundle und die Zuordnung des eigenen Projekts stehen
+unter [Systemteil und Projekt](#/manager-project/installation.system).
+
 [Arbeitsplatz aktivieren](#/manager-activation) ·
 [Projekt wählen und beginnen](#/manager-project)
 

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "language": "de",
-  "software_version": "1.54.0",
+  "software_version": "1.54.2",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
-  "source_sha256": "6699d6af2956938d9f63a03add7470f6db88084b1175be877cbcfa2b0d40361d",
+  "source_sha256": "65385287960499be773e00f4b31bbef0dd1dbdac452d826307acbc114795c416",
   "elements": {
     "text": "element.text",
     "button": "chapter.button",
@@ -1533,34 +1533,46 @@
       "number": "26",
       "title": "Vom Editor auf die TNC"
     },
+    "transfer.installation": {
+      "chapter": "transfer-1500",
+      "anchor": "transfer.installation",
+      "number": "26.1",
+      "title": "Erstinstallation und Projektupdate unterscheiden"
+    },
+    "transfer.load-selection": {
+      "chapter": "transfer-1500",
+      "anchor": "transfer.load-selection",
+      "number": "26.2",
+      "title": "Laden-Auswahl beim Entwickeln und Übertragen"
+    },
     "transfer-1500.vorbereiten-und-vergleichen": {
       "chapter": "transfer-1500",
       "anchor": "transfer-1500.vorbereiten-und-vergleichen",
-      "number": "26.1",
+      "number": "26.3",
       "title": "Vorbereiten und vergleichen"
     },
     "transfer-1500.das-konkrete-paket-ubernehmen": {
       "chapter": "transfer-1500",
       "anchor": "transfer-1500.das-konkrete-paket-ubernehmen",
-      "number": "26.2",
+      "number": "26.4",
       "title": "Das konkrete Paket übernehmen"
     },
     "transfer-1500.fehler-verstandlich-eingrenzen": {
       "chapter": "transfer-1500",
       "anchor": "transfer-1500.fehler-verstandlich-eingrenzen",
-      "number": "26.3",
+      "number": "26.5",
       "title": "Fehler verständlich eingrenzen"
     },
     "transfer-1500.kurze-videodemonstration": {
       "chapter": "transfer-1500",
       "anchor": "transfer-1500.kurze-videodemonstration",
-      "number": "26.4",
+      "number": "26.6",
       "title": "Kurze Videodemonstration"
     },
     "transfer.recovery": {
       "chapter": "transfer-1500",
       "anchor": "transfer.recovery",
-      "number": "26.5",
+      "number": "26.7",
       "title": "Automatischer Wiederanlauf nach Python-Abbruch"
     },
     "chapter.pool-1500": {
@@ -1899,28 +1911,40 @@
       "number": "34.1",
       "title": "Ein vorhandenes Projekt öffnen"
     },
+    "installation.paths": {
+      "chapter": "manager-project",
+      "anchor": "installation.paths",
+      "number": "34.2",
+      "title": "PC-Projekt und Maschinenziel zuordnen"
+    },
+    "installation.system": {
+      "chapter": "manager-project",
+      "anchor": "installation.system",
+      "number": "34.3",
+      "title": "Systemteil im AppBundle und eigenes Projekt"
+    },
     "manager-project.wann-die-ordnerfrage-erscheint": {
       "chapter": "manager-project",
       "anchor": "manager-project.wann-die-ordnerfrage-erscheint",
-      "number": "34.2",
+      "number": "34.4",
       "title": "Wann die Ordnerfrage erscheint"
     },
     "manager-project.der-interface-editor-zeigt-die-vorhandenen-module": {
       "chapter": "manager-project",
       "anchor": "manager-project.der-interface-editor-zeigt-die-vorhandenen-module",
-      "number": "34.3",
+      "number": "34.5",
       "title": "Der Interface Editor zeigt die vorhandenen Module"
     },
     "manager-project.ohne-vorhandenes-projekt-beginnen": {
       "chapter": "manager-project",
       "anchor": "manager-project.ohne-vorhandenes-projekt-beginnen",
-      "number": "34.4",
+      "number": "34.6",
       "title": "Ohne vorhandenes Projekt beginnen"
     },
     "manager-project.dnc-erst-als-eigenen-schritt-einrichten": {
       "chapter": "manager-project",
       "anchor": "manager-project.dnc-erst-als-eigenen-schritt-einrichten",
-      "number": "34.5",
+      "number": "34.7",
       "title": "DNC erst als eigenen Schritt einrichten"
     }
   }

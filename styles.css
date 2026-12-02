@@ -25,6 +25,8 @@
 .nav-number{width:2.2em;flex-shrink:0;font-variant-numeric:tabular-nums}
 .article-alias{display:block;scroll-margin-top:90px}
 .prose h1[id],.prose h2[id],.prose h3[id],.prose h4[id]{scroll-margin-top:90px}
+/* Lange Projektbäume im Codeblock scrollen, ohne die Mobilseite zu verbreitern. */
+.prose pre{max-width:100%;overflow-x:auto}
 .contents li.contents-level-3{padding-left:16px}
 .contents li.contents-level-4{padding-left:32px}
 .search-results{font-size:12px;margin-bottom:16px}

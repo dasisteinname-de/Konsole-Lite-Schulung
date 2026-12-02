@@ -54,6 +54,10 @@ Der vollständige Pfad erscheint oben im Manager. Nicht den Programmordner,
 den tieferen Ordner `Module` oder einen Systemordner auswählen. Ein gestarteter
 Editor übernimmt den bereits gültigen Projektpfad dieses Managerfensters.
 
+Dieser Pfad bezeichnet die Arbeit **auf dem PC**. Das Ziel **auf der TNC** und
+die Projektzuordnung des installierten Systems werden gesondert geprüft:
+[PC-Projekt und Maschinenziel zuordnen](#/manager-project/installation.paths).
+
 Ohne vorhandenes Projekt einen **eigenen leeren Ordner** außerhalb der
 Programmmappe wählen. Vor der Anlage die Bestätigung **Neues ConsoleLite-Projekt**
 und den Zielpfad prüfen. Anschließend im Interface Editor das erste eigene
