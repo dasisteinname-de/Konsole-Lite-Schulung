@@ -14,9 +14,9 @@ Dateiempfänger installiert sein. Die Schaltfläche installiert weder
 Für eine neue Teststation wird heute der vollständige, passende BR-SH-Stand
 über den vorgesehenen Installations-/Dateiübertragungsweg eingerichtet und mit
 **Restart Apps** gestartet. Das gesonderte Ein-Datei-Update von 1.54.1 auf
-1.54.2 ersetzt keine vollständige Erstinstallation. Die spätere Bereitstellung
-der gemeinsamen Systemteile durch das grundlegende AppBundle ist in
-Vorbereitung; danach bleibt dem Techniker die Übertragung seines eigenen
+1.54.2 ersetzt keine vollständige Erstinstallation. Eine spätere Bereitstellung
+der gemeinsamen Systemteile durch das grundlegende AppBundle wird besprochen;
+Termin und offizielles Paket stehen noch nicht fest; danach bleibt dem Techniker die Übertragung seines eigenen
 Projekts. Siehe [Systemteil im AppBundle und eigenes Projekt](#/manager-project/installation.system).
 
 Vor der Übertragung den [lokalen Projektordner, das TNC-Ziel und die
@@ -26,7 +26,7 @@ automatisch den entfernten Ordner auf der Maschine.
 
 ## Laden-Auswahl beim Entwickeln und Übertragen
 
-**Aktueller Stand 1.54.2:** Neue Module und neue Benutzerseiten beginnen mit
+**Aktueller Stand 1.54.4:** Neue Module und neue Benutzerseiten beginnen mit
 abgewähltem **Beim Start laden** im ConsoleConfigurator. Die Auswahl bestimmt
 den nächsten Start der Seiten. Der Transfer berücksichtigt sie jedoch noch
 nicht als Dateifilter: Auch gespeicherte Quellen abgewählter Module oder Seiten

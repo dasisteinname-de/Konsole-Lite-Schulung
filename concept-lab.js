@@ -73,7 +73,7 @@ window.createConceptLab = function ({ main, escape }) {
               <div class="concept-tree-children">
                 <details><summary>CONFIG/ <small>Struktur und Einstellungen</small></summary><ul><li>modules.json</li><li>project-profile.json</li><li>access.json</li></ul></details>
                 <details><summary>DATA/ <small>Projektdaten</small></summary><p>Projektbezogene Laufzeitdaten.</p></details>
-                <details><summary>DOCS/ <small>Projektdokumentation</small></summary><ul><li>KonsoleLite-Handbuch.de.pdf</li></ul></details>
+                <details><summary>DOCS/ <small>Projektdokumentation</small></summary><ul><li>ConsoleLite-Handbuch.de.pdf</li></ul></details>
                 <details><summary>SEQUENCE/ <small>Gemeinsame Schrittketten</small></summary><ul><li>LOCAL_EXAMPLES/</li></ul></details>
                 <details><summary>UNITS/ <small>Bausteine und Typen</small></summary><ul><li>TYPES/</li><li>README.de.md</li></ul></details>
               </div>
@@ -91,7 +91,7 @@ window.createConceptLab = function ({ main, escape }) {
         <div class="concept-active-pair">Die hervorgehobenen Dateien gehören zur gewählten Seite im selben Modulordner.</div>
         <p>Die Seitennummer ordnet <code>Page1.qml</code> und <code>page1.py</code> einander zu. Projekteinstellungen wie <code>modules.json</code> liegen in <code>Base/CONFIG/</code>.</p>
       </aside></div>
-      <div class="concept-system"><details><summary><b>KonsoleLiteSystem/</b><span>separater Systemblock</span></summary><ul><li>QML/ · gemeinsame Elemente und Konsolenrahmen</li><li>CTRL/ · gemeinsame Laufzeitdienste</li><li>EDITOR/ · gemeinsame Prüfungen und Speicherung</li></ul><p>Liegt neben dem Projektordner. In Python als <code>System</code> eingebunden; eigene Masken gehören in das Projekt.</p></details></div>
+      <div class="concept-system"><details><summary><b>ConsoleLiteSystem/</b><span>separater Systemblock</span></summary><ul><li>QML/ · gemeinsame Elemente und Konsolenrahmen</li><li>CTRL/ · gemeinsame Laufzeitdienste</li><li>EDITOR/ · gemeinsame Prüfungen und Speicherung</li></ul><p>Liegt neben dem Projektordner. In Python als <code>System</code> eingebunden; eigene Masken gehören in das Projekt.</p></details></div>
       <p class="concept-tree-note">Auszug der echten Verzeichnisstruktur. Diese Lernansicht zeigt Namen und Zuordnungen, keine Dateiinhalte und keine Live-Verbindung. Im Vollbild beendet Esc die Präsentationsansicht.</p>
     </section>`;
   const moduleChoice = host.querySelector('#concept-module');

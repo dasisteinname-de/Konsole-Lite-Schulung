@@ -18,7 +18,7 @@ Auswahl; für die Übertragung wird zusätzlich der Maschinenpfad eingerichtet.
 3. **Ordner auswählen** bestätigen. Der gewählte vollständige Pfad erscheint
    oben im Manager.
 
-![Projektordner br_sh auswählen, in dem KonsoleLite und weitere Projektordner liegen](images/manager/project-folder-choice-1525.png)
+![Projektwahl in einer älteren Kursaufnahme; für 1.54.4 den Ordner mit Base und Module wählen](images/manager/project-folder-choice-1525.png)
 
 ```text
 MeinProjekt/                    ← diesen Ordner auswählen
@@ -31,10 +31,9 @@ MeinProjekt/                    ← diesen Ordner auswählen
       └─ INTERFACES/
 ```
 
-**Ordner im Bild:** Die äußere Projektwurzel heißt **br_sh** und enthält noch
-die frühere Struktur **KonsoleLite/MODULES**. Für die Arbeit gilt der native
-Baum oben. Ein solches Altprojekt mit seinem passenden Editor öffnen oder
-ausdrücklich in eine neue Kopie migrieren; die Auswahl stellt es nicht um.
+**Ordner im Bild:** Die Aufnahme zeigt einen älteren Kursstand. Für 1.54.4
+gilt der native Baum oben; im BR-SH-Testprojekt heißt seine Wurzel
+**ConsoleLite**. Die Ordnerwahl wandelt kein älteres Projektformat um.
 
 Nicht den tieferen Ordner **Module**, ein einzelnes Modul oder den Programmordner
 **ConsoleLiteEditors** auswählen. Ein vorhandener Nachbar **ConsoleLiteSystem**
@@ -42,7 +41,7 @@ ist für sich kein auswählbares Standortprojekt.
 
 ## PC-Projekt und Maschinenziel zuordnen
 
-**Der Techniker legt den Projektort fest.** `br_sh/Project` ist das Beispiel
+**Der Techniker legt den Projektort fest.** `br_sh/ConsoleLite` ist das Beispiel
 des Seebacher Teststands, kein vorgeschriebener Ordnername für andere
 Niederlassungen. Entscheidend sind die vollständige Projektstruktur und die
 übereinstimmende Zuordnung von Editor, Transfer und laufender Konsole.
@@ -50,14 +49,14 @@ Niederlassungen. Entscheidend sind die vollständige Projektstruktur und die
 | Einstellung | Welcher Ort ist gemeint? |
 | --- | --- |
 | **Projektordner wählen …** oben im Manager | Lokaler Arbeitsordner, z. B. `D:\ConsoleLite-Projekte\LaserProjekt`. Hier speichern die Editoren. |
-| **Projektordner auf der TNC7** in der Projektverwaltung | Geplanter Installationsort des Projekts, relativ zu `PLC:\python3\DMG_APPS\DMG_PLCbase`. Im Seebacher Beispiel: `br_sh/Project`. |
+| **Projektordner auf der TNC7** in der Projektverwaltung | Geplanter Installationsort des Projekts, relativ zu `PLC:\python3\DMG_APPS\DMG_PLCbase`. Im Seebacher Beispiel: `br_sh/ConsoleLite`. |
 | **Maschine · Projektverzeichnis** unter **Projekt / Maschine …** im QML Editor | Vollständige entfernte Zieladresse für Verbindung, Vergleich und Projekttransfer. Sie muss zum installierten Projekt passen. |
 | Projektzuordnung der installierten ConsoleLite-Systemteile | Bestimmt, aus welchem Projektordner die Konsole tatsächlich `Base` und `Module` lädt. Sie muss auf dasselbe Maschinenprojekt zeigen. |
 
 1. Im Manager den lokalen Projektordner wählen und den QML Editor öffnen.
 2. Unter **Menü → Projekt → ConsoleConfigurator · Module und Seiten … →
    Projekt wählen oder erstellen …** die Projektverwaltung öffnen.
-   Die aktuelle Maske heißt in 1.54.2 **ConsoleLite · Projekte**.
+   Die aktuelle Maske heißt in 1.54.4 **ConsoleLite · Projekte**.
 3. **Projektordner auf dem Entwicklungs-PC** und **Projektordner auf der TNC7**
    prüfen. Der dort zusätzlich angezeigte **Motorordner auf der TNC7** gehört
    zur Systeminstallation, nicht zum eigenen Modul. **Speichern** übernimmt
@@ -65,19 +64,29 @@ Niederlassungen. Entscheidend sind die vollständige Projektstruktur und die
 4. Im QML Editor unten **Projekt / Maschine …** öffnen, das passende gespeicherte
    DNC-Profil wählen und **Maschine · Projektverzeichnis** prüfen. Für den
    aktuellen Seebacher Teststand lautet der vollständige Pfad
-   `PLC:\python3\DMG_APPS\DMG_PLCbase\br_sh\Project`.
+   `PLC:\python3\DMG_APPS\DMG_PLCbase\br_sh\ConsoleLite`.
    Mit **Speichern** die Zuordnung merken, anschließend bewusst **Verbinden**.
 5. Kontrollieren, dass die laufende Konsole auf der Station dasselbe Projekt
    verwendet. Erst dann [vergleichen und übertragen](#/transfer-1500).
 
-**Wichtig für 1.54.2:** Das Ändern des PC-Ordners oder des geplanten
+**Wichtig für 1.54.4:** Das Ändern des PC-Ordners oder des geplanten
 Installationsorts aktualisiert nicht automatisch die gesonderte DNC-Zieladresse
 oder die Zuordnung des bereits installierten Systems. Eine Eingabe in ein
 Pfadfeld verschiebt kein vorhandenes Maschinenprojekt.
 
+**Umbenennung in 1.54.4:** Im Referenzprojekt heißt die bisherige Mappe
+`Project` jetzt `ConsoleLite`. Eigene Projekte vollständig samt `Base/DATA`,
+Rezepten und eigenen Modulen übernehmen; keine Referenzkopie darüber entpacken.
+Vor Git-Updates eigene Änderungen sichern oder committen. Unversionierte
+Dateien können im alten Ordner zurückbleiben und müssen bewusst mitgenommen
+werden. Bei einer Umbenennung auf der TNC zusätzlich DNC-Ziel und
+`ConsoleLiteSystem/Config/runtime.json` abstimmen, anschließend **Restart Apps**.
+Die Systemmappe bleibt unter `br_sh/ConsoleLiteSystem`. Transfer löscht keine
+alten Ordner auf der Station.
+
 ## Systemteil im AppBundle und eigenes Projekt
 
-**Zielbild · AppBundle-Integration in Vorbereitung, Stand 02.12.2026:**
+**Diskussionsstand · noch keine Termin- oder Paketfreigabe, 02.12.2026:**
 Die gemeinsame Systemmappe **ConsoleLiteSystem** soll durch die grundlegende
 AppBundle-Installation im Wurzelverzeichnis des Basisprozesses bereitgestellt
 und aktualisiert werden. Der Servicetechniker überträgt anschließend sein
@@ -89,11 +98,12 @@ Projektort kann zwischen Niederlassungen unterschiedlich sein; ein fest
 vorausgesetzter Ordner `br_sh` wäre dafür ungeeignet. Das Wurzelverzeichnis
 des Basisprozesses ist nicht mit dem Unterordner `Base` im Projekt zu verwechseln.
 
-**Heute in 1.54.2:** Der vollständige Seebacher Prüfstand enthält den Motor
-noch unter `br_sh/ConsoleLiteSystem` und das Projekt unter `br_sh/Project`.
+**Heute in 1.54.4:** Der vollständige Seebacher Prüfstand enthält den Motor
+noch unter `br_sh/ConsoleLiteSystem` und das Projekt unter `br_sh/ConsoleLite`.
 Eine zentrale Base-Installation ist in der aktuellen Lieferung noch nicht
 freigegeben. Die konkrete AppBundle-Version und ihr bestätigter Systempfad
-werden nach der Integration hier ergänzt. Den derzeitigen Motor deshalb nicht
+werden erst nach Erhalt und Prüfung des offiziellen Pakets ergänzt. Ein
+Termin steht noch nicht fest. Den derzeitigen Motor deshalb nicht
 allein anhand dieses Zielbilds verschieben.
 
 ## Wann die Ordnerfrage erscheint
@@ -116,7 +126,17 @@ ein eigenes Fenster und liest die Module aus dem gewählten Projekt.
 
 Links ist die **physische Projektstruktur** sichtbar. Der Fenstertitel nennt den
 Projektpfad. Vor einer Änderung diesen Pfad prüfen, dann Modul und Interface-Gruppe
-auswählen. Weiter im Kapitel [Interface Editor Schritt für Schritt](#/interface-editor).
+auswählen.
+
+Seit 1.54.4 übernimmt die Baumansicht den konfigurierten Anzeigenamen und zeigt
+den physischen Ordner dazu. Der Tooltip nennt den registrierten Modulplatz.
+Ein physischer Ordner ohne Navigationseintrag ist als **nicht registriert**
+markiert. **Schulungszentrum** gehört zu Platz 05 und **INFO** zu Platz 09;
+die früheren Testordner `Bereich05` und `Bereich09` sind andere Bestände.
+`Bereich04` bleibt als **Antriebsservice** erhalten. Bereich05–Bereich10 sind
+aus dem Referenzprojekt entfernt und können in eigenen Projekten nach Prüfung
+ihrer Verweise archiviert oder endgültig gelöscht werden.
+Weiter im Kapitel [Interface Editor Schritt für Schritt](#/interface-editor).
 
 ## Ohne vorhandenes Projekt beginnen
 
@@ -147,7 +167,7 @@ erläutert er gespeicherte Herstellerprofile und die getrennte Aktion **Verbinde
 
 ![DNC-Erklärung im QML Editor mit direktem Knopf zum bebilderten PDF-Leitfaden](images/manager/qml-dnc-help-1526.png)
 
-[Bebilderten DNC-Serviceleitfaden als PDF öffnen](assets/docs/KonsoleLite_DNC_Kommunikation_Serviceleitfaden_DE.pdf).
+[Bebilderten DNC-Serviceleitfaden als PDF öffnen](assets/docs/ConsoleLite_DNC_Kommunikation_Serviceleitfaden_DE.pdf).
 Profilnamen und Adressen im Leitfaden sind Beispiele. Am Arbeitsplatz das
 bewusst ausgewählte und freigegebene DNC-Profil verwenden.
 Siehe auch [Verbindung und Transfer prüfen](#/advanced-station).

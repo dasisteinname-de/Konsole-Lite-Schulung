@@ -61,7 +61,7 @@ die Projektzuordnung des installierten Systems werden gesondert geprüft:
 Ohne vorhandenes Projekt einen **eigenen leeren Ordner** außerhalb der
 Programmmappe wählen. Vor der Anlage die Bestätigung **Neues ConsoleLite-Projekt**
 und den Zielpfad prüfen. Anschließend im Interface Editor das erste eigene
-Modul anlegen. Ein älteres Projekt mit `KonsoleLite/MODULES` wird durch die
+Modul anlegen. Ein älteres Projektformat wird durch die
 Ordnerwahl nicht umgestellt. Den passenden älteren Programmstand verwenden
 oder ausdrücklich in eine neue native Kopie migrieren.
 [Anhang C · Projekt wählen](#/manager-project) beschreibt beide Einstiege.

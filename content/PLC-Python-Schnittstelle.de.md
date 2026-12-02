@@ -120,7 +120,7 @@ Ordnerebenen; **interface.py** ist die Datei innerhalb von **INTERFACES**.
 HGM ist die Abkürzung für Hintergrundmagazin.
 Weitere Interface-Gruppen können als eigene Python-Dateien im selben
 `INTERFACES`-Ordner liegen.
-Der in der Grafik vorgeschlagene zusätzliche Ordner **`KonsoleLite/PLC_PY_COM/`**
+Der in der Grafik vorgeschlagene zusätzliche Ordner **`ConsoleLite/PLC_PY_COM/`**
 gehört zum Konzept. Sein künftiger Ablageort in einem nativen
 Projekt ist noch festzulegen; der heutige Interface Editor legt ihn nicht an.
 

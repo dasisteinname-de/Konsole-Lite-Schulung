@@ -96,7 +96,7 @@ vergibt keine zusätzlichen Repository-Rechte.
 ## Vom eigenen Projekt in einen Pool
 
 1. Projekt sichern und alle gewünschten QML-/Python-Änderungen speichern.
-2. **KonsoleConfigurator → AppPool öffnen** oder im **Interface Editor → AppPool öffnen**.
+2. **ConsoleConfigurator → AppPool öffnen** oder im **Interface Editor → AppPool öffnen**.
 3. Den eigenen bestehenden Pool öffnen oder **Neuen AppPool anlegen** und einen neuen Ordner wählen.
 4. **App aus Projekt veröffentlichen** wählen und zum Beispiel **Rezepturen** auswählen.
 5. Beschreibung, Funktionen, Herausgeber, Dokumentation und Bildpfade angeben.
@@ -139,7 +139,7 @@ Empfänger prüft sie und übernimmt sie bewusst in sein Zielprojekt.
 3. Übersicht, Version, Anforderungen und **Importprüfung · Dateien** prüfen.
    Bis hierhin bleiben die Projektdateien unverändert.
 4. **Installieren** übernimmt die geprüften Modul- und Controllerdateien in
-   die zugehörigen Projektordner. Anschließend im KonsoleConfigurator Modul,
+   die zugehörigen Projektordner. Anschließend im ConsoleConfigurator Modul,
    Seiten, Arbeitsbereiche und Rechte bewusst einstellen.
 
 ![Offline empfangene App im AppPool mit ZIP-Dateiauswahl und geprüfter Importvorschau](images/manager/app-pool-offline-1526.png)
@@ -176,7 +176,7 @@ mit `catalog.json` geöffnet werden.
    der Auswahl automatisch. Prüfsummen ersetzen keine vertrauenswürdige Herkunft.
 3. **Installieren** wählen. Vorhandene Zielquellen werden nicht ersetzt.
    Der Import führt den App-Code nicht aus.
-4. KonsoleConfigurator neu öffnen. Modul **und Seiten** zum Laden aktivieren.
+4. ConsoleConfigurator neu öffnen. Modul **und Seiten** zum Laden aktivieren.
    Start / Manual / Run und Rechte bewusst setzen und speichern.
 5. Fehlende Profilverweise und benötigte Maschinenanschlüsse im Zielprojekt
    zuordnen. Fremde Profilnamen werden nicht automatisch zu lokalen PLC-Freigaben.

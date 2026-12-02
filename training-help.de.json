@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "language": "de",
-  "software_version": "1.54.2",
+  "software_version": "1.54.4",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
-  "source_sha256": "65385287960499be773e00f4b31bbef0dd1dbdac452d826307acbc114795c416",
+  "source_sha256": "004dd6154a15ce268f0628cb81599a7430d467a0511be621903f3334b5b80876",
   "elements": {
     "text": "element.text",
     "button": "chapter.button",

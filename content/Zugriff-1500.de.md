@@ -10,7 +10,7 @@ Namen, TextDB-Schlüssel, Sichtbarkeit und Bedienbarkeit stehen in der Tabelle.
 
 ## Drei Konsolen, eine Quelle
 
-Im **KonsoleConfigurator → Module / Seiten** gibt es getrennte Spalten
+Im **ConsoleConfigurator → Module / Seiten** gibt es getrennte Spalten
 **Start, Manual, Run**. Eine Seite kann in mehreren Konsolen erscheinen.
 Eine Modulcheckbox setzt alle darunterliegenden Seiten dieser Konsole;
 ein gemischter Zustand ist sichtbar. Die Quelle wird nicht dupliziert.

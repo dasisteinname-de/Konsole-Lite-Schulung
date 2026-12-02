@@ -72,7 +72,7 @@ Managers beendet diese Fenster nicht.
   kann ein vorhandenes Editorfenster in den Vordergrund holen.
 - Im Manager **Installation prüfen …** verwenden und die angezeigte Meldung dem
   Herausgeber geben. Für diesen lokalen Test ist keine Maschinenverbindung nötig.
-- Bei **Systemordner enthält keinen vollständigen KonsoleLite-Motor** den
+- Bei **Systemordner enthält keinen vollständigen ConsoleLite-Motor** den
   vollständigen geprüften Programmstand verwenden. Keine einzelnen Python-
   oder Projektdateien als Reparatur austauschen.
 

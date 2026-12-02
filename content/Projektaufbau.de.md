@@ -9,14 +9,14 @@ Anzeigen und Eingaben führt die [Elementreferenz](#/elements) durch die Übunge
 Im Manager den Projektordner mit `Base/CONFIG` und `Module` wählen.
 Gemeinsame Einstellungen liegen in `Base/CONFIG`, gemeinsame Daten in
 `Base/DATA`. Im [Projektbaum](#/concept) kannst du die Modulordner aufklappen.
-Zum Beispiel gehören diese beiden Dateien zur selben Seite in Bereich06.
+Zum Beispiel gehören diese beiden Dateien zur selben Seite in Kursmodul.
 
-- `Module/Bereich06/PAGES/Page1.qml` enthält die Maske.
-- `Module/Bereich06/CTRL/page1.py` enthält den Python-Controller.
+- `Module/Kursmodul/PAGES/Page1.qml` enthält die Maske.
+- `Module/Kursmodul/CTRL/page1.py` enthält den Python-Controller.
 
 Die Schnittstellen des Moduls liegen in `Module/<Modul>/INTERFACES`.
-Ein Altprojekt mit `KonsoleLite/MODULES` für die neue Struktur ausdrücklich
-in eine neue Kopie migrieren.
+Ein älteres Projektformat für die native Struktur ausdrücklich in eine neue
+Kopie migrieren; die Ordnerwahl allein verändert sein Format nicht.
 
 Für Start / Manual / Run und Rechte siehe [Konsolen & Zugriffsrechte](#/access-1500).
 Den lokalen Projektordner und die getrennte TNC-Zieladresse erklärt
@@ -29,8 +29,9 @@ Ein **Anzeigename** ist der lesbare Text in der Navigation. Ein **technischer Na
 identifiziert die gespeicherte Seite; eine Änderung des Anzeigenamens benennt
 nicht automatisch Dateien, Signalpfade oder Schnittstellen um.
 
-Die Konsole besitzt feste Basismodule und ausdrücklich registrierte zusätzliche Module mit eigener stabiler Identität. Für die Kursübung wird ein Reserveplatz
-wie Bereich 06 eingerichtet; Modulnummer und Verzeichnis bleiben stabil.
+Die Konsole besitzt feste Basismodule und ausdrücklich registrierte zusätzliche Module mit eigener stabiler Identität. Für die Kursübung im Interface Editor über **+ Modul anlegen …** das eigene
+Modul **Kursmodul** erstellen. Es erhält einen eigenen registrierten Platz;
+Modulnummer und Verzeichnis bleiben danach stabil.
 
 ## Module und Seiten zentral konfigurieren
 
@@ -43,19 +44,19 @@ wie Bereich 06 eingerichtet; Modulnummer und Verzeichnis bleiben stabil.
    Das ändert den lesbaren Navigationstext, keine Verzeichnisse oder Signalpfade.
 4. Die Seite mit den Checkboxen **Start, Manual, Run** auf die Konsolen verteilen.
    **Beim Start laden** wählt den Seitencontroller für den nächsten Modellstart.
-   In 1.54.2 ist diese Auswahl noch kein Filter für die übertragenen Dateien;
+   In 1.54.4 ist diese Auswahl noch kein Filter für die übertragenen Dateien;
    siehe [Laden und Transfer](#/transfer-1500/transfer.load-selection).
 5. **Konfiguration speichern · neu laden** wählen und den Namen im PC Live prüfen.
 
 Namen, Verteilung, Rechte und dynamische Bedingungen liegen im selben
 Konfigurator. Ein zusätzliches
 Projektmodul wird im **Interface Editor → + Modul anlegen …** angelegt.
-Das Benennen eines Reservebereichs erzeugt kein weiteres Modul.
+Das Ändern eines Anzeigenamens erzeugt kein weiteres Modul.
 
 ## Eine neue Kursseite anlegen
 
 1. Im QML Editor **Menü → Projekt → Neue Seite …** öffnen.
-2. Einen freigegebenen Modulbereich wählen, beispielsweise **Bereich06** in
+2. Einen freigegebenen Modulbereich wählen, das zuvor selbst angelegte **Kursmodul** in
    der Kurskopie. Geschützte Bereiche nicht zum Ausprobieren verwenden.
 3. Als technischen Namen beispielsweise **KursNavigation** eingeben.
    Mit einem Buchstaben beginnen; danach Buchstaben, Ziffern oder Unterstrich
@@ -67,8 +68,8 @@ Das Benennen eines Reservebereichs erzeugt kein weiteres Modul.
 
 **Ergebnis:** Eine eigene gespeicherte Kursseite ist vorhanden. Sie ersetzt
 keine Originalseite. Für das Beispiel legt der Editor die Maske
-`Module/Bereich06/PAGES/User_KursNavigation.qml` und ihren Controller
-`Module/Bereich06/CTRL/user_kursnavigation.py` an. Die Registrierung liegt
+`Module/Kursmodul/PAGES/User_KursNavigation.qml` und ihren Controller
+`Module/Kursmodul/CTRL/user_kursnavigation.py` an. Die Registrierung liegt
 in `Base/CONFIG/editor-pages.json`. In der Seitenliste
 **Kurs · Navigation** wählen, zur vorigen Seite wechseln und zurückkehren.
 Beim Übertragen auf einen anderen PC gehören Seite, zugehörige Dateien und
@@ -76,7 +77,7 @@ Projektkonfiguration zusammen.
 
 ## Anzeigenamen bearbeiten
 
-1. Den **KonsoleConfigurator · Module / Seiten** öffnen.
+1. Den **ConsoleConfigurator · Module / Seiten** öffnen.
 2. Die Zelle **Anzeigename** der Modulzeile oder Seite doppelt anklicken und den Namen ändern.
 3. Speichern und den Text in der Vorschau prüfen. Technische Kennungen bleiben stabil.
 
@@ -124,7 +125,7 @@ Kurs nur nach Anweisung des Dozenten verwenden, keine Maschinenaktion testen.
 
 ![Getrennte Hidden- und Enabled-Variablen für ein Modul mit nativer Seitenstruktur](images/navigation-10-bindings-1540-local.png)
 
-1. Im **KonsoleConfigurator → Module / Seiten** die Modulzeile oder einzelne Seite markieren.
+1. Im **ConsoleConfigurator → Module / Seiten** die Modulzeile oder einzelne Seite markieren.
 2. In der **6. Spalte BOOL Hidden** über **…** einen globalen BOOL-Pfad
    aus dem Interface wählen. `true` versteckt den Eintrag, `false` zeigt ihn.
 3. In der **9. Spalte BOOL Enabled** über **…** einen BOOL-Pfad wählen.
@@ -159,7 +160,11 @@ Auch ein eigenes Modul ohne Interface kann archiviert oder gelöscht werden.
 
 Der Bestätigungsdialog nennt Projekt, Namen und Dateiumfang; Standard ist
 Abbrechen. Verwendete Verweise zuerst auflösen, offene Entwürfe speichern oder
-bewusst verwerfen. Feste Basismodule und primäre Modellquellen sind geschützt.
+bewusst verwerfen. Feste Basismodule und primäre Modellquellen sind geschützt. Die ausdrücklich
+benannten alten Testordner Bereich05–Bereich10 können seit 1.54.4 ebenfalls
+archiviert, wiederhergestellt oder endgültig gelöscht werden. Bereich04,
+Schulungszentrum und INFO bleiben geschützt. Historische Berichte liegen
+im Quellrepository unter `Documentation/History`, außerhalb des Maschinenbaums.
 Endgültiges Löschen erstellt kein neues wiederherstellbares Modularchiv.
 Die Änderung am PC beendet kein bereits laufendes Maschinenmodell.
 
@@ -185,7 +190,7 @@ Seitenfunktion erhält `model` als Argument. In Python `True` und `False`
 schreiben. Den restlichen Pfad über den Interface Editor prüfen.
 
 Auf der Station sind `modules` und `interfaces` Python-Wörterbücher. Beispiel:
-`self._model.modules["Bereich07"].interfaces["vakuum"].bStop.value` (nur der Wertpfad, keine Schreibanweisung).
+`self._model.modules["VakuumClamp"].interfaces["interface"].bStop.value` (nur der Wertpfad, keine Schreibanweisung).
 QML erlaubt für diese Maps Punkte; Python verlangt die eckigen Klammern.
 `AttributeError: 'dict' object has no attribute ...` weist auf diese Schreibweise
 hin, `KeyError` auf einen fehlenden registrierten Modul- oder Gruppennamen.
