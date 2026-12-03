@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "documentation_date": "2026-12-02",
-  "software_version": "1.54.5",
+  "documentation_date": "2026-12-03",
+  "software_version": "1.54.6",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
   "entries": [
     {
@@ -1498,6 +1498,29 @@
         {
           "source": "dnc-erst-als-eigenen-schritt-einrichten",
           "id": "manager-project.dnc-erst-als-eigenen-schritt-einrichten"
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "title": "Diskussion · Entwürfe",
+      "group": "DISKUSSION",
+      "file": "Diskussion.de.md",
+      "sections": []
+    },
+    {
+      "id": "navigation-discussion",
+      "title": "Navigation · Varianten vergleichen",
+      "group": "DISKUSSION",
+      "file": "Navigation-Diskussion.de.md",
+      "sections": [
+        {
+          "source": "die-bedienprobe",
+          "id": "discussion.navigation.trial"
+        },
+        {
+          "source": "gemeinsam-beurteilen",
+          "id": "discussion.navigation.compare"
         }
       ]
     }

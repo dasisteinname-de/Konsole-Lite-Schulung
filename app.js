@@ -175,7 +175,11 @@
     document.body.dataset.page = id;
     if (!known) main.innerHTML = '<article class="prose"><h1>Kapitel nicht gefunden</h1><p>Dieses Hilfeziel ist in dieser Schulungsfassung nicht vorhanden. Über das Kursmenü oder die Nummernsuche findest du die vorhandenen Artikel.</p><a href="#/start">Zur Übersicht</a></article>';
     else if (id === 'start') cleanup = window.createWorkshopOverview({ main, escape });
-    else if (chapters[id]) { renderChapter(id); if (id === 'concept') cleanup = window.createConceptLab({ main, escape }); }
+    else if (chapters[id]) {
+      renderChapter(id);
+      if (id === 'concept') cleanup = window.createConceptLab({ main, escape });
+      if (id === 'navigation-discussion') cleanup = window.createNavigationDiscussion({ main, escape });
+    }
     else if (id === 'navigation-lab') cleanup = window.createConsoleNavigationLab({ main, escape });
     else if (id === 'bmk-lab') bmkLab();
     else if (id === 'sequence-lab') sequenceLab();

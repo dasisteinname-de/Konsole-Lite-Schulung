@@ -14,6 +14,7 @@ Maschinensteuerungsquellen.
 | Interface Editor | [Basic · Schritt für Schritt mit aktuellen Editoraufnahmen](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/interface-editor) |
 | Manager und Arbeitsplatz | [Kapitel 2 · ConsoleLite Manager](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager), [Installation & Update](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-installation), [Aktivierung](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/manager-activation) |
 | PLC–Python-Konzept | [Interface Editor, Datenwege und PLC_PY_COM · Diskussionsentwurf](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/plc-interface) |
+| Navigation diskutieren | [Drei klickbare Varianten mit denselben Modulen](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/navigation-discussion) |
 | Nachschlagen | [Grundelemente](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/elements), [Trend / XY](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/trend-1500), [Begriffe](https://dasisteinname-de.github.io/Konsole-Lite-Schulung/#/reference) |
 
 ## Schulungsstand

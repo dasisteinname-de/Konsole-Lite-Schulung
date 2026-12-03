@@ -52,7 +52,7 @@ async function build() {
     return `${group}<a href="#/${entry.id}" data-page="${entry.id}"><span class="nav-number">${entry.number}</span>${escape(entry.title)}</a>`;
   }).join('\n      ');
   index = index.replace(/(<nav id="course-nav">)[\s\S]*?(<\/nav>)/, `$1\n      ${navigation}\n    $2`);
-  for (const name of ['styles.css', 'console-lab.css', 'overview.css', 'overview.js', 'content.js', 'console-lab.js', 'concept-lab.js', 'course-navigation.js', 'app.js']) {
+  for (const name of ['styles.css', 'console-lab.css', 'overview.css', 'navigation-discussion.css', 'overview.js', 'content.js', 'console-lab.js', 'concept-lab.js', 'course-navigation.js', 'navigation-discussion.js', 'app.js']) {
     const digest = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, name))).digest('hex').slice(0, 12);
     const pattern = new RegExp(`((?:src|href)=")${name.replace(/\./g, '\\.')}\\??[^"\\s]*(")`, 'g');
     index = index.replace(pattern, `$1${name}?v=${digest}$2`);
