@@ -1513,16 +1513,7 @@
       "title": "Navigation · Varianten vergleichen",
       "group": "DISKUSSION",
       "file": "Navigation-Diskussion.de.md",
-      "sections": [
-        {
-          "source": "die-bedienprobe",
-          "id": "discussion.navigation.trial"
-        },
-        {
-          "source": "gemeinsam-beurteilen",
-          "id": "discussion.navigation.compare"
-        }
-      ]
+      "sections": []
     }
   ]
 }

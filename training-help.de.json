@@ -3,7 +3,7 @@
   "language": "de",
   "software_version": "1.54.6",
   "base_url": "https://dasisteinname-de.github.io/Konsole-Lite-Schulung/",
-  "source_sha256": "6b1abdb2129839769e3beb897a17cc2507e09b406e21f5f6cd112fcacf0dd1be",
+  "source_sha256": "a394b3b4cb3884bfaeae601d2a4024e8cc0f5a523d5757692e3019f8d50aedfc",
   "elements": {
     "text": "element.text",
     "button": "chapter.button",
@@ -1958,18 +1958,6 @@
       "anchor": "chapter.navigation-discussion",
       "number": "36",
       "title": "Navigation · Varianten vergleichen"
-    },
-    "discussion.navigation.trial": {
-      "chapter": "navigation-discussion",
-      "anchor": "discussion.navigation.trial",
-      "number": "36.1",
-      "title": "Die Bedienprobe"
-    },
-    "discussion.navigation.compare": {
-      "chapter": "navigation-discussion",
-      "anchor": "discussion.navigation.compare",
-      "number": "36.2",
-      "title": "Gemeinsam beurteilen"
     }
   }
 }
