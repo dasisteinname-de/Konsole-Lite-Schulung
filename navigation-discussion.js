@@ -23,7 +23,13 @@
     { id: 'menus', pages: 'picker', moduleArrows: false, pageArrows: false,
       name: 'E · Eine Zeile mit Menüs', description: 'Eine Taste für Module und eine für Seiten. Beide Listen lassen sich mit dem Finger verschieben.' },
     { id: 'rows-menus', pages: 'tabs', moduleArrows: false,
-      name: 'F · Zwei Zeilen mit Modulmenü', description: 'Oben öffnet eine Taste die Modulliste. Direkt darunter bleiben sieben gleich breite Seitentasten mit Pfeilen zum Blättern.' }
+      name: 'F · Zwei Zeilen mit Modulmenü', description: 'Oben öffnet eine Taste die Modulliste. Direkt darunter bleiben sieben gleich breite Seitentasten mit Pfeilen zum Blättern.' },
+    { id: 'classic', pages: 'picker', moduleArrows: true, pageArrows: true, messageRows: 3,
+      name: 'G · Klassische Kopfzeile', description: 'Referenz aus ConsoleLite 1.54.12 mit höherer Kopfzeile, drei Meldungen und Prozentwert unter der Lupe.' },
+    { id: 'menus-two', pages: 'picker', moduleArrows: false, pageArrows: false, messageRows: 2,
+      name: 'H · Menüs mit zwei Meldungen', description: 'Dieselben Menüs und dieselbe Kopfzeilenhöhe wie in E. Die zwei neuesten Meldungen stehen übereinander.' },
+    { id: 'rows-menus-two', pages: 'tabs', moduleArrows: false, messageRows: 2,
+      name: 'I · Seitentasten mit zwei Meldungen', description: 'Dieselbe Anordnung und Höhe wie in F. Oben stehen zwei Meldungen, darunter sieben Seitentasten mit Pfeilen zum Blättern.' }
   ];
   const slots = 7;
 
@@ -105,7 +111,10 @@
       const workspace = q('.nd-scroll');
       const heightBelow = () => Math.min(workspace.getBoundingClientRect().bottom, window.innerHeight)
         - anchor.getBoundingClientRect().bottom - 9;
-      if (reveal && heightBelow() < 100) anchor.scrollIntoView({ block: 'start', inline: 'nearest' });
+      if (reveal && heightBelow() < 100) {
+        // Erst den Auslöser sichtbar machen, dann den verbleibenden Platz messen.
+        anchor.scrollIntoView({ behavior: 'instant', block: 'start', inline: 'nearest' });
+      }
       const bounds = workspace.getBoundingClientRect();
       const trigger = anchor.getBoundingClientRect();
       const left = Math.max(4, bounds.left + 4);
@@ -121,14 +130,15 @@
       mount.dataset.variant = variant.id;
       for (const control of mount.querySelectorAll('[data-variant]')) control.setAttribute('aria-pressed', String(control.dataset.variant === variant.id));
       q('[data-description]').textContent = variant.description;
-      const latest = `${history[0].time} · ${history[0].text}`;
+      const messages = history.slice(0, variant.messageRows || 1)
+        .map(row => `<span>${escape(row.time)} · ${escape(row.text)}</span>`).join('');
       const pagePicker = variant.pages === 'picker' ? picker('page') : '';
       q('[data-model]').innerHTML = `
         <header class="nd-header">
           ${button('main', 'MAIN', 'MAIN öffnen', isMain ? 'data-selected="true"' : '')}
           ${picker('module')}
           ${variant.pageAfterZoom ? '' : pagePicker}
-          <button type="button" class="nd-message" data-action="history" data-focus="history" aria-haspopup="dialog" title="Vollständige Meldungsliste öffnen"><span>${escape(latest)}</span></button>
+          <button type="button" class="nd-message" data-action="history" data-focus="history" aria-haspopup="dialog" title="Vollständige Meldungsliste öffnen">${messages}</button>
           <div class="nd-menu-anchor nd-zoom">
             ${button('menu-zoom', '<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="14" cy="14" r="10"></circle><path d="M22 22L33 33"></path></svg><span>' + zoom + ' %</span>', 'Sehhilfe auswählen', `aria-expanded="${menu === 'zoom'}" aria-controls="nd-menu-zoom"`)}
             <div class="nd-dropdown nd-dropdown-right" id="nd-menu-zoom" ${menu === 'zoom' ? '' : 'hidden'}>${[100, 150, 200].map(value => `<button type="button" data-action="zoom" data-value="${value}" ${zoom === value ? 'aria-current="true"' : ''}>${value} %</button>`).join('')}</div>

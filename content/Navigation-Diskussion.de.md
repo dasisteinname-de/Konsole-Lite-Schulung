@@ -14,11 +14,15 @@ Wähle einen Entwurf und klicke Module, Seiten, Meldung und Lupe an. **Groß anz
 | **D · Seiten ganz rechts** | MAIN → Module → Meldung → Sehhilfe → Seiten. Die frühere Reihenfolge in kompakter Höhe. |
 | **E · Eine Zeile mit Menüs** | MAIN → Modulliste → Seitenliste → Meldung → Sehhilfe. Modul- und Seitenliste öffnen sich über je eine Taste. |
 | **F · Zwei Zeilen mit Modulmenü** | Oben MAIN, Modulliste, Meldung und Sehhilfe. Darunter die sieben Seitentasten mit Pfeilen aus B. |
+| **G · Klassische Kopfzeile** | MAIN → Module → Seiten → Meldungen → Sehhilfe. Höhe und drei Meldungszeilen entsprechen dem bisherigen Aufbau in ConsoleLite 1.54.12. |
+| **H · Menüs mit zwei Meldungen** | Menüs und Höhe entsprechen E. Im Meldungsfeld stehen die zwei neuesten Meldungen übereinander. |
+| **I · Seitentasten mit zwei Meldungen** | Anordnung und Höhe entsprechen F. Oben stehen zwei Meldungen, darunter sieben Seitentasten mit Pfeilen. |
 
-Alle Entwürfe zeigen eine große Meldung. Ein Klick öffnet die vollständige Meldungsliste. Modul, Seite und Sehhilfe bleiben beim Wechsel des Entwurfs ausgewählt.
+Die Entwürfe A bis F zeigen eine große Meldung. Ein Klick auf den Meldungsbereich öffnet in allen Entwürfen die vollständige Meldungsliste. Modul, Seite und Sehhilfe bleiben beim Wechsel des Entwurfs ausgewählt.
 
 - In **E** bei **Hintergrundmagazin** die Seitenliste öffnen. Bis **Reserve** wischen und die Seite auswählen. In der Modulliste lässt sich ebenso bis **Vakuum Clamp** wischen. Mausrad und Tastatur funktionieren ebenfalls.
 - In **B** oder **F** mit den Seitenpfeilen die Titel 8–10 anzeigen. Rechts davon bleiben vier Plätze deaktiviert. Bei **INFO** sind fünf Plätze aktiv, bei **Vakuum Clamp** einer.
+- **E und H** sowie **F und I** bei gleicher Fenstergröße vergleichen. H und I halten die vorherige Meldung sichtbar, wenn eine neue eintrifft. E und F zeigen die neueste Meldung in größerer Schrift.
 - Mit **Groß anzeigen** und im kleineren Fenster vergleichen. Die Listen lassen sich im verfügbaren Ausschnitt bis zum letzten Eintrag verschieben.
 
 ## Gemeinsam beurteilen
@@ -28,4 +32,4 @@ Alle Entwürfe zeigen eine große Meldung. Ein Klick öffnet die vollständige M
 - Wie gut lassen sich lange Namen wie „Parameter & Datensicherung“ lesen? Der vollständige Name erscheint zusätzlich als ausgewählte Seite und am PC im Tooltip.
 - Welche Ziele erreicht man im kleineren Workspace schneller über Pfeile, Seitentasten oder das Menü?
 
-**Diskussionsstand vom 07.12.2026.** Die sechs Entwürfe stehen zur Auswahl. Die genaue Position des Seitenmenüs in ConsoleLite folgt der Layoutentscheidung.
+**Diskussionsstand vom 07.12.2026.** Neun Entwürfe stehen zur Auswahl. Die genaue Position des Seitenmenüs in ConsoleLite folgt der Layoutentscheidung.
