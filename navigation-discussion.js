@@ -29,7 +29,9 @@
     { id: 'menus-two', pages: 'picker', moduleArrows: false, pageArrows: false, messageRows: 2,
       name: 'H · Menüs mit zwei Meldungen', description: 'Dieselben Menüs und dieselbe Kopfzeilenhöhe wie in E. Die zwei neuesten Meldungen stehen übereinander.' },
     { id: 'rows-menus-two', pages: 'tabs', moduleArrows: false, messageRows: 2,
-      name: 'I · Seitentasten mit zwei Meldungen', description: 'Dieselbe Anordnung und Höhe wie in F. Oben stehen zwei Meldungen, darunter sieben Seitentasten mit Pfeilen zum Blättern.' }
+      name: 'I · Seitentasten mit zwei Meldungen', description: 'Dieselbe Anordnung und Höhe wie in F. Oben stehen zwei Meldungen, darunter sieben Seitentasten mit Pfeilen zum Blättern.' },
+    { id: 'previous-classic', pages: 'picker', moduleArrows: true, pageArrows: true, pageAfterZoom: true, messageRows: 3,
+      name: 'J · Seiten rechts, drei Meldungen', description: 'Die frühere Reihenfolge aus D in klassischer Höhe mit drei Meldungen. Hinter der Lupe steht die Seitenwahl ganz rechts.' }
   ];
   const slots = 7;
 
@@ -127,10 +129,12 @@
     }
     function draw(focus = '') {
       const current = modules[moduleIndex];
+      const messageRows = variant.messageRows || 1;
       mount.dataset.variant = variant.id;
+      mount.dataset.messageRows = String(messageRows);
       for (const control of mount.querySelectorAll('[data-variant]')) control.setAttribute('aria-pressed', String(control.dataset.variant === variant.id));
       q('[data-description]').textContent = variant.description;
-      const messages = history.slice(0, variant.messageRows || 1)
+      const messages = history.slice(0, messageRows)
         .map(row => `<span>${escape(row.time)} · ${escape(row.text)}</span>`).join('');
       const pagePicker = variant.pages === 'picker' ? picker('page') : '';
       q('[data-model]').innerHTML = `
