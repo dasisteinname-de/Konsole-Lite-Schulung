@@ -1,5 +1,5 @@
 'use strict';
-// Drei Bedienentwürfe mit denselben Daten. Keine Masken- oder Maschinenlogik.
+// Bedienentwürfe mit denselben Modulen, Seiten und Meldungen.
 (function (root) {
   const modules = [
     { id: 1, name: 'Hintergrundmagazin', pages: ['Übersicht', 'Elektrische Bewegungen', 'Pneumatische Bewegungen', 'Positionen & Teach', 'Achspositionen', 'Safety Monitor', 'Parameter & Datensicherung', 'Ablaufmonitor', 'Meldungen & Antriebe', 'Reserve'] },
@@ -12,9 +12,18 @@
     { id: 12, name: 'Vakuum Clamp', pages: ['Vakuum Clamp'] }
   ];
   const variants = [
-    { id: 'current', name: 'A · Eine Zeile', description: 'Vergleich mit der Anordnung 1.54.6: Modulwahl, Seitenwahl, Meldungen und Lupe in einer Zeile.' },
-    { id: 'rows', name: 'B · Zwei Zeilen', description: 'Oben MAIN, Module, eine große Meldung und Lupe. Direkt darunter sieben gleich breite Seitentasten. Beide Zeilen sind gleich hoch.' },
-    { id: 'side', name: 'C · Seiten links', description: 'Die gleiche kompakte Kopfzeile. Seitennamen stehen links untereinander; längere Namen erhalten dort zwei Zeilen.' }
+    { id: 'current', pages: 'picker', moduleArrows: true, pageArrows: true,
+      name: 'A · Eine Zeile kompakt', description: 'MAIN, Module und Seiten stehen nebeneinander. Danach folgen eine große Meldung und die Lupe.' },
+    { id: 'rows', pages: 'tabs', moduleArrows: true,
+      name: 'B · Zwei Zeilen', description: 'Oben MAIN, Module, eine große Meldung und Lupe. Direkt darunter sieben gleich breite Seitentasten. Beide Zeilen sind gleich hoch.' },
+    { id: 'side', pages: 'side', moduleArrows: true,
+      name: 'C · Seiten links', description: 'Die gleiche kompakte Kopfzeile. Seitennamen stehen links untereinander. Längere Namen erhalten dort zwei Zeilen.' },
+    { id: 'previous', pages: 'picker', moduleArrows: true, pageArrows: true, pageAfterZoom: true,
+      name: 'D · Seiten ganz rechts', description: 'Die frühere Reihenfolge in kompakter Höhe. Die Module stehen links, Meldung und Lupe in der Mitte und die Seitenwahl ganz rechts.' },
+    { id: 'menus', pages: 'picker', moduleArrows: false, pageArrows: false,
+      name: 'E · Eine Zeile mit Menüs', description: 'Eine Taste für Module und eine für Seiten. Beide Listen lassen sich mit dem Finger verschieben.' },
+    { id: 'rows-menus', pages: 'tabs', moduleArrows: false,
+      name: 'F · Zwei Zeilen mit Modulmenü', description: 'Oben öffnet eine Taste die Modulliste. Direkt darunter bleiben sieben gleich breite Seitentasten mit Pfeilen zum Blättern.' }
   ];
   const slots = 7;
 
@@ -28,7 +37,8 @@
     const mount = main.querySelector('[data-navigation-discussion]');
     if (!mount) return () => {};
     const listeners = new AbortController();
-    let variant = 'rows', moduleIndex = 0, selectedPage = 0, first = 0, isMain = false, menu = '', zoom = 100;
+    let variant = variants[1];
+    let moduleIndex = 0, selectedPage = 0, first = 0, isMain = false, menu = '', zoom = 100;
     const remembered = new Map();
     const history = [
       { time: '10:24:06', text: 'Navigationsprobe bereit' },
@@ -68,53 +78,74 @@
       const name = isModule ? `${number(current.id)}  ${current.name}` : `${selectedPage + 1} / ${current.pages.length}  ${current.pages[selectedPage]}`;
       const entries = isModule ? modules.map((m, i) => ({ index: i, text: `${number(m.id)}  ${m.name}`, active: i === moduleIndex }))
         : current.pages.map((text, index) => ({ index, text: `${index + 1}  ${text}`, active: index === selectedPage }));
-      return `<div class="nd-picker">
-        ${button('previous-' + kind, '‹', isModule ? 'Vorheriges Modul' : 'Vorherige Seite')}
+      const arrows = isModule ? variant.moduleArrows : variant.pageArrows;
+      return `<div class="nd-picker${arrows ? '' : ' nd-picker-menu'}">
+        ${arrows ? button('previous-' + kind, '‹', isModule ? 'Vorheriges Modul' : 'Vorherige Seite') : ''}
         <div class="nd-menu-anchor">
           ${button('menu-' + kind, escape(name), isModule ? 'Modulliste öffnen' : 'Seitenliste öffnen', `title="${escape(name)}" aria-expanded="${menu === kind}" aria-controls="nd-menu-${kind}" ${!isMain ? 'data-selected="true"' : ''}`)}
           <div class="nd-dropdown" id="nd-menu-${kind}" ${menu === kind ? '' : 'hidden'}>${entries.map(entry => `<button type="button" data-action="select-${kind}" data-index="${entry.index}" ${entry.active && !isMain ? 'aria-current="true"' : ''}>${escape(entry.text)}</button>`).join('')}</div>
         </div>
-        ${button('next-' + kind, '›', isModule ? 'Nächstes Modul' : 'Nächste Seite')}
+        ${arrows ? button('next-' + kind, '›', isModule ? 'Nächstes Modul' : 'Nächste Seite') : ''}
       </div>`;
     }
     function pageTabs() {
       const current = modules[moduleIndex], visible = group();
       return `<nav class="nd-page-tabs" aria-label="Seiten von ${escape(current.name)}">
-        ${button('previous-group', variant === 'side' ? '⌃' : '‹', 'Vorherige sieben Seitentitel', visible.first === 0 ? 'disabled' : '')}
+        ${button('previous-group', variant.pages === 'side' ? '⌃' : '‹', 'Vorherige sieben Seitentitel', visible.first === 0 ? 'disabled' : '')}
         ${visible.pages.map(index => index === null
           ? '<button type="button" class="nd-button nd-unused" disabled aria-label="Keine weitere Seite">—</button>'
           : `<button type="button" class="nd-button nd-page-tab" data-action="select-page" data-index="${index}" data-focus="page-${index}" aria-current="${index === selectedPage && !isMain ? 'page' : 'false'}" title="${escape(current.pages[index])}"><span class="nd-page-number">${index + 1}</span><span class="nd-page-title">${escape(current.pages[index])}</span></button>`).join('')}
-        ${button('next-group', variant === 'side' ? '⌄' : '›', 'Nächste sieben Seitentitel', visible.first === visible.last ? 'disabled' : '')}
+        ${button('next-group', variant.pages === 'side' ? '⌄' : '›', 'Nächste sieben Seitentitel', visible.first === visible.last ? 'disabled' : '')}
       </nav>`;
+    }
+    function fitMenu(reveal = false) {
+      if (!menu) return;
+      const list = q(`#nd-menu-${menu}`);
+      const anchor = list.parentElement;
+      const workspace = q('.nd-scroll');
+      const heightBelow = () => Math.min(workspace.getBoundingClientRect().bottom, window.innerHeight)
+        - anchor.getBoundingClientRect().bottom - 9;
+      if (reveal && heightBelow() < 100) anchor.scrollIntoView({ block: 'start', inline: 'nearest' });
+      const bounds = workspace.getBoundingClientRect();
+      const trigger = anchor.getBoundingClientRect();
+      const left = Math.max(4, bounds.left + 4);
+      const right = Math.min(document.documentElement.clientWidth - 4, bounds.left + workspace.clientWidth - 4);
+      const width = Math.min(menu === 'zoom' ? 160 : Math.max(290, trigger.width), Math.max(0, right - left));
+      const origin = menu === 'zoom' ? trigger.right - width : trigger.left;
+      list.style.width = `${width}px`;
+      list.style.left = `${Math.max(left, Math.min(origin, right - width)) - trigger.left}px`;
+      list.style.maxHeight = `${Math.max(44, Math.min(340, heightBelow()))}px`;
     }
     function draw(focus = '') {
       const current = modules[moduleIndex];
-      mount.dataset.variant = variant;
-      for (const control of mount.querySelectorAll('[data-variant]')) control.setAttribute('aria-pressed', String(control.dataset.variant === variant));
-      q('[data-description]').textContent = variants.find(v => v.id === variant).description;
-      const messages = (variant === 'current' ? history.slice(0, 3) : history.slice(0, 1))
-        .map(row => `<span>${escape(row.time)} · ${escape(row.text)}</span>`).join('');
+      mount.dataset.variant = variant.id;
+      for (const control of mount.querySelectorAll('[data-variant]')) control.setAttribute('aria-pressed', String(control.dataset.variant === variant.id));
+      q('[data-description]').textContent = variant.description;
+      const latest = `${history[0].time} · ${history[0].text}`;
+      const pagePicker = variant.pages === 'picker' ? picker('page') : '';
       q('[data-model]').innerHTML = `
         <header class="nd-header">
           ${button('main', 'MAIN', 'MAIN öffnen', isMain ? 'data-selected="true"' : '')}
           ${picker('module')}
-          ${variant === 'current' ? picker('page') : ''}
-          <button type="button" class="nd-message" data-action="history" data-focus="history" aria-haspopup="dialog" title="Vollständige Meldungsliste öffnen">${messages}</button>
+          ${variant.pageAfterZoom ? '' : pagePicker}
+          <button type="button" class="nd-message" data-action="history" data-focus="history" aria-haspopup="dialog" title="Vollständige Meldungsliste öffnen"><span>${escape(latest)}</span></button>
           <div class="nd-menu-anchor nd-zoom">
             ${button('menu-zoom', '<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="14" cy="14" r="10"></circle><path d="M22 22L33 33"></path></svg><span>' + zoom + ' %</span>', 'Sehhilfe auswählen', `aria-expanded="${menu === 'zoom'}" aria-controls="nd-menu-zoom"`)}
             <div class="nd-dropdown nd-dropdown-right" id="nd-menu-zoom" ${menu === 'zoom' ? '' : 'hidden'}>${[100, 150, 200].map(value => `<button type="button" data-action="zoom" data-value="${value}" ${zoom === value ? 'aria-current="true"' : ''}>${value} %</button>`).join('')}</div>
           </div>
+          ${variant.pageAfterZoom ? pagePicker : ''}
         </header>
-        ${variant === 'rows' ? pageTabs() : ''}
+        ${variant.pages === 'tabs' ? pageTabs() : ''}
         <div class="nd-content">
-          ${variant === 'side' ? pageTabs() : ''}
+          ${variant.pages === 'side' ? pageTabs() : ''}
           <div class="nd-neutral" style="--nd-zoom:${zoom / 100}"><span>${isMain ? 'MAIN' : escape(current.name)}</span><strong>${isMain ? 'Modul auswählen' : escape(current.pages[selectedPage])}</strong><small>Nur die Auswahl · keine Maskeninhalte</small></div>
         </div>`;
       const visible = group();
-      q('[data-caption]').textContent = variant === 'current'
+      q('[data-caption]').textContent = variant.pages === 'picker'
         ? `Auswahl: ${current.name} · ${isMain ? 'MAIN' : `Seite ${selectedPage + 1} von ${current.pages.length}`}. Variante wechseln: Die Auswahl bleibt erhalten.`
         : `Seitentasten ${visible.first + 1}–${Math.min(visible.first + slots, current.pages.length)} von ${current.pages.length}. Pfeile blättern die Titel; erst eine Seitentaste ändert die Auswahl.`;
       if (focus) q(`[data-focus="${focus}"]`)?.focus({ preventScroll: true });
+      if (menu) fitMenu(true);
     }
     function selectModule(index) {
       remembered.set(moduleIndex, selectedPage);
@@ -146,12 +177,12 @@
         return;
       }
       if (action === 'close-history') { q('dialog').close(); return; }
-      if (action === 'variant') { variant = target.dataset.variant; menu = ''; showSelectedGroup(); }
+      if (action === 'variant') { variant = variants.find(option => option.id === target.dataset.variant); menu = ''; showSelectedGroup(); }
       else if (action === 'main') { isMain = true; menu = ''; record('MAIN geöffnet'); }
       else if (action === 'select-module') { selectModule(Number(target.dataset.index)); focus = 'menu-module'; }
       else if (action === 'previous-module') selectModule(moduleIndex - 1);
       else if (action === 'next-module') selectModule(moduleIndex + 1);
-      else if (action === 'select-page') { selectPage(Number(target.dataset.index)); focus = variant === 'current' ? 'menu-page' : `page-${selectedPage}`; }
+      else if (action === 'select-page') { selectPage(Number(target.dataset.index)); focus = variant.pages === 'picker' ? 'menu-page' : `page-${selectedPage}`; }
       else if (action === 'previous-page') selectPage((selectedPage + modules[moduleIndex].pages.length - 1) % modules[moduleIndex].pages.length);
       else if (action === 'next-page') selectPage((selectedPage + 1) % modules[moduleIndex].pages.length);
       else if (action === 'previous-group') first = group().first - slots;
@@ -176,7 +207,10 @@
     q('dialog').addEventListener('close', () => q('[data-focus="history"]')?.focus(), { signal: listeners.signal });
     document.addEventListener('fullscreenchange', () => {
       q('[data-action="fullscreen"]').textContent = document.fullscreenElement === mount ? 'Großansicht schließen' : 'Groß anzeigen';
+      fitMenu();
     }, { signal: listeners.signal });
+    window.addEventListener('resize', () => fitMenu(), { signal: listeners.signal });
+    q('.nd-scroll').addEventListener('scroll', () => fitMenu(), { signal: listeners.signal, passive: true });
     draw();
     return () => { listeners.abort(); if (q('dialog').open) q('dialog').close(); };
   }
